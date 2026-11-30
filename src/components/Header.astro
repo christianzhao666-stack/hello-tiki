@@ -25,7 +25,7 @@ const links: { href: string; key: UiKey; id: string }[] = [
   <div class="wrap header-inner">
     <a class="logo" href={localePath(lang)}>
       <img class="logo-mark" src="/images/tiki/tiki-avatar-round-96.png" srcset="/images/tiki/tiki-avatar-round-96.png 1x, /images/tiki/tiki-avatar-round-256.png 2x" alt="" width="48" height="48" />
-      <span>Hello Tiki</span>
+      <span>{t(lang, 'siteName')}</span>
     </a>
     <nav class="site-nav" aria-label="Primary">
       {links.map((link) => (

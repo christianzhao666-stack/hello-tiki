@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://hellotiki.pages.dev',
+  site: 'https://hellomasami.pages.dev',
   trailingSlash: 'always',
   i18n: {
     locales: ['zh', 'ja', 'en'],

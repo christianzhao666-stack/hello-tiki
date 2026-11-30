@@ -19,7 +19,7 @@ const paths = Object.fromEntries(
 ) as Record<Lang, string>;
 const featured = videos.items[0];
 ---
-<BaseLayout lang={lang} title="Hello Tiki" description={t(lang, 'tagline')} paths={paths} current="home">
+<BaseLayout lang={lang} title={t(lang, 'siteName')} description={t(lang, 'tagline')} paths={paths} current="home">
   <section class="hero">
     <div>
       <p class="eyebrow">{t(lang, 'tagline')}</p>

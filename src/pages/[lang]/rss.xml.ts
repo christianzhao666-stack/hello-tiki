@@ -10,7 +10,7 @@ export function getStaticPaths() {
 export async function GET({ params, site }: APIContext) {
   const lang = parseLang(params.lang);
   const posts = await getPosts(lang);
-  const origin = site?.origin ?? 'https://hellotiki.pages.dev';
+  const origin = site?.origin ?? 'https://hellomasami.pages.dev';
   const feedUrl = new URL(localePath(lang, 'rss.xml'), origin).href;
   const home = new URL(localePath(lang), origin).href;
 
@@ -30,7 +30,7 @@ export async function GET({ params, site }: APIContext) {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hello Tiki (${lang})</title>
+    <title>${escapeXml(t(lang, 'siteName'))} (${lang})</title>
     <link>${home}</link>
     <description>${escapeXml(t(lang, 'tagline'))}</description>
     <language>${lang}</language>

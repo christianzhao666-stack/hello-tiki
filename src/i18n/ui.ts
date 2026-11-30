@@ -45,7 +45,7 @@ const ui = {
     tennisTeaserBody: '有些网球习惯很有用，有些会在厨房线前面帮倒忙。我把常见的八个对照画成了漫画。',
     tennisLink: '看对照漫画',
     aboutTeaserTitle: '我是 Masami',
-    aboutTeaserBody: '双子座 · INTJ。那天下午与匹克球邂逅，从此中毒，虽然我依然爱网球。这本日记，留给同样在学的朋友。',
+    aboutTeaserBody: '双子座 · INTJ。情不知所起，一网而深，虽然我依然爱网球。这本日记，留给同样在学的朋友。',
     aboutLink: '关于 Hello Masami',
     subscribeTitle: '订阅更新',
     subscribeBody: '邮件订阅还没有接后台。你可以先用 RSS，或在联系页留下邮箱，功能就绪后我再开通。',
@@ -101,7 +101,7 @@ const ui = {
     factsNote: '规则说明以常见娱乐打法为准，正式比赛和各地协会可能不同。拿不准的地方，我会在文里标明。',
     allCategories: '全部分类',
     homeHero: '威基基的一个下午，我站在围网外看人打球，一道彩虹正从青色的场地上空弯过来。',
-    homeLead: '从此中毒，虽然我依然爱网球。如果我是个母亲，匹克球就是我的二胎宝宝。网球是老大，匹克球是老二，只有先来后到，爱没有偏重。这里是我的日记本，也想摊开给同样在学的朋友看。',
+    homeLead: '情不知所起，一网而深，虽然我依然爱网球。如果我是个母亲，匹克球就是我的二胎宝宝。网球是老大，匹克球是老二，只有先来后到，爱没有偏重。这里是我的日记本，也想摊开给同样在学的朋友看。',
   },
   ja: {
     siteName: 'Hello Masami',
@@ -128,7 +128,7 @@ const ui = {
     tennisTeaserBody: 'テニスの癖には役立つものも、キッチンの前では邪魔になるものもあります。よくある八つの対比を漫画にしました。',
     tennisLink: '対比漫画を見る',
     aboutTeaserTitle: 'まさみです',
-    aboutTeaserBody: 'ふたご座 · INTJ。あの午後の出会いから中毒してしまいました。いまでもテニスは愛しています。この日記は、同じように学んでいる友達にも開いています。',
+    aboutTeaserBody: 'ふたご座 · INTJ。恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。この日記は、同じように学んでいる友達にも開いています。',
     aboutLink: 'Hello Masamiについて',
     subscribeTitle: '更新を受け取る',
     subscribeBody: 'メール購読の仕組みはまだつながっていません。まずはRSSを使うか、連絡ページにメールアドレスを残してください。',
@@ -184,7 +184,7 @@ const ui = {
     factsNote: 'ルールの説明は、よくあるレクリエーションの遊び方を基準にしています。公式戦や地域の協会では違う場合があります。自信のないところは本文で注記します。',
     allCategories: 'すべてのカテゴリー',
     homeHero: 'ワイキキの午後、私はフェンスの外に立って人が打つのを見ていて、大きな虹が青緑のコートの上空を弧に渡っていました。',
-    homeLead: 'それから、すっかり中毒してしまいました。いまもテニスは愛しています。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。この日記を、同じように学んでいる友達にも開いておきたいのです。',
+    homeLead: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。この日記を、同じように学んでいる友達にも開いておきたいのです。',
   },
   en: {
     siteName: 'Hello Masami',
@@ -211,7 +211,7 @@ const ui = {
     tennisTeaserBody: 'Some tennis habits help. Some get in the way at the kitchen line. I turned eight common contrasts into a comic.',
     tennisLink: 'See the contrast comic',
     aboutTeaserTitle: 'I am Masami',
-    aboutTeaserBody: 'A Gemini · INTJ. I have been hooked since that afternoon, and I still love tennis. This diary is for friends who are learning, too.',
+    aboutTeaserBody: 'A Gemini · INTJ. Love begins without notice, and runs as deep as the net — though I still love tennis. This diary is for friends who are learning, too.',
     aboutLink: 'About Hello Masami',
     subscribeTitle: 'Get updates',
     subscribeBody: 'The email list has no backend yet. You can follow the RSS feed, or leave your address on the contact page for later.',
@@ -267,7 +267,7 @@ const ui = {
     factsNote: 'Rule notes follow common recreational play. Tournaments and local associations can differ. Where I am unsure, I mark it in the text.',
     allCategories: 'All categories',
     homeHero: 'One afternoon in Waikiki, I stood outside the fence and watched a rainbow arch over the teal courts.',
-    homeLead: 'I was hooked from that afternoon on, though I still love tennis. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite. This diary is here for friends who are learning alongside me.',
+    homeLead: 'Love begins without notice, and runs as deep as the net — though I still love tennis. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite. This diary is here for friends who are learning alongside me.',
   },
 } as const;
 

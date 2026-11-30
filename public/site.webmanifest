@@ -1,7 +1,7 @@
 {
   "name": "Hello Masami",
   "short_name": "Hello Masami",
-  "description": "A hobbyist pickleball blog in Chinese, Japanese, and English.",
+  "description": "A small independent blog by a pickleball hobbyist.",
   "start_url": "/zh/",
   "scope": "/",
   "display": "standalone",

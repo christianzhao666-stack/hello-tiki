@@ -45,7 +45,7 @@ const ui = {
     tennisTeaserBody: '有些网球习惯很有用，有些会在厨房线前面帮倒忙。我把常见的八个对照画成了漫画。',
     tennisLink: '看对照漫画',
     aboutTeaserTitle: '我是 Masami',
-    aboutTeaserBody: '双子座 · INTJ。网球里那些理直气壮的大动作，到了厨房线前面，常常只会把自己绊倒。会中文、日文和英文。这个站是我的日记本，也想递给同样在学的朋友。',
+    aboutTeaserBody: '双子座 · INTJ。网球里那些理直气壮的大动作，到了厨房线前面，常常只会把自己绊倒。这个站是我的日记本，也想递给同样在学的朋友。',
     aboutLink: '关于 Hello Masami',
     subscribeTitle: '订阅更新',
     subscribeBody: '邮件订阅还没有接后台。你可以先用 RSS，或在联系页留下邮箱，功能就绪后我再开通。',
@@ -99,7 +99,7 @@ const ui = {
     factsNote: '规则说明以常见娱乐打法为准，正式比赛和各地协会可能不同。拿不准的地方，我会在文里标明。',
     allCategories: '全部分类',
     homeHero: '我还是会把那把短拍，挥成一把网球拍。',
-    homeLead: '我是 Masami，双子座 · INTJ，一个从网球转到匹克球的女生。会中文、日文和英文；这里是我的日记本，也想摊开给同样在学的朋友看。',
+    homeLead: '我是 Masami，双子座 · INTJ，一个从网球转到匹克球的女生。这里是我的日记本，也想摊开给同样在学的朋友看。',
   },
   ja: {
     siteName: 'Hello Masami',
@@ -126,7 +126,7 @@ const ui = {
     tennisTeaserBody: 'テニスの癖には役立つものも、キッチンの前では邪魔になるものもあります。よくある八つの対比を漫画にしました。',
     tennisLink: '対比漫画を見る',
     aboutTeaserTitle: 'まさみです',
-    aboutTeaserBody: 'ふたご座 · INTJ。テニスで決めていた大きなスイングが、キッチンラインの前では自分の足を引っ張ることばかりです。日本語・中国語・英語を話します。ここは私の日記で、同じように学んでいる友達にも開いています。',
+    aboutTeaserBody: 'ふたご座 · INTJ。テニスで決めていた大きなスイングが、キッチンラインの前では自分の足を引っ張ることばかりです。ここは私の日記で、同じように学んでいる友達にも開いています。',
     aboutLink: 'Hello Masamiについて',
     subscribeTitle: '更新を受け取る',
     subscribeBody: 'メール購読の仕組みはまだつながっていません。まずはRSSを使うか、連絡ページにメールアドレスを残してください。',
@@ -180,7 +180,7 @@ const ui = {
     factsNote: 'ルールの説明は、よくあるレクリエーションの遊び方を基準にしています。公式戦や地域の協会では違う場合があります。自信のないところは本文で注記します。',
     allCategories: 'すべてのカテゴリー',
     homeHero: 'ラケットをパドルに持ち替えても、体はまだテニスをしたままです。',
-    homeLead: 'まさみです。テニスからピックルボールへ移ってきた、ふたご座 · INTJ の女性で、日本語も中国語も英語も話し、この日記を同じように学んでいる友達にも開いておきたいのです。',
+    homeLead: 'まさみです。テニスからピックルボールへ移ってきた、ふたご座 · INTJ の女性です。この日記を、同じように学んでいる友達にも開いておきたいのです。',
   },
   en: {
     siteName: 'Hello Masami',
@@ -207,7 +207,7 @@ const ui = {
     tennisTeaserBody: 'Some tennis habits help. Some get in the way at the kitchen line. I turned eight common contrasts into a comic.',
     tennisLink: 'See the contrast comic',
     aboutTeaserTitle: 'I am Masami',
-    aboutTeaserBody: 'A Gemini · INTJ. The tennis swing I once trusted now trips me up at the kitchen line. I speak Chinese, Japanese, and English, and this diary is for friends who are learning, too.',
+    aboutTeaserBody: 'A Gemini · INTJ. The tennis swing I once trusted now trips me up at the kitchen line. This diary is for friends who are learning, too.',
     aboutLink: 'About Hello Masami',
     subscribeTitle: 'Get updates',
     subscribeBody: 'The email list has no backend yet. You can follow the RSS feed, or leave your address on the contact page for later.',
@@ -261,7 +261,7 @@ const ui = {
     factsNote: 'Rule notes follow common recreational play. Tournaments and local associations can differ. Where I am unsure, I mark it in the text.',
     allCategories: 'All categories',
     homeHero: 'I still take a tennis-sized swing at a ball that never asked for one.',
-    homeLead: 'I\'m Masami, a Gemini · INTJ, a woman who left tennis for pickleball. I speak Chinese, Japanese, and English; this site is my diary, left open for friends who are learning alongside me.',
+    homeLead: 'I\'m Masami, a Gemini · INTJ, a woman who left tennis for pickleball. This site is my diary, left open for friends who are learning alongside me.',
   },
 } as const;
 

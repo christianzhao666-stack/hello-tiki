@@ -1,0 +1,23 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const journal = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/journal',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    slug: z.string(),
+    translationKey: z.string(),
+    lang: z.enum(['zh', 'ja', 'en']),
+    date: z.coerce.date(),
+    category: z.enum(['diary', 'tennis-to-pb', 'rules', 'on-court', 'video-notes']),
+    tags: z.array(z.string()).default([]),
+    status: z.enum(['published', 'draft']).default('published'),
+  }),
+});
+
+export const collections = { journal };

@@ -1,0 +1,121 @@
+{
+  "intro": {
+    "zh": "我把常用规则画成八格漫画。以后会换成 Tiki 的正式绘面；现在每格都是方形占位图。说明以常见娱乐打法为准，正式比赛可能不同。",
+    "ja": "よく使うルールを八コマの漫画にしました。あとからTikiの本画に差し替えます。今は各コマが正方形のプレースホルダーです。説明はよくあるレクリエーションの遊び方を基準にしています。",
+    "en": "I broke the everyday rules into an eight-panel comic. Finished Tiki art will replace these later; each panel is a square placeholder for now. The notes follow common recreational play, which can differ from tournaments."
+  },
+  "panels": [
+    {
+      "id": "serve",
+      "image": "/comics/rules/01.png",
+      "title": {
+        "zh": "下手发球",
+        "ja": "下手のサーブ",
+        "en": "The underhand serve"
+      },
+      "caption": {
+        "zh": "凌空发球（volley serve）必须由下向上，击球点在腰部以下，并斜打到对面的发球区。也可以用放下再打的 drop serve：球先落地弹起后再打，这时不再受下手和腰部以下的限制。",
+        "ja": "ボレーサーブは下手打ちで、腰より下で当て、斜め向かいのサービスボックスへ入れます。ドロップサーブも認められています。その場合はボールを一度バウンドさせてから打ち、下手や腰の高さの制限は適用されません。",
+        "en": "A volley serve has to be underhand, with contact below the waist, and it is hit diagonally into the opposite service box. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply."
+      }
+    },
+    {
+      "id": "serve-landing",
+      "image": "/comics/rules/02.png",
+      "title": {
+        "zh": "发球落点",
+        "ja": "サーブの落下地点",
+        "en": "Serve landing"
+      },
+      "caption": {
+        "zh": "发球必须越过厨房，落在对面的发球区里。球压到厨房线，或落在厨房里，都算出错。",
+        "ja": "サーブはキッチンを越えて、向かいのサービスボックスに入らなければいけません。キッチンラインに乗ったサーブも、キッチンの中に落ちたサーブもフォルトです。",
+        "en": "The serve must clear the kitchen and land in the opposite service box. A serve that lands on the kitchen line, or in the kitchen, is a fault."
+      }
+    },
+    {
+      "id": "two-bounce",
+      "image": "/comics/rules/03.png",
+      "title": {
+        "zh": "两跳规则",
+        "ja": "ツーバウンド・ルール",
+        "en": "The two-bounce rule"
+      },
+      "caption": {
+        "zh": "发球必须先落地，回球也必须先落地，然后双方才可以截击。这是匹克球很特别的一条，让回合先慢下来。",
+        "ja": "サーブもリターンも、まず一度バウンドさせてから打ちます。そのあとならボレーできます。ラリーがいきなり速くなりすぎない、ピックルらしいルールです。",
+        "en": "The serve must bounce, and the return must bounce too, before anyone may volley. This is one of the things that makes pickleball feel like itself, and it slows the start of the rally."
+      }
+    },
+    {
+      "id": "kitchen-volley",
+      "image": "/comics/rules/04.png",
+      "title": {
+        "zh": "厨房里不能截击",
+        "ja": "キッチンでのボレー禁止",
+        "en": "No volley in the kitchen"
+      },
+      "caption": {
+        "zh": "网前约 7 英尺（约 2.13 米）的非截击区叫厨房。站在里面或踩线时，不能凌空击球。截击后的冲力把你带进厨房，通常也算出错。",
+        "ja": "ネットの手前約 7 フィート（約 2.13 メートル）がノンボレーゾーン、通称キッチンです。この中やラインに触れたままボレーはできません。ボレーした勢いで踏み込むのも、たいていフォルトです。",
+        "en": "The non-volley zone, about 7 feet (2.13 m) from the net, is the kitchen. You cannot volley while standing in it or on the line. Momentum that carries you in after a volley is usually a fault too."
+      }
+    },
+    {
+      "id": "kitchen-enter",
+      "image": "/comics/rules/05.png",
+      "title": {
+        "zh": "球落地后可以进厨房",
+        "ja": "バウンド後なら入ってよい",
+        "en": "You may enter after a bounce"
+      },
+      "caption": {
+        "zh": "球在厨房里落地以后，走进去打是可以的。关键是不要凌空击球，而不是永远不能踩进这条线。",
+        "ja": "ボールがキッチンでバウンドしたあとなら、入って打ってかまいません。入れないのではなく、空中の球を打ってはいけない、ということです。",
+        "en": "After the ball bounces in the kitchen, you may step in and hit it. The restriction is on volleying, not on ever crossing the line."
+      }
+    },
+    {
+      "id": "scoring",
+      "image": "/comics/rules/06.png",
+      "title": {
+        "zh": "传统计分",
+        "ja": "伝統的なスコア",
+        "en": "Traditional scoring"
+      },
+      "caption": {
+        "zh": "娱乐赛通常只在发球方得分，打到 11 分、须净胜 2 分。双打报分是三个数字：我方分、对方分、第几个发球的人。开场常喊 0-0-2，因为先发球的一方只有一个人发。有些联赛用每球得分，我还没打过多少，以当场约定为准。",
+        "ja": "レクリエーションでは、サーブ側だけが得点し、11 点・2 点差で勝ち、というのが多いです。ダブルスのコールは 3 つの数字で、最初は 0-0-2 と呼びます。先にサーブする側は一人しか打てないからです。ラリーポイント制の大会もあり、私はあまり経験がないので、その場の取り決めを確認します。",
+        "en": "In most rec games only the serving side scores, and play goes to 11, win by 2. Doubles scores are three numbers: our score, their score, and which server you are. Games often start at 0-0-2, because the starting side has only one serve. Some leagues use rally scoring, which I have not played much; go by what your group agrees."
+      }
+    },
+    {
+      "id": "lines",
+      "image": "/comics/rules/07.png",
+      "title": {
+        "zh": "压线界内",
+        "ja": "ラインはイン",
+        "en": "Balls on the line"
+      },
+      "caption": {
+        "zh": "球压线一般算界内。唯一要记住的例外是：发球压到厨房线，算出错。",
+        "ja": "ラインに触れた球は、だいたいインです。覚えておきたい例外はひとつで、サーブがキッチンラインに乗ったときはフォルトです。",
+        "en": "A ball that touches a line is usually in. The exception to remember is a serve that lands on the kitchen line: that is a fault."
+      }
+    },
+    {
+      "id": "doubles",
+      "image": "/comics/rules/08.png",
+      "title": {
+        "zh": "双打站位",
+        "ja": "ダブルスの位置",
+        "en": "Doubles positioning"
+      },
+      "caption": {
+        "zh": "双打更常见。开球后，双方往往会很快站到厨房线后面。右边的人先发球，得分后两人交换左右。开局只有一名发球队员，所以会喊到「2」。细节我仍在用身体记。",
+        "ja": "ダブルスが一般的です。ラリーが始まると、お互いキッチンの後ろに詰めることが多いです。右の人からサーブし、得点するたびに左右を交代します。ゲームの最初はサーバーが一人だけで、だから「2」と呼びます。細部はまだ体で覚えている途中です。",
+        "en": "Doubles is the usual format. After the first shots, both teams often move up and stand just behind the kitchen line. The player on the right serves first, and partners switch sides after a point. The starting team has only one serve, which is why you hear “2.” I am still learning this with my feet."
+      }
+    }
+  ]
+}

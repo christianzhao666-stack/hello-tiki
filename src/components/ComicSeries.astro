@@ -1,0 +1,46 @@
+---
+import type { Lang } from '../i18n/ui';
+import { t } from '../i18n/ui';
+
+export interface ComicPanel {
+  id: string;
+  image: string;
+  title: Record<Lang, string>;
+  caption: Record<Lang, string>;
+  tennis?: Record<Lang, string>;
+  pickleball?: Record<Lang, string>;
+}
+
+interface Props {
+  lang: Lang;
+  panels: ComicPanel[];
+  mode?: 'rules' | 'tennis';
+}
+const { lang, panels, mode = 'rules' } = Astro.props;
+---
+<ol class="comic-series">
+  {panels.map((panel, index) => (
+    <li class="comic-group" id={panel.id}>
+      <p class="comic-index">{String(index + 1).padStart(2, '0')}</p>
+      <h2>{panel.title[lang]}</h2>
+      <figure>
+        <div class="comic-frame">
+          <img
+            src={panel.image}
+            srcset={`${panel.image} 1x, ${panel.image.replace('.png', '@2x.png')} 2x`}
+            alt={`${panel.title[lang]} — ${t(lang, 'comicPlaceholder')}`}
+            width="800"
+            height="800"
+          />
+        </div>
+        {mode === 'tennis' && panel.tennis && panel.pickleball && (
+          <div class="comic-compare">
+            <p><span class="mark-no" aria-hidden="true">✗</span><span class="tiny">{t(lang, 'habitMarkTennis')}: </span>{panel.tennis[lang]}</p>
+            <p><span class="mark-yes" aria-hidden="true">✓</span><span class="tiny">{t(lang, 'habitMarkPickle')}: </span>{panel.pickleball[lang]}</p>
+          </div>
+        )}
+        <figcaption>{panel.caption[lang]}</figcaption>
+      </figure>
+    </li>
+  ))}
+</ol>

@@ -1,0 +1,16 @@
+---
+import { langNames, langs, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  paths: Record<Lang, string>;
+}
+const { lang, paths } = Astro.props;
+---
+<nav class="lang-switch" aria-label="Language">
+  {langs.map((item) => (
+    <a href={paths[item]} aria-current={item === lang ? 'true' : undefined} hreflang={item} lang={item}>
+      {langNames[item]}
+    </a>
+  ))}
+</nav>

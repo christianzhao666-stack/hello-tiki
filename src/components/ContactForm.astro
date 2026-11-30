@@ -1,0 +1,39 @@
+---
+import { t, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+---
+<form class="stack" data-demo-form>
+  <p class="tiny">{t(lang, 'formHint')}</p>
+  <label>
+    {t(lang, 'formName')}
+    <input type="text" name="name" autocomplete="name" required />
+  </label>
+  <label>
+    {t(lang, 'formEmail')}
+    <input type="email" name="email" autocomplete="email" required />
+  </label>
+  <label>
+    {t(lang, 'formMessage')}
+    <textarea name="message"></textarea>
+  </label>
+  <button class="btn btn-primary" type="button" data-demo-submit>{t(lang, 'formSubmit')}</button>
+  <p class="form-status" data-demo-status hidden>{t(lang, 'formThanks')}</p>
+</form>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-demo-form]').forEach((form) => {
+    const button = form.querySelector<HTMLButtonElement>('[data-demo-submit]');
+    const status = form.querySelector<HTMLElement>('[data-demo-status]');
+    button?.addEventListener('click', () => {
+      const email = form.querySelector<HTMLInputElement>('input[name="email"]');
+      const name = form.querySelector<HTMLInputElement>('input[name="name"]');
+      if (!name?.value || !email?.validity.valid) {
+        email?.reportValidity();
+        name?.reportValidity();
+        return;
+      }
+      if (status) status.hidden = false;
+    });
+  });
+</script>

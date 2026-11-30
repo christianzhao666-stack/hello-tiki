@@ -1,0 +1,30 @@
+---
+import { t, type Lang, type UiKey } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const links: { href: string; key: UiKey }[] = [
+  { href: localePath(lang, 'journal'), key: 'navJournal' },
+  { href: localePath(lang, 'learn/rules'), key: 'navRules' },
+  { href: localePath(lang, 'learn/tennis-to-pickleball'), key: 'navTennis' },
+  { href: localePath(lang, 'videos'), key: 'navVideos' },
+  { href: localePath(lang, 'about'), key: 'navAbout' },
+  { href: localePath(lang, 'contact'), key: 'navContact' },
+  { href: localePath(lang, 'subscribe'), key: 'subscribeTitlePage' },
+];
+---
+<footer class="site-footer">
+  <div class="wrap footer-inner" style="flex-direction:column; align-items:flex-start;">
+    <div class="footer-brand">
+      <img class="footer-mascot" src="/images/tiki/mascot-256.webp" width="56" height="56" alt="" />
+      <div>
+        <div class="footer-links">
+          {links.map((link) => <a href={link.href}>{t(lang, link.key)}</a>)}
+          <a href={localePath(lang, 'rss.xml')}>{t(lang, 'rss')}</a>
+        </div>
+        <p class="tiny">{t(lang, 'footerNote')}</p>
+      </div>
+    </div>
+  </div>
+</footer>

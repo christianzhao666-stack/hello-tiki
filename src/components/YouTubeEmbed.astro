@@ -1,0 +1,38 @@
+---
+interface Props { id: string; title: string; note?: string; }
+const { id, title, note } = Astro.props;
+---
+<figure class="yt-block">
+  <div class="yt-facade" data-youtube-id={id} data-youtube-title={title}>
+    <button type="button" aria-label={title}>
+      <span class="play" aria-hidden="true"></span>
+      <span class="yt-title">{title}</span>
+    </button>
+  </div>
+  {note && <figcaption class="tiny">{note}</figcaption>}
+</figure>
+
+<script>
+  function enhanceFacades() {
+    document.querySelectorAll<HTMLElement>('.yt-facade[data-youtube-id]').forEach((el) => {
+      if (el.dataset.ready) return;
+      el.dataset.ready = 'true';
+      const button = el.querySelector('button');
+      button?.addEventListener('click', () => {
+        const id = el.dataset.youtubeId;
+        const title = el.dataset.youtubeTitle ?? 'YouTube video';
+        if (!id) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+        iframe.title = title;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.loading = 'lazy';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        el.replaceChildren(iframe);
+      }, { once: true });
+    });
+  }
+  enhanceFacades();
+  document.addEventListener('astro:page-load', enhanceFacades);
+</script>

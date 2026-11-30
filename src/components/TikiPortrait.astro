@@ -1,0 +1,37 @@
+---
+interface Props {
+  size?: 'hero' | 'card' | 'mini';
+  alt: string;
+}
+const { size = 'hero', alt } = Astro.props;
+---
+{size === 'mini' ? (
+  <figure class="tiki-portrait mini">
+    <img
+      src="/images/tiki/tiki-avatar-round-256.png"
+      srcset="/images/tiki/tiki-avatar-round-256.png 256w, /images/tiki/tiki-avatar-round-512.png 512w"
+      sizes="120px"
+      width="120"
+      height="120"
+      alt={alt}
+    />
+  </figure>
+) : (
+  <figure class:list={['tiki-portrait', size]}>
+    <picture>
+      <source
+        type="image/webp"
+        srcset="/images/tiki/tiki-full-480.webp 480w, /images/tiki/tiki-full-960.webp 960w"
+        sizes={size === 'hero' ? '(max-width: 700px) 70vw, 420px' : '220px'}
+      />
+      <img
+        src="/images/tiki/tiki-full-480.jpg"
+        srcset="/images/tiki/tiki-full-480.jpg 480w, /images/tiki/tiki-full-960.jpg 960w"
+        sizes={size === 'hero' ? '(max-width: 700px) 70vw, 420px' : '220px'}
+        width="480"
+        height="640"
+        alt={alt}
+      />
+    </picture>
+  </figure>
+)}

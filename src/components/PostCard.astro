@@ -1,0 +1,19 @@
+---
+import { categoryLabels, t, type Lang } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+import { formatDate, type Post } from '../lib/posts';
+
+interface Props { lang: Lang; post: Post; }
+const { lang, post } = Astro.props;
+const href = localePath(lang, `journal/${post.data.slug}`);
+const catHref = localePath(lang, `journal/category/${post.data.category}`);
+---
+<article class="post-card">
+  <p class="meta">
+    <a class="pill" href={catHref}>{categoryLabels[lang][post.data.category]}</a>
+    <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time>
+  </p>
+  <h3><a href={href}>{post.data.title}</a></h3>
+  <p>{post.data.description}</p>
+  <a href={href}>{t(lang, 'readMore')}</a>
+</article>

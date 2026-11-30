@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import PostCard from '../../../../components/PostCard.astro';
+import { categories, categoryLabels, langs, t, type Category, type Lang } from '../../../../i18n/ui';
+import { localePath, parseLang, switchLangPath } from '../../../../i18n/utils';
+import { getPostsByCategory } from '../../../../lib/posts';
+
+export function getStaticPaths() {
+  return langs.flatMap((lang) =>
+    categories.map((category) => ({ params: { lang, category } })),
+  );
+}
+
+const lang = parseLang(Astro.params.lang);
+const category = Astro.params.category as Category;
+const posts = await getPostsByCategory(lang, category);
+const title = categoryLabels[lang][category];
+const paths = Object.fromEntries(
+  langs.map((item) => [item, localePath(item, `journal/category/${category}`)]),
+) as Record<Lang, string>;
+---
+<BaseLayout lang={lang} title={title} paths={paths} current="journal">
+  <p class="eyebrow"><a href={localePath(lang, 'journal')}>{t(lang, 'journalTitle')}</a></p>
+  <h1>{title}</h1>
+  {posts.length === 0 ? (
+    <p>{t(lang, 'emptyCategory')}</p>
+  ) : (
+    <div class="grid-cards">
+      {posts.map((post) => <PostCard lang={lang} post={post} />)}
+    </div>
+  )}
+</BaseLayout>

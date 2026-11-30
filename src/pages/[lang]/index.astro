@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TikiPortrait from '../../components/TikiPortrait.astro';
+import PostCard from '../../components/PostCard.astro';
+import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
+import { t, langs, type Lang } from '../../i18n/ui';
+import { langPaths, localePath, parseLang, switchLangPath } from '../../i18n/utils';
+import { getPosts } from '../../lib/posts';
+import videos from '../../data/videos.json';
+
+export function getStaticPaths() {
+  return langPaths();
+}
+
+const lang = parseLang(Astro.params.lang);
+const posts = (await getPosts(lang)).slice(0, 3);
+const paths = Object.fromEntries(
+  langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/`)]),
+) as Record<Lang, string>;
+const featured = videos.items[0];
+---
+<BaseLayout lang={lang} title="Hello Tiki" description={t(lang, 'tagline')} paths={paths} current="home">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">{t(lang, 'tagline')}</p>
+      <h1>{t(lang, 'homeHero')}</h1>
+      <p>{t(lang, 'homeLead')}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href={localePath(lang, 'journal')}>{t(lang, 'allPosts')}</a>
+        <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>
+      </div>
+    </div>
+    <TikiPortrait size="hero" alt={t(lang, 'placeholderLabel')} />
+  </section>
+
+  <div class="section-head">
+    <h2>{t(lang, 'latestPosts')}</h2>
+    <a href={localePath(lang, 'journal')}>{t(lang, 'allPosts')}</a>
+  </div>
+  <div class="grid-cards">
+    {posts.map((post) => <PostCard lang={lang} post={post} />)}
+  </div>
+
+  <div class="grid-cards">
+    <article class="feature-card">
+      <div class="icon-row"><img src="/icons/ball.svg" alt="" width="40" height="40" /><h2>{t(lang, 'introTeaserTitle')}</h2></div>
+      <p>{t(lang, 'introTeaserBody')}</p>
+      <p><a href={localePath(lang, 'learn/intro')}>{t(lang, 'introLink')}</a> · <a href={localePath(lang, 'learn/rules')}>{t(lang, 'rulesLink')}</a></p>
+    </article>
+    <article class="feature-card mint">
+      <div class="icon-row"><img src="/icons/paddle.svg" alt="" width="40" height="40" /><h2>{t(lang, 'tennisTeaserTitle')}</h2></div>
+      <p>{t(lang, 'tennisTeaserBody')}</p>
+      <p><a href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a></p>
+    </article>
+    <article class="feature-card sky">
+      <div class="icon-row"><img src="/icons/court.svg" alt="" width="40" height="40" /><h2>{t(lang, 'aboutTeaserTitle')}</h2></div>
+      <p>{t(lang, 'aboutTeaserBody')}</p>
+      <p><a href={localePath(lang, 'about')}>{t(lang, 'aboutLink')}</a></p>
+    </article>
+  </div>
+
+  <section>
+    <h2>{t(lang, 'featuredVideo')}</h2>
+    <YouTubeEmbed id={featured.id} title={featured.title[lang]} note={t(lang, 'curatedNote')} />
+    <p><a href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a></p>
+  </section>
+
+  <section class="feature-card" style="margin: 2rem 0;">
+    <h2>{t(lang, 'subscribeTitle')}</h2>
+    <p>{t(lang, 'subscribeBody')}</p>
+    <div class="actions">
+      <a class="btn btn-primary" href={localePath(lang, 'contact')}>{t(lang, 'subscribeCta')}</a>
+      <a class="btn btn-ghost" href={localePath(lang, 'rss.xml')}>{t(lang, 'rss')}</a>
+    </div>
+  </section>
+</BaseLayout>

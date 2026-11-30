@@ -1,0 +1,37 @@
+---
+import { t, type Lang, type UiKey } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+
+interface Props {
+  lang: Lang;
+  paths: Record<Lang, string>;
+  current?: string;
+}
+const { lang, paths, current } = Astro.props;
+
+const links: { href: string; key: UiKey; id: string }[] = [
+  { href: localePath(lang), key: 'navHome', id: 'home' },
+  { href: localePath(lang, 'journal'), key: 'navJournal', id: 'journal' },
+  { href: localePath(lang, 'learn/intro'), key: 'navIntro', id: 'intro' },
+  { href: localePath(lang, 'learn/rules'), key: 'navRules', id: 'rules' },
+  { href: localePath(lang, 'learn/tennis-to-pickleball'), key: 'navTennis', id: 'tennis' },
+  { href: localePath(lang, 'videos'), key: 'navVideos', id: 'videos' },
+  { href: localePath(lang, 'about'), key: 'navAbout', id: 'about' },
+  { href: localePath(lang, 'contact'), key: 'navContact', id: 'contact' },
+];
+---
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href={localePath(lang)}>
+      <img class="logo-mark" src="/images/tiki/tiki-avatar-round-96.png" srcset="/images/tiki/tiki-avatar-round-96.png 1x, /images/tiki/tiki-avatar-round-256.png 2x" alt="" width="48" height="48" />
+      <span>Hello Tiki</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      {links.map((link) => (
+        <a href={link.href} aria-current={current === link.id ? 'page' : undefined}>{t(lang, link.key)}</a>
+      ))}
+    </nav>
+    <LanguageSwitcher lang={lang} paths={paths} />
+  </div>
+</header>

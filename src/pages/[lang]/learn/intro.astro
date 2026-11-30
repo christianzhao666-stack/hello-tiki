@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import TikiPortrait from '../../../components/TikiPortrait.astro';
+import { t, langs, type Lang } from '../../../i18n/ui';
+import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
+
+export function getStaticPaths() { return langPaths(); }
+const lang = parseLang(Astro.params.lang);
+const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/intro/`)])) as Record<Lang, string>;
+
+const copy = {
+  zh: {
+    lead: '这是一份很短的入门，给像我一样刚从别的球类转过来的人。更完整的随笔在日志里。',
+    p: [
+      '匹克球在一块比网球场小很多的场地上打，网也略低。拍子是实心的，球是带孔的塑料球。双打最常见，单打也有人打。',
+      '它让我想起网球、羽毛球和乒乓球各取了一点：对打的感觉像网球，场地尺寸更接近羽毛球双打场，拍和球的触感又有点像加大的乒乓球。这个比喻是我自己的感觉，不是严谨的历史定义。',
+      '常见说法是这项运动 1965 年出现在美国华盛顿州的班布里奇岛。名字的来历我听过不止一个版本，还没有自己去核对原始材料，所以先不写死。',
+    ],
+  },
+  ja: {
+    lead: 'テニスなどほかのスポーツから移ってきた人向けの、ごく短い入門です。もう少し長い文章は日記にあります。',
+    p: [
+      'ピックルボールはテニスコートよりかなり小さなコートで、ネットも少し低めです。パドルは中が詰まったもので、ボールは穴の開いたプラスチック球です。ダブルスが一般的ですが、シングルスもあります。',
+      'テニスとバドミントン、卓球を少しずつ足したような感じ、と私は思っています。ラリーの感覚はテニス、コートの大きさはバドミントンのダブルスに近く、打球感は大きな卓球に似ている。これは私の印象で、厳密な定義ではありません。',
+      '1965 年にアメリカ・ワシントン州のベインブリッジ島で始まった、とよく説明されます。名前の由来はいくつか聞いていて、一次資料はまだ自分で確かめていないので、ここでは断定しません。',
+    ],
+  },
+  en: {
+    lead: 'A short introduction for people like me who have come over from another racket sport. The longer essay is in the journal.',
+    p: [
+      'Pickleball is played on a court much smaller than a tennis court, with a slightly lower net. The paddle is solid, and the ball is plastic with holes. Doubles is the usual format, though singles is played too.',
+      'It reminds me of a little tennis, a little badminton, and a little table tennis: the rally feels like tennis, the court is close to a badminton doubles court, and the contact is a bit like a larger ping-pong ball. That is my impression, not a formal definition.',
+      'It is commonly said that the sport began in 1965 on Bainbridge Island, in Washington state in the United States. I have heard more than one story about the name, and I have not checked the original sources myself, so I will not treat any of them as settled here.',
+    ],
+  },
+};
+---
+<BaseLayout lang={lang} title={t(lang, 'introTitle')} paths={paths} current="intro">
+  <div class="page-hero">
+    <TikiPortrait size="mini" alt={t(lang, 'placeholderLabel')} />
+    <div>
+      <h1>{t(lang, 'introTitle')}</h1>
+      <p>{copy[lang].lead}</p>
+    </div>
+  </div>
+  <div class="prose">
+    {copy[lang].p.map((para) => <p>{para}</p>)}
+    <div class="callout">{t(lang, 'factsNote')}</div>
+    <p>
+      <a href={localePath(lang, 'journal/intro-to-pickleball')}>{t(lang, 'seePost')}</a> ·
+      <a href={localePath(lang, 'learn/rules')}>{t(lang, 'rulesLink')}</a>
+    </p>
+  </div>
+</BaseLayout>

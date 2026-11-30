@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TikiPortrait from '../components/TikiPortrait.astro';
+import { t } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+
+const lang = 'zh' as const;
+const paths = { zh: '/zh/', ja: '/ja/', en: '/en/' };
+---
+<BaseLayout lang={lang} title="404" paths={paths}>
+  <div class="page-hero">
+    <TikiPortrait size="mini" alt={t(lang, 'placeholderLabel')} />
+    <div>
+      <h1>404</h1>
+      <p>{t(lang, 'notFound')}</p>
+      <p>
+        <a href={localePath('zh')}>中文</a> ·
+        <a href={localePath('ja')}>日本語</a> ·
+        <a href={localePath('en')}>English</a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>

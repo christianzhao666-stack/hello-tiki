@@ -18,6 +18,7 @@ const paths = Object.fromEntries(
   langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/`)]),
 ) as Record<Lang, string>;
 const featured = videos.items[0];
+const captionsHint = t(lang, 'captionsHint') || undefined;
 ---
 <BaseLayout lang={lang} title={t(lang, 'siteName')} description={t(lang, 'tagline')} paths={paths} current="home">
   <section class="hero">
@@ -26,11 +27,75 @@ const featured = videos.items[0];
       <h1>{t(lang, 'homeHero')}</h1>
       <p>{t(lang, 'homeLead')}</p>
       <div class="actions">
-        <a class="btn btn-primary" href={localePath(lang, 'journal')}>{t(lang, 'allPosts')}</a>
+        <a class="btn btn-primary" href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a>
         <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>
       </div>
     </div>
     <TikiPortrait size="hero" alt={t(lang, 'placeholderLabel')} />
+  </section>
+
+  <section class="video-shelf">
+    <div class="section-head">
+      <h2>{t(lang, 'highlightsTitle')}</h2>
+      <a href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a>
+    </div>
+    <p>{t(lang, 'highlightsLead')}</p>
+    <div class="yt-grid">
+      {videos.highlights.map((item) => (
+        <YouTubeEmbed
+          lang={lang}
+          id={item.id}
+          title={item.title[lang]}
+          eventLabel={item.event[lang]}
+          channel={item.channel}
+          duration={item.duration}
+          captionsHint={captionsHint}
+        />
+      ))}
+    </div>
+    <p class="tiny channel-links">
+      {t(lang, 'highlightsMore')}
+      {videos.highlightChannels.map((ch, i) => (
+        <>
+          {i > 0 && ' · '}
+          <a href={ch.url} rel="noreferrer">{ch.name}</a>
+        </>
+      ))}
+    </p>
+  </section>
+
+  <section class="video-shelf">
+    <div class="section-head">
+      <h2>{t(lang, 'tipsTitle')}</h2>
+    </div>
+    <p>{t(lang, 'tipsLead')}</p>
+    <div class="yt-grid">
+      {videos.tips.map((item) => (
+        <YouTubeEmbed
+          lang={lang}
+          id={item.id}
+          title={item.title[lang]}
+          channel={item.channel}
+          duration={item.duration}
+          captionsHint={captionsHint}
+        />
+      ))}
+    </div>
+    <p class="tiny"><a href={videos.tipsChannel.url} rel="noreferrer">{t(lang, 'tipsMore')}</a></p>
+  </section>
+
+  <section class="video-shelf">
+    <h2>{t(lang, 'featuredVideo')}</h2>
+    <YouTubeEmbed
+      lang={lang}
+      id={featured.id}
+      title={featured.title[lang]}
+      channel={featured.channel}
+      duration={featured.duration}
+      note={t(lang, 'curatedNote')}
+      captionsHint={captionsHint}
+    />
+    <p><a href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a></p>
   </section>
 
   <div class="section-head">
@@ -58,12 +123,6 @@ const featured = videos.items[0];
       <p><a href={localePath(lang, 'about')}>{t(lang, 'aboutLink')}</a></p>
     </article>
   </div>
-
-  <section>
-    <h2>{t(lang, 'featuredVideo')}</h2>
-    <YouTubeEmbed id={featured.id} title={featured.title[lang]} note={t(lang, 'curatedNote')} />
-    <p><a href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a></p>
-  </section>
 
   <section class="feature-card" style="margin: 2rem 0;">
     <h2>{t(lang, 'subscribeTitle')}</h2>

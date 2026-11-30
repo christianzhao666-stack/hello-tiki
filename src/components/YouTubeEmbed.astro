@@ -1,15 +1,47 @@
 ---
-interface Props { id: string; title: string; note?: string; }
-const { id, title, note } = Astro.props;
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  id: string;
+  title: string;
+  lang: Lang;
+  note?: string;
+  eventLabel?: string;
+  channel?: string;
+  duration?: number;
+  captionsHint?: string;
+}
+
+const captionPrefs: Record<Lang, { cc_lang_pref: string; hl: string }> = {
+  zh: { cc_lang_pref: 'zh-Hans', hl: 'zh-CN' },
+  ja: { cc_lang_pref: 'ja', hl: 'ja' },
+  en: { cc_lang_pref: 'en', hl: 'en' },
+};
+
+const { id, title, lang, note, eventLabel, channel, duration, captionsHint } = Astro.props;
+const pref = captionPrefs[lang];
+const durationLabel = duration
+  ? `${Math.floor(duration / 60)}:${String(duration % 60).padStart(2, '0')}`
+  : undefined;
+const meta = [channel, durationLabel].filter(Boolean).join(' · ');
 ---
 <figure class="yt-block">
-  <div class="yt-facade" data-youtube-id={id} data-youtube-title={title}>
+  {eventLabel && <p class="yt-event">{eventLabel}</p>}
+  <div
+    class="yt-facade"
+    data-youtube-id={id}
+    data-youtube-title={title}
+    data-cc-lang-pref={pref.cc_lang_pref}
+    data-hl={pref.hl}
+  >
     <button type="button" aria-label={title}>
       <span class="play" aria-hidden="true"></span>
       <span class="yt-title">{title}</span>
     </button>
   </div>
+  {meta && <p class="tiny yt-meta">{meta}</p>}
   {note && <figcaption class="tiny">{note}</figcaption>}
+  {captionsHint && <p class="tiny yt-captions-hint">{captionsHint}</p>}
 </figure>
 
 <script>
@@ -21,9 +53,17 @@ const { id, title, note } = Astro.props;
       button?.addEventListener('click', () => {
         const id = el.dataset.youtubeId;
         const title = el.dataset.youtubeTitle ?? 'YouTube video';
+        const pref = el.dataset.ccLangPref ?? 'en';
+        const hl = el.dataset.hl ?? 'en';
         if (!id) return;
+        const params = new URLSearchParams({
+          autoplay: '1',
+          cc_load_policy: '1',
+          cc_lang_pref: pref,
+          hl,
+        });
         const iframe = document.createElement('iframe');
-        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;
+        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?${params.toString()}`;
         iframe.title = title;
         iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         iframe.allowFullscreen = true;

@@ -233,3 +233,27 @@ textarea { min-height: 7rem; resize: vertical; }
   .header-inner { padding-bottom: 0.6rem; }
   .site-nav { font-size: 0.92rem; }
 }
+
+.video-shelf { margin: 2.4rem 0 2.8rem; }
+.video-shelf > p { max-width: 46rem; }
+.yt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 1.4rem;
+  margin: 1rem 0 1.2rem;
+}
+.yt-grid .yt-facade { width: 100%; margin: 0.35rem 0 0.4rem; }
+.yt-block { margin: 0 0 0.2rem; }
+.yt-event {
+  margin: 0 0 0.2rem;
+  font-size: 0.85rem;
+  color: var(--coral-deep);
+  font-weight: 700;
+}
+.yt-meta, .yt-captions-hint { margin: 0.2rem 0 0.3rem; }
+.channel-links { max-width: 46rem; }
+.yt-facade { width: min(100%, 720px); }
+
+@media (max-width: 800px) {
+  .yt-grid { grid-template-columns: 1fr; }
+}

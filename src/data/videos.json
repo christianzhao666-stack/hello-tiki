@@ -2,6 +2,10 @@
   "items": [
     {
       "id": "E4y7TzHwdlM",
+      "duration": 81,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=E4y7TzHwdlM",
       "title": {
         "zh": "匹克球是什么？（美国匹克球协会）",
         "ja": "ピックルボールとは？（USA Pickleball）",
@@ -10,11 +14,203 @@
     },
     {
       "id": "a_cvLGKxqOg",
+      "duration": 152,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=a_cvLGKxqOg",
       "title": {
         "zh": "匹克球基础（美国匹克球协会）",
         "ja": "ピックルボールの基本（USA Pickleball）",
         "en": "The Basics of Pickleball (USA Pickleball)"
       }
     }
-  ]
+  ],
+  "highlights": [
+    {
+      "id": "zHo3TPlTKfs",
+      "duration": 120,
+      "channel": "PPA Tour",
+      "channelUrl": "https://www.youtube.com/c/PPAtour",
+      "url": "https://www.youtube.com/watch?v=zHo3TPlTKfs",
+      "event": {
+        "zh": "PPA 代托纳海滩公开赛 2026",
+        "ja": "PPAデイトナビーチ・オープン2026",
+        "en": "PPA Daytona Beach Open 2026"
+      },
+      "title": {
+        "zh": "男双决赛高光：Ge / Johnson 对 Alshon / Daescu",
+        "ja": "男子ダブルス決勝ハイライト：Ge / Johnson vs Alshon / Daescu",
+        "en": "Men's Doubles Final Highlights: Ge/Johnson vs. Alshon/Daescu"
+      }
+    },
+    {
+      "id": "SCyF7pRwgA0",
+      "duration": 105,
+      "channel": "PPA Tour",
+      "channelUrl": "https://www.youtube.com/c/PPAtour",
+      "url": "https://www.youtube.com/watch?v=SCyF7pRwgA0",
+      "event": {
+        "zh": "PPA 代托纳海滩公开赛 2026",
+        "ja": "PPAデイトナビーチ・オープン2026",
+        "en": "PPA Daytona Beach Open 2026"
+      },
+      "title": {
+        "zh": "男单对决：Hunter Johnson 对 Federico Staksrud",
+        "ja": "男子シングルス：Hunter Johnson vs Federico Staksrud",
+        "en": "Men's Singles: Hunter Johnson vs. Federico Staksrud"
+      }
+    },
+    {
+      "id": "zwSkTAakrzs",
+      "duration": 91,
+      "channel": "PPA Tour",
+      "channelUrl": "https://www.youtube.com/c/PPAtour",
+      "url": "https://www.youtube.com/watch?v=zwSkTAakrzs",
+      "event": {
+        "zh": "PPA 巡回赛",
+        "ja": "PPAツアー",
+        "en": "PPA Tour"
+      },
+      "title": {
+        "zh": "一回合打了 74 拍",
+        "ja": "74ショットのラリー",
+        "en": "A 74-Shot Rally"
+      }
+    },
+    {
+      "id": "oYvCosCDLnQ",
+      "duration": 66,
+      "channel": "Major League Pickleball",
+      "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
+      "url": "https://www.youtube.com/watch?v=oYvCosCDLnQ",
+      "event": {
+        "zh": "职业匹克球大联盟 MLP",
+        "ja": "メジャーリーグ・ピックルボール（MLP）",
+        "en": "Major League Pickleball"
+      },
+      "title": {
+        "zh": "MLP 高光：Anna Bright 这一分什么都有",
+        "ja": "MLPハイライト：Anna Bright、要素の詰まった一点",
+        "en": "MLP Highlights: That Point Had It All — Anna Bright"
+      }
+    },
+    {
+      "id": "8jVqcuPS-jA",
+      "duration": 43,
+      "channel": "Major League Pickleball",
+      "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
+      "url": "https://www.youtube.com/watch?v=8jVqcuPS-jA",
+      "event": {
+        "zh": "职业匹克球大联盟 MLP",
+        "ja": "メジャーリーグ・ピックルボール（MLP）",
+        "en": "Major League Pickleball"
+      },
+      "title": {
+        "zh": "Anna Leigh Waters 与 Meghan Dizon 的双人组合",
+        "ja": "Anna Leigh WatersとMeghan Dizonのコンビ",
+        "en": "Anna Leigh Waters and Meghan Dizon, an Unstoppable Duo"
+      }
+    },
+    {
+      "id": "kuuUD2uCF4Y",
+      "duration": 44,
+      "channel": "APPTV",
+      "channelUrl": "https://www.youtube.com/@TheAPPTour",
+      "url": "https://www.youtube.com/watch?v=kuuUD2uCF4Y",
+      "event": {
+        "zh": "APP 巡回赛",
+        "ja": "APPツアー",
+        "en": "APP Tour"
+      },
+      "title": {
+        "zh": "女双金牌赛高光",
+        "ja": "女子プロダブルス金メダルマッチ・ハイライト",
+        "en": "Women's Pro Doubles Gold Medal Match Highlights"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "id": "HVTQ-_vQhK8",
+      "duration": 156,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=HVTQ-_vQhK8",
+      "title": {
+        "zh": "什么是厨房区？",
+        "ja": "キッチンとは何か",
+        "en": "What Is the Kitchen in Pickleball?"
+      }
+    },
+    {
+      "id": "edD9zL9Wmt4",
+      "duration": 165,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=edD9zL9Wmt4",
+      "title": {
+        "zh": "如何打第三拍吊球",
+        "ja": "サードショット・ドロップの打ち方",
+        "en": "How to Hit a Third Shot Drop"
+      }
+    },
+    {
+      "id": "LUA5kl2yHy0",
+      "duration": 139,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=LUA5kl2yHy0",
+      "title": {
+        "zh": "如何把截击小球来回持续下去",
+        "ja": "ディンク・ラリーを続けるには",
+        "en": "How to Sustain a Dink Rally"
+      }
+    },
+    {
+      "id": "cYOuOIt_VTY",
+      "duration": 154,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=cYOuOIt_VTY",
+      "title": {
+        "zh": "截击的基本功",
+        "ja": "ボレーの基本",
+        "en": "Volley Fundamentals in Pickleball"
+      }
+    },
+    {
+      "id": "2bG9IWPp42U",
+      "duration": 154,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=2bG9IWPp42U",
+      "title": {
+        "zh": "厨房线前的步法练习",
+        "ja": "キッチンラインのフットワーク練習",
+        "en": "Footwork Drill for Kitchen-Line Movement"
+      }
+    },
+    {
+      "id": "0zOo00MdFfk",
+      "duration": 220,
+      "channel": "USA Pickleball",
+      "channelUrl": "https://www.youtube.com/@USAPickleball",
+      "url": "https://www.youtube.com/watch?v=0zOo00MdFfk",
+      "title": {
+        "zh": "把原有技术带到匹克球里来",
+        "ja": "これまでの技術をピックルボールへ移す",
+        "en": "Transferring Your Skills to Pickleball"
+      }
+    }
+  ],
+  "highlightChannels": [
+    { "name": "PPA Tour", "url": "https://www.youtube.com/c/PPAtour" },
+    { "name": "Major League Pickleball", "url": "https://www.youtube.com/@MajorLeaguePickleball" },
+    { "name": "APPTV", "url": "https://www.youtube.com/@TheAPPTour" },
+    { "name": "USA Pickleball", "url": "https://www.youtube.com/@USAPickleball" }
+  ],
+  "tipsChannel": {
+    "name": "USA Pickleball",
+    "url": "https://www.youtube.com/@USAPickleball"
+  }
 }

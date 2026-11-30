@@ -8,6 +8,7 @@ import videos from '../../data/videos.json';
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/videos/`)])) as Record<Lang, string>;
+const captionsHint = t(lang, 'captionsHint') || undefined;
 ---
 <BaseLayout lang={lang} title={t(lang, 'videosTitle')} paths={paths} current="videos">
   <h1>{t(lang, 'videosTitle')}</h1>
@@ -15,7 +16,64 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
   <div class="feature-card" style="margin: 1rem 0 1.5rem;">
     <p>{t(lang, 'ownVideosSoon')}</p>
   </div>
-  {videos.items.map((item) => (
-    <YouTubeEmbed id={item.id} title={item.title[lang]} note={t(lang, 'curatedNote')} />
-  ))}
+
+  <section class="video-shelf">
+    <h2>{t(lang, 'highlightsTitle')}</h2>
+    <p>{t(lang, 'highlightsLead')}</p>
+    <div class="yt-grid">
+      {videos.highlights.map((item) => (
+        <YouTubeEmbed
+          lang={lang}
+          id={item.id}
+          title={item.title[lang]}
+          eventLabel={item.event[lang]}
+          channel={item.channel}
+          duration={item.duration}
+          captionsHint={captionsHint}
+        />
+      ))}
+    </div>
+    <p class="tiny channel-links">
+      {t(lang, 'highlightsMore')}
+      {videos.highlightChannels.map((ch, i) => (
+        <>
+          {i > 0 && ' · '}
+          <a href={ch.url} rel="noreferrer">{ch.name}</a>
+        </>
+      ))}
+    </p>
+  </section>
+
+  <section class="video-shelf">
+    <h2>{t(lang, 'tipsTitle')}</h2>
+    <p>{t(lang, 'tipsLead')}</p>
+    <div class="yt-grid">
+      {videos.tips.map((item) => (
+        <YouTubeEmbed
+          lang={lang}
+          id={item.id}
+          title={item.title[lang]}
+          channel={item.channel}
+          duration={item.duration}
+          captionsHint={captionsHint}
+        />
+      ))}
+    </div>
+    <p class="tiny"><a href={videos.tipsChannel.url} rel="noreferrer">{t(lang, 'tipsMore')}</a></p>
+  </section>
+
+  <section class="video-shelf">
+    <h2>{t(lang, 'introVideosTitle')}</h2>
+    {videos.items.map((item) => (
+      <YouTubeEmbed
+        lang={lang}
+        id={item.id}
+        title={item.title[lang]}
+        channel={item.channel}
+        duration={item.duration}
+        note={t(lang, 'curatedNote')}
+        captionsHint={captionsHint}
+      />
+    ))}
+  </section>
 </BaseLayout>

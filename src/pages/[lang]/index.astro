@@ -7,6 +7,7 @@ import { t, langs, type Lang } from '../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../i18n/utils';
 import { getPosts } from '../../lib/posts';
 import videos from '../../data/videos.json';
+import { getWaikikiArt } from '../../lib/waikiki-art';
 
 export function getStaticPaths() {
   return langPaths();
@@ -18,10 +19,11 @@ const paths = Object.fromEntries(
   langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/`)]),
 ) as Record<Lang, string>;
 const featured = videos.items[0];
+const waikikiArt = getWaikikiArt();
 const captionsHint = t(lang, 'captionsHint') || undefined;
 ---
 <BaseLayout lang={lang} title={t(lang, 'siteName')} description={t(lang, 'tagline')} paths={paths} current="home">
-  <section class="hero">
+  <section class={waikikiArt ? "hero hero-with-scene" : "hero"}>
     <div>
       <p class="eyebrow">{t(lang, 'tagline')}</p>
       <h1>{t(lang, 'homeHero')}</h1>
@@ -31,7 +33,18 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
         <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>
       </div>
     </div>
-    <TikiPortrait size="hero" alt={t(lang, 'placeholderLabel')} />
+    {waikikiArt ? (
+      <figure class="hero-art">
+        <picture>
+          <source type="image/webp" srcset={waikikiArt.webpSrcset} sizes="(max-width: 900px) calc(100vw - 3rem), 900px" />
+          <img src={waikikiArt.src} srcset={waikikiArt.srcset} sizes="(max-width: 900px) calc(100vw - 3rem), 900px"
+            alt={t(lang, 'waikikiArtAlt')} width={waikikiArt.width} height={waikikiArt.height} />
+        </picture>
+        <figcaption class="tiny">{t(lang, 'waikikiArtCaption')}</figcaption>
+      </figure>
+    ) : (
+      <TikiPortrait size="hero" alt={t(lang, 'placeholderLabel')} />
+    )}
   </section>
 
   <section class="video-shelf">

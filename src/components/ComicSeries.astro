@@ -8,6 +8,7 @@ export interface ComicOverlay {
   width: number;
   height: number;
   text?: Record<Lang, string>;
+  chip?: boolean;
 }
 
 export interface ComicPanel {
@@ -64,7 +65,7 @@ function sources(image: string) {
               const role = ov.role ?? 'main';
               return text ? (
                 <p
-                  class={`comic-bubble comic-bubble-${role}`}
+                  class={`comic-bubble comic-bubble-${role}${ov.chip ? ' comic-bubble-chip' : ''}`}
                   style={`left:${ov.left}%;top:${ov.top}%;width:${ov.width}%;height:${ov.height}%;`}
                 >{text}</p>
               ) : null;

@@ -44,13 +44,14 @@ const copy = {
     {waikikiArt && (
       <figure class="waikiki-art">
         <picture>
-          {waikikiArt.webpSrcset && <source type="image/webp" srcset={waikikiArt.webpSrcset} />}
+          {waikikiArt.webpSrcset && <source type="image/webp" srcset={waikikiArt.webpSrcset} sizes="(max-width: 760px) calc(100vw - 2rem), 720px" />}
           <img
             src={waikikiArt.src}
             srcset={waikikiArt.srcset}
+            sizes="(max-width: 760px) calc(100vw - 2rem), 720px"
             alt={t(lang, 'waikikiArtAlt')}
-            width="720"
-            height="480"
+            width={waikikiArt.width}
+            height={waikikiArt.height}
             loading="lazy"
           />
         </picture>

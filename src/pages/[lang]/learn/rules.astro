@@ -10,8 +10,13 @@ const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/rules/`)])) as Record<Lang, string>;
 ---
 <BaseLayout lang={lang} title={t(lang, 'rulesTitle')} description={rulesComic.intro[lang]} paths={paths} current="rules">
-  <h1>{t(lang, 'rulesTitle')}</h1>
-  <p>{rulesComic.intro[lang]}</p>
+  <div class="page-hero comic-intro">
+    <img class="comic-mascot" src="/images/tiki/mascot-256.webp" srcset="/images/tiki/mascot-256.webp 256w, /images/tiki/mascot-512.webp 512w" sizes="88px" width="88" height="88" alt="" />
+    <div>
+      <h1>{t(lang, 'rulesTitle')}</h1>
+      <p>{rulesComic.intro[lang]}</p>
+    </div>
+  </div>
   <p class="callout">{t(lang, 'comicSeriesNote')}</p>
   <ComicSeries lang={lang} panels={rulesComic.panels} mode="rules" />
   <p>

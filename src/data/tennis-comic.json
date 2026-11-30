@@ -1,18 +1,32 @@
 {
   "intro": {
-    "zh": "我从网球转过来，发现有些挥拍习惯要改。下面八格对照：左边是容易带过来的网球习惯，右边是我正在练的匹克球打法。正式绘面会用同一套 Tiki 形象。",
-    "ja": "テニスから移って、直したい癖がいくつかあります。八コマの対比です。左がテニスでやってしまいがちなこと、右がいま練習しているピックルの打ち方。本画も同じTikiで描きます。",
-    "en": "Coming from tennis, I have had to unlearn a few swings. These eight panels contrast a tennis habit on one side with the pickleball way I am practicing on the other. Finished art will use the same Tiki character."
+    "zh": "我从网球转过来，发现有些挥拍习惯要改。下面八格对照：左边是容易带过来的网球习惯，右边是我正在练的匹克球打法。",
+    "ja": "テニスから移って、直したい癖がいくつかあります。八コマの対比です。左がテニスでやってしまいがちなこと、右がいま練習しているピックルの打ち方。",
+    "en": "Coming from tennis, I have had to unlearn a few swings. These eight panels contrast a tennis habit on the left with the pickleball way I am practicing on the right."
   },
   "panels": [
     {
       "id": "backswing",
-      "image": "/comics/tennis/01.png",
+      "image": "/comics/tennis/01.jpg",
       "title": {
         "zh": "挥拍幅度",
         "ja": "バックスイング",
         "en": "The backswing"
       },
+      "bubble": {
+        "zh": "网球的大引拍，在小场地上往往来不及。",
+        "ja": "大きなテイクバックは、このコートでは間に合わない。",
+        "en": "A big tennis backswing is often too slow here."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "大大地向后拉拍",
         "ja": "大きなバックスイング",
@@ -31,12 +45,26 @@
     },
     {
       "id": "overhit",
-      "image": "/comics/tennis/02.png",
+      "image": "/comics/tennis/02.jpg",
       "title": {
         "zh": "力量与手感",
         "ja": "力とコントロール",
         "en": "Power and touch"
       },
+      "bubble": {
+        "zh": "想一拍打死，不如先学会收力和放球。",
+        "ja": "一発で決めず、力を抜いて置く。",
+        "en": "Placement and soft hands beat overhitting."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "打得过重、过满",
         "ja": "打ちすぎる",
@@ -55,12 +83,26 @@
     },
     {
       "id": "baseline",
-      "image": "/comics/tennis/03.png",
+      "image": "/comics/tennis/03.jpg",
       "title": {
         "zh": "站位",
         "ja": "ポジション",
         "en": "Court position"
       },
+      "bubble": {
+        "zh": "第三拍之后往前走，守在厨房线后。",
+        "ja": "サードショットのあと、キッチンまで上がる。",
+        "en": "After the third shot, move up to the kitchen line."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "一直停在底线",
         "ja": "ベースラインに留まる",
@@ -79,12 +121,26 @@
     },
     {
       "id": "dink",
-      "image": "/comics/tennis/04.png",
+      "image": "/comics/tennis/04.jpg",
       "title": {
         "zh": "近网软球",
         "ja": "ディンク",
         "en": "The dink"
       },
+      "bubble": {
+        "zh": "厨房前的轻点叫 dink，要软、短、过网。",
+        "ja": "キッチン前のディンクは、柔らかく短く越える。",
+        "en": "The dink is a soft, short ball just over the net."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "没有轻点，只想发力",
         "ja": "ディンクを使わず力で押す",
@@ -103,12 +159,26 @@
     },
     {
       "id": "serve",
-      "image": "/comics/tennis/05.png",
+      "image": "/comics/tennis/05.jpg",
       "title": {
         "zh": "发球",
         "ja": "サーブ",
         "en": "The serve"
       },
+      "bubble": {
+        "zh": "不能上手大力发。凌空须下手，或用 drop serve。",
+        "ja": "頭上からのサーブはできない。下手かドロップサーブ。",
+        "en": "No overhead serve: go underhand, or use a drop serve."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "上手大力发球",
         "ja": "オーバーヘッドのサーブ",
@@ -127,12 +197,26 @@
     },
     {
       "id": "kitchen-feet",
-      "image": "/comics/tennis/06.png",
+      "image": "/comics/tennis/06.jpg",
       "title": {
         "zh": "厨房里的脚",
         "ja": "キッチンの足",
         "en": "Feet in the kitchen"
       },
+      "bubble": {
+        "zh": "脚还在厨房或踩线时，不能截击。",
+        "ja": "キッチンやラインに足があるままボレーはできない。",
+        "en": "Do not volley with a foot in the kitchen or on the line."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "脚还在厨房里就截击",
         "ja": "キッチンに足が入ったままボレー",
@@ -151,12 +235,26 @@
     },
     {
       "id": "topspin",
-      "image": "/comics/tennis/07.png",
+      "image": "/comics/tennis/07.jpg",
       "title": {
         "zh": "上旋",
         "ja": "トップスピン",
         "en": "Topspin"
       },
+      "bubble": {
+        "zh": "塑料球上，平打或只带一点点上旋更稳。",
+        "ja": "このボールではフラット、または軽いトップスピン。",
+        "en": "A flat or lightly topspin drive works better here."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "很重的上旋抽球",
         "ja": "強いトップスピン",
@@ -175,26 +273,40 @@
     },
     {
       "id": "grip",
-      "image": "/comics/tennis/08.png",
+      "image": "/comics/tennis/08.jpg",
       "title": {
         "zh": "握拍",
         "ja": "グリップ",
         "en": "The grip"
       },
+      "bubble": {
+        "zh": "我在练大陆式握拍、放松握。",
+        "ja": "コンチネンタルグリップ・力を抜いて握る。",
+        "en": "I am practicing a continental grip, relaxed hold."
+      },
+      "overlays": [
+        {
+          "role": "main",
+          "left": 5.4,
+          "top": 2.6,
+          "width": 89.2,
+          "height": 8.4
+        }
+      ],
       "tennis": {
         "zh": "握得很紧的西方式握拍",
         "ja": "きついウエスタングリップ",
         "en": "A tight western grip"
       },
       "pickleball": {
-        "zh": "放松的大陆式握拍",
-        "ja": "力を抜いたコンチネンタル",
-        "en": "A relaxed continental grip"
+        "zh": "大陆式握拍、放松握",
+        "ja": "コンチネンタルグリップ・力を抜いて握る",
+        "en": "A continental grip, relaxed hold"
       },
       "caption": {
-        "zh": "很多入门介绍会建议大陆式握拍，方便切换截击和轻点。我自己从较西方式的网球握拍改过来，手还在适应。这不是唯一正确的握法，只是我正在练的一种。",
-        "ja": "入門ではコンチネンタルグリップをすすめられることが多いです。ボレーもディンクも切り替えやすいからです。テニスのウエスタン寄りから変えていて、まだ手が慣れません。これが唯一の正解だとは思っていません。いま練習している持ち方です。",
-        "en": "Many beginner guides suggest a continental grip, which makes it easier to switch between volleys and dinks. I am moving away from a tighter western tennis grip, and my hand is still adapting. I do not treat this as the only correct grip, just the one I am practicing."
+        "zh": "很多入门介绍会建议大陆式握拍、放松握，方便切换截击和轻点。我自己从较西方式的网球握拍改过来，手还在适应。这不是唯一正确的握法，只是我正在练的一种。",
+        "ja": "入門ではコンチネンタルグリップ・力を抜いて握る持ち方をすすめられることが多いです。ボレーもディンクも切り替えやすいからです。テニスのウエスタン寄りから変えていて、まだ手が慣れません。これが唯一の正解だとは思っていません。いま練習している持ち方です。",
+        "en": "Many beginner guides suggest a continental grip, relaxed hold, which makes it easier to switch between volleys and dinks. I am moving away from a tighter western tennis grip, and my hand is still adapting. I do not treat this as the only correct grip, just the one I am practicing."
       }
     }
   ]

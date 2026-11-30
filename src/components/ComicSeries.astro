@@ -1,12 +1,22 @@
 ---
 import type { Lang } from '../i18n/ui';
-import { t } from '../i18n/ui';
+
+export interface ComicOverlay {
+  role?: 'main' | 'callout' | 'label';
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+  text?: Record<Lang, string>;
+}
 
 export interface ComicPanel {
   id: string;
   image: string;
   title: Record<Lang, string>;
   caption: Record<Lang, string>;
+  bubble?: Record<Lang, string>;
+  overlays?: ComicOverlay[];
   tennis?: Record<Lang, string>;
   pickleball?: Record<Lang, string>;
 }
@@ -17,30 +27,58 @@ interface Props {
   mode?: 'rules' | 'tennis';
 }
 const { lang, panels, mode = 'rules' } = Astro.props;
+
+function sources(image: string) {
+  const webp = image.replace(/\.jpg$/i, '.webp');
+  const jpg2x = image.replace(/\.jpg$/i, '@2x.jpg');
+  const webp2x = image.replace(/\.jpg$/i, '@2x.webp');
+  return { webp, jpg2x, webp2x };
+}
 ---
 <ol class="comic-series">
-  {panels.map((panel, index) => (
-    <li class="comic-group" id={panel.id}>
-      <p class="comic-index">{String(index + 1).padStart(2, '0')}</p>
-      <h2>{panel.title[lang]}</h2>
-      <figure>
-        <div class="comic-frame">
-          <img
-            src={panel.image}
-            srcset={`${panel.image} 1x, ${panel.image.replace('.png', '@2x.png')} 2x`}
-            alt={`${panel.title[lang]} — ${t(lang, 'comicPlaceholder')}`}
-            width="800"
-            height="800"
-          />
-        </div>
-        {mode === 'tennis' && panel.tennis && panel.pickleball && (
-          <div class="comic-compare">
-            <p><span class="mark-no" aria-hidden="true">✗</span><span class="tiny">{t(lang, 'habitMarkTennis')}: </span>{panel.tennis[lang]}</p>
-            <p><span class="mark-yes" aria-hidden="true">✓</span><span class="tiny">{t(lang, 'habitMarkPickle')}: </span>{panel.pickleball[lang]}</p>
+  {panels.map((panel, index) => {
+    const src = sources(panel.image);
+    return (
+      <li class="comic-group" id={panel.id}>
+        <p class="comic-index">{String(index + 1).padStart(2, '0')}</p>
+        <h2>{panel.title[lang]}</h2>
+        <figure>
+          <div class="comic-frame">
+            <picture>
+              <source
+                type="image/webp"
+                srcset={`${src.webp} 800w, ${src.webp2x} 1600w`}
+                sizes="(max-width: 640px) calc(100vw - 2rem), 640px"
+              />
+              <img
+                src={panel.image}
+                srcset={`${panel.image} 800w, ${src.jpg2x} 1600w`}
+                sizes="(max-width: 640px) calc(100vw - 2rem), 640px"
+                alt={panel.title[lang]}
+                width="800"
+                height="800"
+              />
+            </picture>
+            {panel.overlays?.map((ov) => {
+              const text = ov.text?.[lang] ?? panel.bubble?.[lang] ?? '';
+              const role = ov.role ?? 'main';
+              return text ? (
+                <p
+                  class={`comic-bubble comic-bubble-${role}`}
+                  style={`left:${ov.left}%;top:${ov.top}%;width:${ov.width}%;height:${ov.height}%;`}
+                >{text}</p>
+              ) : null;
+            })}
           </div>
-        )}
-        <figcaption>{panel.caption[lang]}</figcaption>
-      </figure>
-    </li>
-  ))}
+          {mode === 'tennis' && panel.tennis && panel.pickleball && (
+            <div class="comic-compare">
+              <p><span class="mark-no" aria-hidden="true">✗</span><span class="tiny">{panel.tennis[lang]}</span></p>
+              <p><span class="mark-yes" aria-hidden="true">✓</span><span class="tiny">{panel.pickleball[lang]}</span></p>
+            </div>
+          )}
+          <figcaption>{panel.caption[lang]}</figcaption>
+        </figure>
+      </li>
+    );
+  })}
 </ol>

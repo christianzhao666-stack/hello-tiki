@@ -1,6 +1,6 @@
 # Hello Masami
 
-Chris 的独立个人博客：匹克球爱好者笔记，中文、日文、英文三个完整版本。站上的原创形象叫 Tiki。
+Masami 的独立个人博客：匹克球爱好者笔记，中文、日文、英文三个完整版本。
 
 生产地址：https://hellomasami.pages.dev  
 代码仓库仍为 `christianzhao666-stack/hello-tiki`。

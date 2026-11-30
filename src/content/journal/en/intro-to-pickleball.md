@@ -10,7 +10,7 @@ tags: [intro, kitchen]
 status: published
 ---
 
-I am Chris. After years of tennis, I started playing pickleball. When a friend first invited me, I assumed it would just be tennis on a smaller court. Standing on the court, I found that the rhythm, the positions, and the feel of the ball were all different.
+I am Masami. After years of tennis, I started playing pickleball. When a friend first invited me, I assumed it would just be tennis on a smaller court. Standing on the court, I found that the rhythm, the positions, and the feel of the ball were all different.
 
 The court is much smaller than a tennis court, and the net is a little lower. The paddle is solid, with no strings. The ball is hard plastic with holes, and it makes a sharp, light sound on the paddle. Doubles is the usual format; singles is played too. These are things I have seen again and again, and they match the common descriptions I have read since.
 

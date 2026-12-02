@@ -3,7 +3,7 @@ title: 进攻性丁克，不是手上再加一把力
 description: 今天读到一篇讲进攻性丁克的短文，才发现自己一直把「进攻」理解成推得更狠。把力量、旋转和落点记下来，下次上场对着练。
 slug: aggressive-dink
 translationKey: aggressive-dink
-lang: zh
+lang: zh-cn
 date: 2026-12-02
 category: diary
 tags: [dink, kitchen, practice]

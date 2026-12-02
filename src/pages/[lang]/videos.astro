@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
+import VideoEmbed from '../../components/VideoEmbed.astro';
 import { t, langs, type Lang } from '../../i18n/ui';
 import { langPaths, parseLang, switchLangPath } from '../../i18n/utils';
 import videos from '../../data/videos.json';
@@ -22,20 +22,12 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
     <p>{t(lang, 'highlightsLead')}</p>
     <div class="yt-grid">
       {videos.highlights.map((item) => (
-        <YouTubeEmbed
-          lang={lang}
-          id={item.id}
-          title={item.title[lang]}
-          eventLabel={item.event[lang]}
-          channel={item.channel}
-          duration={item.duration}
-          captionsHint={captionsHint}
-        />
+        <VideoEmbed lang={lang} item={item} showEvent captionsHint={captionsHint} />
       ))}
     </div>
     <p class="tiny channel-links">
       {t(lang, 'highlightsMore')}
-      {videos.highlightChannels.map((ch, i) => (
+      {(lang === 'zh-cn' ? videos.highlightChannelsBilibili : videos.highlightChannels).map((ch, i) => (
         <>
           {i > 0 && ' · '}
           <a href={ch.url} rel="noreferrer">{ch.name}</a>
@@ -49,31 +41,16 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
     <p>{t(lang, 'tipsLead')}</p>
     <div class="yt-grid">
       {videos.tips.map((item) => (
-        <YouTubeEmbed
-          lang={lang}
-          id={item.id}
-          title={item.title[lang]}
-          channel={item.channel}
-          duration={item.duration}
-          captionsHint={captionsHint}
-        />
+        <VideoEmbed lang={lang} item={item} captionsHint={captionsHint} />
       ))}
     </div>
-    <p class="tiny"><a href={videos.tipsChannel.url} rel="noreferrer">{t(lang, 'tipsMore')}</a></p>
+    <p class="tiny"><a href={(lang === 'zh-cn' ? videos.tipsChannelBilibili : videos.tipsChannel).url} rel="noreferrer">{t(lang, 'tipsMore')}</a></p>
   </section>
 
   <section class="video-shelf">
     <h2>{t(lang, 'introVideosTitle')}</h2>
     {videos.items.map((item) => (
-      <YouTubeEmbed
-        lang={lang}
-        id={item.id}
-        title={item.title[lang]}
-        channel={item.channel}
-        duration={item.duration}
-        note={t(lang, 'curatedNote')}
-        captionsHint={captionsHint}
-      />
+      <VideoEmbed lang={lang} item={item} note={t(lang, 'curatedNote')} captionsHint={captionsHint} />
     ))}
   </section>
 </BaseLayout>

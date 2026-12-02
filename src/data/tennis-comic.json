@@ -1,6 +1,7 @@
 {
   "intro": {
-    "zh": "我从网球转过来，发现有些挥拍习惯要改。下面八格对照：左边是容易带过来的网球习惯，右边是我正在练的匹克球打法。",
+    "zh-hant": "我從網球轉過來，發現有些揮拍習慣要改。下面八格對照：左邊是容易帶過來的網球習慣，右邊是我正在練的匹克球打法。",
+    "zh-cn": "我从网球转过来，发现有些挥拍习惯要改。下面八格对照：左边是容易带过来的网球习惯，右边是我正在练的匹克球打法。",
     "ja": "テニスから移って、直したい癖がいくつかあります。八コマの対比です。左がテニスでやってしまいがちなこと、右がいま練習しているピックルの打ち方。",
     "en": "Coming from tennis, I have had to unlearn a few swings. These eight panels contrast a tennis habit on the left with the pickleball way I am practicing on the right."
   },
@@ -9,12 +10,14 @@
       "id": "backswing",
       "image": "/comics/tennis/01.jpg",
       "title": {
-        "zh": "挥拍幅度",
+        "zh-hant": "揮拍幅度",
+        "zh-cn": "挥拍幅度",
         "ja": "バックスイング",
         "en": "The backswing"
       },
       "bubble": {
-        "zh": "网球的大引拍，在小场地上往往来不及。",
+        "zh-hant": "網球的大引拍，在小場地上往往來不及。",
+        "zh-cn": "网球的大引拍，在小场地上往往来不及。",
         "ja": "大きなテイクバックは、このコートでは間に合わない。",
         "en": "A big tennis backswing is often too slow here."
       },
@@ -28,17 +31,20 @@
         }
       ],
       "tennis": {
-        "zh": "大大地向后拉拍",
+        "zh-hant": "大大地向後拉拍",
+        "zh-cn": "大大地向后拉拍",
         "ja": "大きなバックスイング",
         "en": "A big backswing"
       },
       "pickleball": {
-        "zh": "收短挥拍，拍面留在身前",
+        "zh-hant": "收短揮拍，拍面留在身前",
+        "zh-cn": "收短挥拍，拍面留在身前",
         "ja": "コンパクトに、パドルは体の前に",
         "en": "A compact swing, paddle in front"
       },
       "caption": {
-        "zh": "网球那一下长引拍，在小场地上往往来不及。我现在尽量把拍子留在身前，动作做小。",
+        "zh-hant": "網球那一下長引拍，在小場地上往往來不及。我現在儘量把拍子留在身前，動作做小。",
+        "zh-cn": "网球那一下长引拍，在小场地上往往来不及。我现在尽量把拍子留在身前，动作做小。",
         "ja": "テニスの大きなテイクバックは、この狭いコートでは間に合いません。パドルを体の前に置いて、小さく振る練習をしています。",
         "en": "The long tennis take-back is often too slow on this smaller court. I am trying to keep the paddle in front and shorten the swing."
       }
@@ -47,12 +53,14 @@
       "id": "overhit",
       "image": "/comics/tennis/02.jpg",
       "title": {
-        "zh": "力量与手感",
+        "zh-hant": "力量與手感",
+        "zh-cn": "力量与手感",
         "ja": "力とコントロール",
         "en": "Power and touch"
       },
       "bubble": {
-        "zh": "想一拍打死，不如先学会收力和放球。",
+        "zh-hant": "想一拍打死，不如先學會收力和放球。",
+        "zh-cn": "想一拍打死，不如先学会收力和放球。",
         "ja": "一発で決めず、力を抜いて置く。",
         "en": "Placement and soft hands beat overhitting."
       },
@@ -66,17 +74,20 @@
         }
       ],
       "tennis": {
-        "zh": "打得过重、过满",
+        "zh-hant": "打得過重、過滿",
+        "zh-cn": "打得过重、过满",
         "ja": "打ちすぎる",
         "en": "Overhitting"
       },
       "pickleball": {
-        "zh": "控制落点，学会软手",
+        "zh-hant": "控制落點，學會軟手",
+        "zh-cn": "控制落点，学会软手",
         "ja": "コントロールとソフトハンド",
         "en": "Control and soft hands"
       },
       "caption": {
-        "zh": "想一拍打死，球很容易出界或送分。匹克球更要收力，把球放到对方为难的地方。",
+        "zh-hant": "想一拍打死，球很容易出界或送分。匹克球更要收力，把球放到對方為難的地方。",
+        "zh-cn": "想一拍打死，球很容易出界或送分。匹克球更要收力，把球放到对方为难的地方。",
         "ja": "一発で決めようとすると、アウトか簡単に返されてしまいます。力を抜いて、相手が困る場所に置くほうが大事です。",
         "en": "Trying to end the point in one swing often means going long or giving away a free ball. I am practicing taking speed off and placing the ball."
       }
@@ -85,12 +96,14 @@
       "id": "baseline",
       "image": "/comics/tennis/03.jpg",
       "title": {
-        "zh": "站位",
+        "zh-hant": "站位",
+        "zh-cn": "站位",
         "ja": "ポジション",
         "en": "Court position"
       },
       "bubble": {
-        "zh": "第三拍之后往前走，守在厨房线后。",
+        "zh-hant": "第三拍之後往前走，守在廚房線後。",
+        "zh-cn": "第三拍之后往前走，守在厨房线后。",
         "ja": "サードショットのあと、キッチンまで上がる。",
         "en": "After the third shot, move up to the kitchen line."
       },
@@ -109,7 +122,8 @@
           "width": 16.4,
           "height": 5.35,
           "text": {
-            "zh": "底线",
+            "zh-hant": "底線",
+            "zh-cn": "底线",
             "ja": "ベースライン",
             "en": "Baseline"
           }
@@ -121,24 +135,28 @@
           "width": 9.7,
           "height": 5.35,
           "text": {
-            "zh": "厨房线",
+            "zh-hant": "廚房線",
+            "zh-cn": "厨房线",
             "ja": "キッチン",
             "en": "Kitchen"
           }
         }
       ],
       "tennis": {
-        "zh": "一直停在底线",
+        "zh-hant": "一直停在底線",
+        "zh-cn": "一直停在底线",
         "ja": "ベースラインに留まる",
         "en": "Staying at the baseline"
       },
       "pickleball": {
-        "zh": "跟上去，站到厨房线后面",
+        "zh-hant": "跟上去，站到廚房線後面",
+        "zh-cn": "跟上去，站到厨房线后面",
         "ja": "キッチンラインまで上がる",
         "en": "Moving up to the kitchen line"
       },
       "caption": {
-        "zh": "网球可以在底线对拉很久。匹克球里，第三拍之后我应该往前走，守在厨房线后。",
+        "zh-hant": "網球可以在底線對拉很久。匹克球裡，第三拍之後我應該往前走，守在廚房線後。",
+        "zh-cn": "网球可以在底线对拉很久。匹克球里，第三拍之后我应该往前走，守在厨房线后。",
         "ja": "テニスならベースラインで長くラリーできます。ピックルでは、サードショットのあと前に出て、キッチンの後ろに立つべきだと繰り返しています。",
         "en": "Tennis rallies can live on the baseline. In pickleball I keep reminding myself to move up after the third shot and hold the kitchen line."
       }
@@ -147,12 +165,14 @@
       "id": "dink",
       "image": "/comics/tennis/04.jpg",
       "title": {
-        "zh": "近网软球",
+        "zh-hant": "近網軟球",
+        "zh-cn": "近网软球",
         "ja": "ディンク",
         "en": "The dink"
       },
       "bubble": {
-        "zh": "厨房前的轻点叫 dink，要软、短、过网。",
+        "zh-hant": "廚房前的輕點叫 dink，要軟、短、過網。",
+        "zh-cn": "厨房前的轻点叫 dink，要软、短、过网。",
         "ja": "キッチン前のディンクは、柔らかく短く越える。",
         "en": "The dink is a soft, short ball just over the net."
       },
@@ -166,17 +186,20 @@
         }
       ],
       "tennis": {
-        "zh": "没有轻点，只想发力",
+        "zh-hant": "沒有輕點，只想發力",
+        "zh-cn": "没有轻点，只想发力",
         "ja": "ディンクを使わず力で押す",
         "en": "No dinks, just hitting through"
       },
       "pickleball": {
-        "zh": "在网前轻轻对点",
+        "zh-hant": "在網前輕輕對點",
+        "zh-cn": "在网前轻轻对点",
         "ja": "ネット際のソフトなディンク",
         "en": "Soft dinking at the net"
       },
       "caption": {
-        "zh": "厨房前面的轻点叫 dink，网球里几乎没有完全对应的一拍。软、短、过网，是我练得最多的。",
+        "zh-hant": "廚房前面的輕點叫 dink，網球裡幾乎沒有完全對應的一拍。軟、短、過網，是我練得最多的。",
+        "zh-cn": "厨房前面的轻点叫 dink，网球里几乎没有完全对应的一拍。软、短、过网，是我练得最多的。",
         "ja": "キッチン前の小さなタッチ、ディンクは、テニスにはちょうど同じショットがありません。柔らかく、短く、ネットを越えさせる。いちばん練習しています。",
         "en": "The dink barely exists in tennis. A soft, short ball just over the net, traded at the kitchen, is the shot I practice most."
       }
@@ -185,12 +208,14 @@
       "id": "serve",
       "image": "/comics/tennis/05.jpg",
       "title": {
-        "zh": "发球",
+        "zh-hant": "發球",
+        "zh-cn": "发球",
         "ja": "サーブ",
         "en": "The serve"
       },
       "bubble": {
-        "zh": "不能上手大力发。凌空须下手，或用 drop serve。",
+        "zh-hant": "不能上手大力發。凌空須下手，或用 drop serve。",
+        "zh-cn": "不能上手大力发。凌空须下手，或用 drop serve。",
         "ja": "頭上からのサーブはできない。下手かドロップサーブ。",
         "en": "No overhead serve: go underhand, or use a drop serve."
       },
@@ -204,17 +229,20 @@
         }
       ],
       "tennis": {
-        "zh": "上手大力发球",
+        "zh-hant": "上手大力發球",
+        "zh-cn": "上手大力发球",
         "ja": "オーバーヘッドのサーブ",
         "en": "An overhead serve"
       },
       "pickleball": {
-        "zh": "下手凌空发球，或先落地的 drop serve",
+        "zh-hant": "下手凌空發球，或先落地的 drop serve",
+        "zh-cn": "下手凌空发球，或先落地的 drop serve",
         "ja": "下手のボレーサーブ、またはドロップサーブ",
         "en": "A volley serve underhand, or a drop serve"
       },
       "caption": {
-        "zh": "不能像网球那样把手举过头顶发球。如果是凌空发球（volley serve），必须由下向上，击球点在腰部以下。也可以用 drop serve：球先落地弹起后再打，这时不再受下手和腰部以下的限制。",
+        "zh-hant": "不能像網球那樣把手舉過頭頂發球。如果是凌空發球（volley serve），必須由下向上，擊球點在腰部以下。也可以用 drop serve：球先落地彈起後再打，這時不再受下手和腰部以下的限制。",
+        "zh-cn": "不能像网球那样把手举过头顶发球。如果是凌空发球（volley serve），必须由下向上，击球点在腰部以下。也可以用 drop serve：球先落地弹起后再打，这时不再受下手和腰部以下的限制。",
         "ja": "テニスのように頭の上からサーブはできません。ボレーサーブなら下手打ちで、腰より下で当てる必要があります。ドロップサーブも認められていて、ボールを一度バウンドさせてから打てば、下手や腰の高さの制限は適用されません。",
         "en": "You cannot serve from above your head the way tennis allows. A volley serve has to be underhand, with contact below the waist. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply."
       }
@@ -223,12 +251,14 @@
       "id": "kitchen-feet",
       "image": "/comics/tennis/06.jpg",
       "title": {
-        "zh": "厨房里的脚",
+        "zh-hant": "廚房裡的腳",
+        "zh-cn": "厨房里的脚",
         "ja": "キッチンの足",
         "en": "Feet in the kitchen"
       },
       "bubble": {
-        "zh": "脚还在厨房或踩线时，不能截击。",
+        "zh-hant": "腳還在廚房或踩線時，不能截擊。",
+        "zh-cn": "脚还在厨房或踩线时，不能截击。",
         "ja": "キッチンやラインに足があるままボレーはできない。",
         "en": "Do not volley with a foot in the kitchen or on the line."
       },
@@ -242,17 +272,20 @@
         }
       ],
       "tennis": {
-        "zh": "脚还在厨房里就截击",
+        "zh-hant": "腳還在廚房裡就截擊",
+        "zh-cn": "脚还在厨房里就截击",
         "ja": "キッチンに足が入ったままボレー",
         "en": "Volleying with feet in the kitchen"
       },
       "pickleball": {
-        "zh": "先看自己的脚再出手",
+        "zh-hant": "先看自己的腳再出手",
+        "zh-cn": "先看自己的脚再出手",
         "ja": "まず足を確認してから打つ",
         "en": "Checking your feet first"
       },
       "caption": {
-        "zh": "网球网前可以贴得很近再拦。匹克球里，脚还在厨房或踩线时不能截击。我现在会先看一眼脚再挥拍。",
+        "zh-hant": "網球網前可以貼得很近再攔。匹克球裡，腳還在廚房或踩線時不能截擊。我現在會先看一眼腳再揮拍。",
+        "zh-cn": "网球网前可以贴得很近再拦。匹克球里，脚还在厨房或踩线时不能截击。我现在会先看一眼脚再挥拍。",
         "ja": "テニスのネット前はかなり近づいてボレーできます。ピックルでは、キッチンやラインに足があるままボレーできません。打つ前に足を見る癖をつけています。",
         "en": "Tennis lets you crowd the net and volley. In pickleball, a volley with a foot in the kitchen or on the line is a fault. I try to check my feet before I swing."
       }
@@ -261,12 +294,14 @@
       "id": "topspin",
       "image": "/comics/tennis/07.jpg",
       "title": {
-        "zh": "上旋",
+        "zh-hant": "上旋",
+        "zh-cn": "上旋",
         "ja": "トップスピン",
         "en": "Topspin"
       },
       "bubble": {
-        "zh": "塑料球上，平打或只带一点点上旋更稳。",
+        "zh-hant": "塑膠球上，平打或只帶一點點上旋更穩。",
+        "zh-cn": "塑料球上，平打或只带一点点上旋更稳。",
         "ja": "このボールではフラット、または軽いトップスピン。",
         "en": "A flat or lightly topspin drive works better here."
       },
@@ -280,17 +315,20 @@
         }
       ],
       "tennis": {
-        "zh": "很重的上旋抽球",
+        "zh-hant": "很重的上旋抽球",
+        "zh-cn": "很重的上旋抽球",
         "ja": "強いトップスピン",
         "en": "Heavy topspin"
       },
       "pickleball": {
-        "zh": "平打，或只带一点点上旋",
+        "zh-hant": "平打，或只帶一點點上旋",
+        "zh-cn": "平打，或只带一点点上旋",
         "ja": "フラット、または軽いトップスピン",
         "en": "A flat or lightly topspin drive"
       },
       "caption": {
-        "zh": "网球的强上旋在塑料球上不一定好使，拍面也不同。我更多用比较平的驱动球，需要时才带一点旋转。不同球拍手感会差很多，这一点我仍在摸索。",
+        "zh-hant": "網球的強上旋在塑膠球上不一定好使，拍面也不同。我更多用比較平的驅動球，需要時才帶一點旋轉。不同球拍手感會差很多，這一點我仍在摸索。",
+        "zh-cn": "网球的强上旋在塑料球上不一定好使，拍面也不同。我更多用比较平的驱动球，需要时才带一点旋转。不同球拍手感会差很多，这一点我仍在摸索。",
         "ja": "テニスの強いトップスピンは、このプラスチックボールでは同じようにはいきません。フラット寄りのドライブを基本に、必要なときだけ少し回転をかけます。パドルによって感触が違うので、まだ研究中です。",
         "en": "Heavy tennis topspin does not always translate on a plastic ball, or with a solid paddle. I am using a flatter drive, and only a little spin when I need it. This still varies a lot by paddle, so I am still figuring it out."
       }
@@ -299,12 +337,14 @@
       "id": "grip",
       "image": "/comics/tennis/08.jpg",
       "title": {
-        "zh": "握拍",
+        "zh-hant": "握拍",
+        "zh-cn": "握拍",
         "ja": "グリップ",
         "en": "The grip"
       },
       "bubble": {
-        "zh": "我在练大陆式握拍、放松握。",
+        "zh-hant": "我在練大陸式握拍、放鬆握。",
+        "zh-cn": "我在练大陆式握拍、放松握。",
         "ja": "コンチネンタルグリップ・力を抜いて握る。",
         "en": "I am practicing a continental grip, relaxed hold."
       },
@@ -318,17 +358,20 @@
         }
       ],
       "tennis": {
-        "zh": "握得很紧的西方式握拍",
+        "zh-hant": "握得很緊的西方式握拍",
+        "zh-cn": "握得很紧的西方式握拍",
         "ja": "きついウエスタングリップ",
         "en": "A tight western grip"
       },
       "pickleball": {
-        "zh": "大陆式握拍、放松握",
+        "zh-hant": "大陸式握拍、放鬆握",
+        "zh-cn": "大陆式握拍、放松握",
         "ja": "コンチネンタルグリップ・力を抜いて握る",
         "en": "A continental grip, relaxed hold"
       },
       "caption": {
-        "zh": "很多入门介绍会建议大陆式握拍、放松握，方便切换截击和轻点。我自己从较西方式的网球握拍改过来，手还在适应。这不是唯一正确的握法，只是我正在练的一种。",
+        "zh-hant": "很多入門介紹會建議大陸式握拍、放鬆握，方便切換截擊和輕點。我自己從較西方式的網球握拍改過來，手還在適應。這不是唯一正確的握法，只是我正在練的一種。",
+        "zh-cn": "很多入门介绍会建议大陆式握拍、放松握，方便切换截击和轻点。我自己从较西方式的网球握拍改过来，手还在适应。这不是唯一正确的握法，只是我正在练的一种。",
         "ja": "入門ではコンチネンタルグリップ・力を抜いて握る持ち方をすすめられることが多いです。ボレーもディンクも切り替えやすいからです。テニスのウエスタン寄りから変えていて、まだ手が慣れません。これが唯一の正解だとは思っていません。いま練習している持ち方です。",
         "en": "Many beginner guides suggest a continental grip, relaxed hold, which makes it easier to switch between volleys and dinks. I am moving away from a tighter western tennis grip, and my hand is still adapting. I do not treat this as the only correct grip, just the one I am practicing."
       }

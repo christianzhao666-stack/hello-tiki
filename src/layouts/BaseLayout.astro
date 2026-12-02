@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { langLocale, t, langs, type Lang } from '../i18n/ui';
+import { defaultLang, langLocale, ogLocale, t, langs, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -18,6 +18,13 @@ const siteOrigin = Astro.site?.origin ?? 'https://hellomasami.pages.dev';
 const canonical = new URL(Astro.url.pathname, siteOrigin).href;
 const ogImage = new URL('/images/tiki/tiki-full-960.jpg', siteOrigin).href;
 const abs = (path: string) => new URL(path, siteOrigin).href;
+
+// Google Fonts for every edition except zh-cn, which is self-hosted (public/fonts) and mainland-friendly.
+const googleFonts: Record<string, string> = {
+  'zh-hant': 'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap',
+  other: 'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+SC:wght@400;500;700&family=Nunito:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap',
+};
+const fontHref = lang === 'zh-cn' ? undefined : (googleFonts[lang] ?? googleFonts.other);
 ---
 <!doctype html>
 <html lang={langLocale[lang]}>
@@ -32,17 +39,26 @@ const abs = (path: string) => new URL(path, siteOrigin).href;
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    {fontHref ? (
+      <>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href={fontHref} />
+      </>
+    ) : (
+      <link rel="stylesheet" href="/fonts/fonts.css" />
+    )}
     <link rel="alternate" type="application/rss+xml" title={siteName} href={abs(`/${lang}/rss.xml`)} />
-    {langs.map((item) => <link rel="alternate" hreflang={item} href={abs(paths[item])} />)}
-    <link rel="alternate" hreflang="x-default" href={abs(paths.zh)} />
+    {langs.map((item) => <link rel="alternate" hreflang={langLocale[item]} href={abs(paths[item])} />)}
+    <link rel="alternate" hreflang="x-default" href={abs(paths[defaultLang])} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content={langLocale[lang].replace('-', '_')} />
+    <meta property="og:locale" content={ogLocale[lang]} />
     {langs.filter((item) => item !== lang).map((item) => (
-      <meta property="og:locale:alternate" content={langLocale[item].replace('-', '_')} />
+      <meta property="og:locale:alternate" content={ogLocale[item]} />
     ))}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:type" content="image/jpeg" />

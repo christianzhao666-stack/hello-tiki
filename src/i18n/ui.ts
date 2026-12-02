@@ -1,109 +1,44 @@
-export const langs = ['zh', 'ja', 'en'] as const;
-export type Lang = (typeof langs)[number];
+import { zhUi, zhCategoryLabels, zhCnUiOverrides } from './zh';
+import { zhHantUi, zhHantCategoryLabels } from './zh-hant';
+
+// Editions: Traditional Chinese (default), Simplified Chinese, Japanese, English.
+// CN_STANDALONE=1 builds only the Simplified edition (see tools/build-cn.mjs).
+export const CN_STANDALONE = process.env.CN_STANDALONE === '1';
+export const allLangs = ['zh-hant', 'zh-cn', 'ja', 'en'] as const;
+export type Lang = (typeof allLangs)[number];
+export const langs: readonly Lang[] = CN_STANDALONE ? ['zh-cn'] : allLangs;
 
 export const langNames: Record<Lang, string> = {
-  zh: '中文',
+  'zh-hant': '繁體中文',
+  'zh-cn': '简体中文',
   ja: '日本語',
   en: 'English',
 };
 
+// BCP 47 tags for <html lang>, hreflang, and RSS <language>.
 export const langLocale: Record<Lang, string> = {
-  zh: 'zh-Hans',
+  'zh-hant': 'zh-Hant',
+  'zh-cn': 'zh-Hans',
   ja: 'ja',
   en: 'en',
 };
 
-export const defaultLang: Lang = 'zh';
+export const ogLocale: Record<Lang, string> = {
+  'zh-hant': 'zh_TW',
+  'zh-cn': 'zh_CN',
+  ja: 'ja',
+  en: 'en',
+};
+
+export const defaultLang: Lang = CN_STANDALONE ? 'zh-cn' : 'zh-hant';
 
 export function isLang(value: string | undefined): value is Lang {
-  return value === 'zh' || value === 'ja' || value === 'en';
+  return (allLangs as readonly string[]).includes(value ?? '');
 }
 
 const ui = {
-  zh: {
-    siteName: 'Hello Masami',
-    tagline: '一个匹克球爱好者的涨球小日记',
-    author: 'Masami',
-    navHome: '首页',
-    navJournal: '日志',
-    navIntro: '入门',
-    navRules: '规则漫画',
-    navTennis: '网球转匹克',
-    navVideos: '视频',
-    navAbout: '关于',
-    navContact: '联系与订阅',
-    langLabel: '语言',
-    latestPosts: '最新日志',
-    allPosts: '全部日志',
-    readMore: '继续阅读',
-    featuredVideo: '本周视频',
-    introTeaserTitle: '匹克球是什么',
-    introTeaserBody: '一块小场地、一只带孔的塑料球，还有一条叫「厨房」的线。我从网球转过来，正在边打边学，也把记下的东西放在这里。',
-    introLink: '阅读入门',
-    rulesLink: '看规则漫画',
-    tennisTeaserTitle: '从网球到匹克球',
-    tennisTeaserBody: '有些网球习惯很有用，有些会在厨房线前面帮倒忙。我把常见的八个对照画成了漫画。',
-    tennisLink: '看对照漫画',
-    aboutTeaserTitle: '我是 Masami',
-    aboutTeaserBody: '双子座 · INTJ。情不知所起，一网而深，虽然我依然爱网球。这本日记，留给同样在学的朋友。',
-    aboutLink: '关于 Hello Masami',
-    subscribeTitle: '订阅更新',
-    subscribeBody: '邮件订阅还没有接后台。你可以先用 RSS，或在联系页留下邮箱，功能就绪后我再开通。',
-    subscribeCta: '去联系页',
-    rss: 'RSS',
-    footerNote: 'Hello Masami 是完全独立的个人网站，不依托社交平台。',
-    placeholderLabel: 'Masami',
-    comicPlaceholder: '漫画',
-    journalTitle: '日志',
-    journalLead: '我把打球、学习和日常记在这里。三语版本会一起更新。',
-    categoryLabel: '分类',
-    postedOn: '发布于',
-    related: '相关页面',
-    translationMissing: '这篇的这个语言版本还在翻译，你可以先阅读下面的语言。',
-    aboutTitle: '关于 Hello Masami',
-    introTitle: '匹克球入门',
-    rulesTitle: '规则漫画',
-    tennisTitle: '网球转匹克',
-    videosTitle: '视频',
-    contactTitle: '联系与订阅',
-    subscribeTitlePage: '订阅',
-    videosLead: '先把好的比赛高光和短一点的技巧片放在这里。都是官方或可靠来源，片长不超过五分钟；点击后才会加载播放器。我自己拍的视频，以后再补。',
-    curatedNote: '精选视频，不是我拍的。',
-    ownVideosSoon: '我的视频即将更新。',
-    highlightsTitle: '精彩赛事高光集锦',
-    highlightsLead: '有些分我会反复看：不是为了崇拜，是想确认——原来球还可以这么走。',
-    highlightsMore: '更多高光，可去这些官方频道看：',
-    tipsTitle: '训练技巧',
-    tipsLead: '厨房线前面，我最需要的不是再挥重一点，是有人把动作拆开，轻轻放回我手里。',
-    tipsMore: '更多技巧，可看美国匹克球协会频道。',
-    captionsHint: '如无中文字幕，可点击设置 → 字幕 → 自动翻译 → 中文',
-    waikikiArtAlt: '威基基的下午：彩虹从青色的匹克球场上弯过去',
-    waikikiArtCaption: '威基基的那个下午',
-    introVideosTitle: '入门介绍',
-    contactLead: '想跟我说一声，或等邮件订阅开通，都可以把信息留在下面。表单目前只在页面上提示，还没有后台。',
-    formName: '称呼',
-    formEmail: '邮箱',
-    formMessage: '留言（可选）',
-    formSubmit: '记下（演示）',
-    formThanks: '谢谢。订阅后台还没接上，所以这条不会被发送。你也可以先用 RSS 关注更新。',
-    formHint: '这是占位表单，不会提交到服务器。',
-    contactEmail: '或直接写信给站点留言栏，邮箱开通后会公布。',
-    notFound: '这一页还没找到。',
-    backHome: '回到首页',
-    emptyCategory: '这一类还没有日志。',
-    viewCategory: '查看分类',
-    nextRule: '下一条',
-    comicSeriesNote: '这是一套八格原创规则漫画，格子里的说明会跟着语言切换。更完整的解释写在每格下面。',
-    tennisComicNote: '这是一套八格对照漫画：左边是网球里常见的习惯，右边是我正在练习的匹克球打法。格子里的说明会跟着语言切换。',
-    seePost: '阅读相关日志',
-    habitMarkTennis: '网球习惯',
-    habitMarkPickle: '匹克球打法',
-    factsNote: '规则说明以常见娱乐打法为准，正式比赛和各地协会可能不同。拿不准的地方，我会在文里标明。',
-    allCategories: '全部分类',
-    homeHero: '夏威夷威基基沙滩的一个下午，我站在匹克球场外看别人打球，一道若隐若现的双彩虹横空跨过。从那个下午起，我爱上了匹克球。',
-    homeVerse: '情不知所起，一“网”而深。',
-    homeLead: '虽然我曾经是个网球热爱者，可同时拥有两个爱好，仿佛自己是一个有两个宝宝的母亲：网球是老大，匹克球是老二。一个母亲对老大老二的爱没有偏倚，只有先来后到。我一边爱着网球，一边想在这个小空间里，和同样曾经热爱网球、像我一样对匹克球产生了浓厚兴趣的你们结伴而行，共同分享涨球之路。',
-  },
+  'zh-hant': zhHantUi,
+  'zh-cn': { ...zhUi, ...zhCnUiOverrides },
   ja: {
     siteName: 'Hello Masami',
     tagline: 'ピックルボール愛好者の小さな独立ブログ',
@@ -274,7 +209,7 @@ const ui = {
   },
 } as const;
 
-export type UiKey = keyof typeof ui.zh;
+export type UiKey = keyof typeof zhUi;
 
 export function t(lang: Lang, key: UiKey): string {
   return ui[lang][key];
@@ -284,13 +219,8 @@ export const categories = ['diary', 'tennis-to-pb', 'rules', 'on-court', 'video-
 export type Category = (typeof categories)[number];
 
 export const categoryLabels: Record<Lang, Record<Category, string>> = {
-  zh: {
-    diary: '日常日志',
-    'tennis-to-pb': '网球转匹克',
-    rules: '规则与入门',
-    'on-court': '球场笔记',
-    'video-notes': '视频笔记',
-  },
+  'zh-hant': zhHantCategoryLabels,
+  'zh-cn': zhCategoryLabels,
   ja: {
     diary: '日常日記',
     'tennis-to-pb': 'テニスからピックル',

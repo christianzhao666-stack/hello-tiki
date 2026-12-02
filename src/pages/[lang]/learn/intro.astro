@@ -3,20 +3,16 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import TikiPortrait from '../../../components/TikiPortrait.astro';
 import { t, langs, type Lang } from '../../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
+import { zhIntro } from '../../../i18n/zh';
+import { zhHantIntro } from '../../../i18n/zh-hant';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/intro/`)])) as Record<Lang, string>;
 
 const copy = {
-  zh: {
-    lead: '这是一份很短的入门，给像我一样刚从别的球类转过来的人。更完整的随笔在日志里。',
-    p: [
-      '匹克球在一块比网球场小很多的场地上打，网也略低。拍子是实心的，球是带孔的塑料球。双打最常见，单打也有人打。',
-      '它让我想起网球、羽毛球和乒乓球各取了一点：对打的感觉像网球，场地尺寸更接近羽毛球双打场，拍和球的触感又有点像加大的乒乓球。这个比喻是我自己的感觉，不是严谨的历史定义。',
-      '常见说法是这项运动 1965 年出现在美国华盛顿州的班布里奇岛。名字的来历我听过不止一个版本，还没有自己去核对原始材料，所以先不写死。',
-    ],
-  },
+  'zh-hant': zhHantIntro,
+  'zh-cn': zhIntro,
   ja: {
     lead: 'テニスなどほかのスポーツから移ってきた人向けの、ごく短い入門です。もう少し長い文章は日記にあります。',
     p: [

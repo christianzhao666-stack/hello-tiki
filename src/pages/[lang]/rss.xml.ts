@@ -1,5 +1,5 @@
 import type { APIContext } from 'astro';
-import { langs, t } from '../../i18n/ui';
+import { langLocale, langNames, langs, t } from '../../i18n/ui';
 import { parseLang, localePath } from '../../i18n/utils';
 import { getPosts } from '../../lib/posts';
 
@@ -30,10 +30,10 @@ export async function GET({ params, site }: APIContext) {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${escapeXml(t(lang, 'siteName'))} (${lang})</title>
+    <title>${escapeXml(t(lang, 'siteName'))}${langs.length > 1 ? ` (${langNames[lang]})` : ''}</title>
     <link>${home}</link>
     <description>${escapeXml(t(lang, 'tagline'))}</description>
-    <language>${lang}</language>
+    <language>${langLocale[lang]}</language>
     <atom:link href="${feedUrl}" rel="self" type="application/rss+xml"/>
     ${items}
   </channel>

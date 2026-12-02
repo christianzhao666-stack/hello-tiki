@@ -4,6 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TikiPortrait from '../../components/TikiPortrait.astro';
 import { t, langs, type Lang } from '../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../i18n/utils';
+import { zhAbout } from '../../i18n/zh';
+import { zhHantAbout } from '../../i18n/zh-hant';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
@@ -11,12 +13,8 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
 const waikikiArt = getWaikikiArt();
 
 const copy = {
-  zh: [
-    '那是威基基的一个下午。我穿着运动服，站在铁丝网外面看人打球。网里是青色的室外球场，后面有棕榈树和高楼，一道很大的彩虹正从场地上空弯过去。情不知所起，一网而深，虽然我依然爱网球。',
-    '我是 Masami，双子座 · INTJ。如果我是个母亲，匹克球就是我的二胎宝宝。网球是老大，匹克球是老二，只有先来后到，爱没有偏重。',
-    '网球教给我的东西还在，只是这片小场地，容不下以前那些大动作。拍子短了，球也有自己的想法，我便一面改，一面把这些记下来。',
-    '这个小站叫 Hello Masami。它是我的日记本，不是教材，也不是教练课。若你也在学，欢迎过来翻一翻。我们可以走得不急。',
-  ],
+  'zh-hant': zhHantAbout,
+  'zh-cn': zhAbout,
   ja: [
     'ワイキキの、ある午後のことでした。運動着のまま、私は金網の外に立って、人が打つのを見ていました。中は青緑の屋外コートで、うしろにはヤシの木と高いホテルが並び、大きな虹がコートの上空を弧に渡っていました。恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。',
     'まさみです。ふたご座 · INTJ。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。',

@@ -3,7 +3,7 @@ title: 匹克球是什么：我作为一个网球爱好者的入门
 description: 从网球转过来以后，我怎样理解这块更小的场地、带孔的塑料球，和那条叫厨房的线。
 slug: intro-to-pickleball
 translationKey: intro-to-pickleball
-lang: zh
+lang: zh-cn
 date: 2026-11-20
 category: rules
 tags: [intro, kitchen]
@@ -20,4 +20,4 @@ status: published
 
 真正把我留住的，是那条靠近网的线。大家都叫它厨房，正式一点的名字是非截击区。站在里面不能凌空打球，于是网前多了很多轻点、软过渡，而不是谁先冲上去砸死。对我这种习惯底线对拉的人来说，这一点一开始最不习惯，也最有趣。
 
-如果你也刚开始，可以先看我整理的 [规则漫画](/zh/learn/rules/)，再读 [基本规则](/zh/journal/basic-rules/) 那一篇。更细的官方条文，我会去对照美国匹克球协会和我身边球场的约定；各地规则如果有出入，以现场为准。
+如果你也刚开始，可以先看我整理的 [规则漫画](/zh-cn/learn/rules/)，再读 [基本规则](/zh-cn/journal/basic-rules/) 那一篇。更细的官方条文，我会去对照美国匹克球协会和我身边球场的约定；各地规则如果有出入，以现场为准。

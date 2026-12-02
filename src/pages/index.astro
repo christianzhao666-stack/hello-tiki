@@ -1,3 +1,5 @@
 ---
-return Astro.redirect('/zh/');
+import { defaultLang } from '../i18n/ui';
+import { localePath } from '../i18n/utils';
+return Astro.redirect(localePath(defaultLang));
 ---

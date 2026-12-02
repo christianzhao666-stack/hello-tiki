@@ -1,0 +1,53 @@
+---
+// Click-to-load Bilibili player. Used by the Simplified (zh-cn) edition in place of YouTube.
+// No thumbnail is requested: nothing is fetched from Bilibili until the visitor clicks play.
+interface Props {
+  bvid: string;
+  title: string;
+  note?: string;
+  eventLabel?: string;
+  channel?: string;
+  duration?: number;
+}
+
+const { bvid, title, note, eventLabel, channel, duration } = Astro.props;
+const durationLabel = duration
+  ? `${Math.floor(duration / 60)}:${String(duration % 60).padStart(2, '0')}`
+  : undefined;
+const meta = [channel, durationLabel].filter(Boolean).join(' · ');
+---
+<figure class="yt-block">
+  {eventLabel && <p class="yt-event">{eventLabel}</p>}
+  <div class="yt-facade" data-bilibili-bvid={bvid} data-bilibili-title={title}>
+    <button type="button" aria-label={title}>
+      <span class="play" aria-hidden="true"></span>
+      <span class="yt-title">{title}</span>
+    </button>
+  </div>
+  {meta && <p class="tiny yt-meta">{meta}</p>}
+  {note && <figcaption class="tiny">{note}</figcaption>}
+</figure>
+
+<script>
+  function enhanceBilibili() {
+    document.querySelectorAll<HTMLElement>('.yt-facade[data-bilibili-bvid]').forEach((el) => {
+      if (el.dataset.ready) return;
+      el.dataset.ready = 'true';
+      el.querySelector('button')?.addEventListener('click', () => {
+        const bvid = el.dataset.bilibiliBvid;
+        if (!bvid) return;
+        const params = new URLSearchParams({ isOutside: 'true', bvid, p: '1', autoplay: '1', high_quality: '1' });
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://player.bilibili.com/player.html?${params.toString()}`;
+        iframe.title = el.dataset.bilibiliTitle ?? 'Bilibili video';
+        iframe.setAttribute('scrolling', 'no');
+        iframe.setAttribute('sandbox', 'allow-top-navigation allow-same-origin allow-forms allow-scripts allow-popups');
+        iframe.allow = 'autoplay; fullscreen; picture-in-picture';
+        iframe.allowFullscreen = true;
+        el.replaceChildren(iframe);
+      }, { once: true });
+    });
+  }
+  enhanceBilibili();
+  document.addEventListener('astro:page-load', enhanceBilibili);
+</script>

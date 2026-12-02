@@ -3,14 +3,14 @@ title: 我记下的几条基本规则
 description: 发球、两跳、厨房线、计分和界内外：我作为爱好者正在使用的记法，拿不准的地方会标明。
 slug: basic-rules
 translationKey: basic-rules
-lang: zh
+lang: zh-cn
 date: 2026-11-24
 category: rules
 tags: [rules, serve, kitchen, scoring]
 status: published
 ---
 
-规则我是边打边记的，所以这篇不是教科书，只是我给自己留的一份清单。更适合一边看的版本，在 [规则漫画](/zh/learn/rules/) 里，一格一条。
+规则我是边打边记的，所以这篇不是教科书，只是我给自己留的一份清单。更适合一边看的版本，在 [规则漫画](/zh-cn/learn/rules/) 里，一格一条。
 
 **发球。** 如果是凌空发球（volley serve），必须由下向上，击球点在腰部以下，并斜打到对面的发球区。也可以用放下再打的 drop serve：球先落地弹起后再打，这时不再受下手和腰部以下的限制。发球还必须越过厨房；压到厨房线或落在厨房里，都算出错。
 

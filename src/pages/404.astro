@@ -1,11 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TikiPortrait from '../components/TikiPortrait.astro';
-import { t } from '../i18n/ui';
+import { defaultLang, langNames, langs, t } from '../i18n/ui';
 import { localePath } from '../i18n/utils';
 
-const lang = 'zh' as const;
-const paths = { zh: '/zh/', ja: '/ja/', en: '/en/' };
+const lang = defaultLang;
+const paths = Object.fromEntries(langs.map((item) => [item, localePath(item)])) as Record<(typeof langs)[number], string>;
 ---
 <BaseLayout lang={lang} title="404" paths={paths}>
   <div class="page-hero">
@@ -14,9 +14,12 @@ const paths = { zh: '/zh/', ja: '/ja/', en: '/en/' };
       <h1>404</h1>
       <p>{t(lang, 'notFound')}</p>
       <p>
-        <a href={localePath('zh')}>中文</a> ·
-        <a href={localePath('ja')}>日本語</a> ·
-        <a href={localePath('en')}>English</a>
+        {langs.map((item, i) => (
+          <>
+            {i > 0 && ' · '}
+            <a href={localePath(item)}>{langNames[item]}</a>
+          </>
+        ))}
       </p>
     </div>
   </div>

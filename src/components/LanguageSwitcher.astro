@@ -1,5 +1,5 @@
 ---
-import { langNames, langs, type Lang } from '../i18n/ui';
+import { langLocale, langNames, langs, type Lang } from '../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -7,10 +7,10 @@ interface Props {
 }
 const { lang, paths } = Astro.props;
 ---
-<nav class="lang-switch" aria-label="Language">
+{langs.length > 1 && <nav class="lang-switch" aria-label="Language">
   {langs.map((item) => (
-    <a href={paths[item]} aria-current={item === lang ? 'true' : undefined} hreflang={item} lang={item}>
+    <a href={paths[item]} aria-current={item === lang ? 'true' : undefined} hreflang={langLocale[item]} lang={langLocale[item]}>
       {langNames[item]}
     </a>
   ))}
-</nav>
+</nav>}

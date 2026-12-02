@@ -3,14 +3,14 @@ title: 从网球带来的三个习惯，我想先改掉
 description: 过大的引拍、站在底线不上去、以及上手发球：我正在练习改掉的三个网球习惯，并链到八格对照漫画。
 slug: three-tennis-habits
 translationKey: three-tennis-habits
-lang: zh
+lang: zh-cn
 date: 2026-11-30
 category: tennis-to-pb
 tags: [tennis-habit, serve, dink, kitchen]
 status: published
 ---
 
-网球给了我判断和脚感，这些我很珍惜。可一到匹克球场，有几个习惯会先帮倒忙。我先写下自己最常犯的三个，完整的八格对照在 [网球转匹克漫画](/zh/learn/tennis-to-pickleball/) 里。
+网球给了我判断和脚感，这些我很珍惜。可一到匹克球场，有几个习惯会先帮倒忙。我先写下自己最常犯的三个，完整的八格对照在 [网球转匹克漫画](/zh-cn/learn/tennis-to-pickleball/) 里。
 
 **一，引拍过大。** 网球里我习惯把拍子拉得很靠后，再做一记完整的抽球。匹克球场小、球到得快，这样常常来不及，也容易打飞。我现在练习把拍子留在身前，动作收短。这不是说永远不能发力，而是先学会在身前完成击球。
 

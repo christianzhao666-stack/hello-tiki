@@ -7,9 +7,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=E4y7TzHwdlM",
       "title": {
-        "zh": "匹克球是什么？（美国匹克球协会）",
+        "zh-hant": "匹克球是什麼？（美國匹克球協會）",
+        "zh-cn": "匹克球是什么？（美国匹克球协会）",
         "ja": "ピックルボールとは？（USA Pickleball）",
         "en": "What Is Pickleball? (USA Pickleball)"
+      },
+      "bilibili": {
+        "bvid": "BV1nH4y1w7s6",
+        "duration": 181,
+        "channel": "武协小祥",
+        "channelUrl": "https://space.bilibili.com/383277067",
+        "url": "https://www.bilibili.com/video/BV1nH4y1w7s6/",
+        "title": "3分钟快速了解匹克球运动"
       }
     },
     {
@@ -19,9 +28,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=a_cvLGKxqOg",
       "title": {
-        "zh": "匹克球基础（美国匹克球协会）",
+        "zh-hant": "匹克球基礎（美國匹克球協會）",
+        "zh-cn": "匹克球基础（美国匹克球协会）",
         "ja": "ピックルボールの基本（USA Pickleball）",
         "en": "The Basics of Pickleball (USA Pickleball)"
+      },
+      "bilibili": {
+        "bvid": "BV12dj36HEsv",
+        "duration": 203,
+        "channel": "央视网体育",
+        "channelUrl": "https://space.bilibili.com/320563481",
+        "url": "https://www.bilibili.com/video/BV12dj36HEsv/",
+        "title": "匹克球基础教学 握拍及球感练习"
       }
     }
   ],
@@ -33,14 +51,25 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=zHo3TPlTKfs",
       "event": {
-        "zh": "PPA 代托纳海滩公开赛 2026",
+        "zh-hant": "PPA 代託納海灘公開賽 2026",
+        "zh-cn": "PPA 代托纳海滩公开赛 2026",
         "ja": "PPAデイトナビーチ・オープン2026",
         "en": "PPA Daytona Beach Open 2026"
       },
       "title": {
-        "zh": "男双决赛高光：Ge / Johnson 对 Alshon / Daescu",
+        "zh-hant": "男雙決賽高光：Ge / Johnson 對 Alshon / Daescu",
+        "zh-cn": "男双决赛高光：Ge / Johnson 对 Alshon / Daescu",
         "ja": "男子ダブルス決勝ハイライト：Ge / Johnson vs Alshon / Daescu",
         "en": "Men's Doubles Final Highlights: Ge/Johnson vs. Alshon/Daescu"
+      },
+      "bilibili": {
+        "bvid": "BV14nyBzEE9F",
+        "duration": 463,
+        "channel": "涌现之前",
+        "channelUrl": "https://space.bilibili.com/542149513",
+        "url": "https://www.bilibili.com/video/BV14nyBzEE9F/",
+        "title": "匹克球PPA 史上最年轻男双冠军！塔玛・岛袋慢动作集锦，每一帧都是教科书",
+        "event": "男双高光"
       }
     },
     {
@@ -50,14 +79,25 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=SCyF7pRwgA0",
       "event": {
-        "zh": "PPA 代托纳海滩公开赛 2026",
+        "zh-hant": "PPA 代託納海灘公開賽 2026",
+        "zh-cn": "PPA 代托纳海滩公开赛 2026",
         "ja": "PPAデイトナビーチ・オープン2026",
         "en": "PPA Daytona Beach Open 2026"
       },
       "title": {
-        "zh": "男单对决：Hunter Johnson 对 Federico Staksrud",
+        "zh-hant": "男單對決：Hunter Johnson 對 Federico Staksrud",
+        "zh-cn": "男单对决：Hunter Johnson 对 Federico Staksrud",
         "ja": "男子シングルス：Hunter Johnson vs Federico Staksrud",
         "en": "Men's Singles: Hunter Johnson vs. Federico Staksrud"
+      },
+      "bilibili": {
+        "bvid": "BV1uh4y1X7Kv",
+        "duration": 274,
+        "channel": "天天匹克球",
+        "channelUrl": "https://space.bilibili.com/508747119",
+        "url": "https://www.bilibili.com/video/BV1uh4y1X7Kv/",
+        "title": "Benjohns VS Federico Staksrud职业匹克球两大高手对决",
+        "event": "男单对决"
       }
     },
     {
@@ -67,14 +107,25 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=zwSkTAakrzs",
       "event": {
-        "zh": "PPA 巡回赛",
+        "zh-hant": "PPA 巡迴賽",
+        "zh-cn": "PPA 巡回赛",
         "ja": "PPAツアー",
         "en": "PPA Tour"
       },
       "title": {
-        "zh": "一回合打了 74 拍",
+        "zh-hant": "一回合打了 74 拍",
+        "zh-cn": "一回合打了 74 拍",
         "ja": "74ショットのラリー",
         "en": "A 74-Shot Rally"
+      },
+      "bilibili": {
+        "bvid": "BV1Tj411V7Ys",
+        "duration": 130,
+        "channel": "匹克球学院",
+        "channelUrl": "https://space.bilibili.com/4118850",
+        "url": "https://www.bilibili.com/video/BV1Tj411V7Ys/",
+        "title": "97拍的超长回合，谁也想不到结局！",
+        "event": "超长回合"
       }
     },
     {
@@ -84,14 +135,25 @@
       "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
       "url": "https://www.youtube.com/watch?v=oYvCosCDLnQ",
       "event": {
-        "zh": "职业匹克球大联盟 MLP",
+        "zh-hant": "職業匹克球大聯盟 MLP",
+        "zh-cn": "职业匹克球大联盟 MLP",
         "ja": "メジャーリーグ・ピックルボール（MLP）",
         "en": "Major League Pickleball"
       },
       "title": {
-        "zh": "MLP 高光：Anna Bright 这一分什么都有",
+        "zh-hant": "MLP 高光：Anna Bright 這一分什麼都有",
+        "zh-cn": "MLP 高光：Anna Bright 这一分什么都有",
         "ja": "MLPハイライト：Anna Bright、要素の詰まった一点",
         "en": "MLP Highlights: That Point Had It All — Anna Bright"
+      },
+      "bilibili": {
+        "bvid": "BV1nyNK6NE12",
+        "duration": 272,
+        "channel": "匹克球学院",
+        "channelUrl": "https://space.bilibili.com/4118850",
+        "url": "https://www.bilibili.com/video/BV1nyNK6NE12/",
+        "title": "匹克球冠军 十佳球集锦",
+        "event": "十佳球"
       }
     },
     {
@@ -101,14 +163,25 @@
       "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
       "url": "https://www.youtube.com/watch?v=8jVqcuPS-jA",
       "event": {
-        "zh": "职业匹克球大联盟 MLP",
+        "zh-hant": "職業匹克球大聯盟 MLP",
+        "zh-cn": "职业匹克球大联盟 MLP",
         "ja": "メジャーリーグ・ピックルボール（MLP）",
         "en": "Major League Pickleball"
       },
       "title": {
-        "zh": "Anna Leigh Waters 与 Meghan Dizon 的双人组合",
+        "zh-hant": "Anna Leigh Waters 與 Meghan Dizon 的雙人組合",
+        "zh-cn": "Anna Leigh Waters 与 Meghan Dizon 的双人组合",
         "ja": "Anna Leigh WatersとMeghan Dizonのコンビ",
         "en": "Anna Leigh Waters and Meghan Dizon, an Unstoppable Duo"
+      },
+      "bilibili": {
+        "bvid": "BV1RXkaBsEkr",
+        "duration": 199,
+        "channel": "野比跟谁比",
+        "channelUrl": "https://space.bilibili.com/560709902",
+        "url": "https://www.bilibili.com/video/BV1RXkaBsEkr/",
+        "title": "3分钟带你偷师匹克球女王WATERS的「发球」",
+        "event": "发球教学"
       }
     },
     {
@@ -118,14 +191,25 @@
       "channelUrl": "https://www.youtube.com/@TheAPPTour",
       "url": "https://www.youtube.com/watch?v=kuuUD2uCF4Y",
       "event": {
-        "zh": "APP 巡回赛",
+        "zh-hant": "APP 巡迴賽",
+        "zh-cn": "APP 巡回赛",
         "ja": "APPツアー",
         "en": "APP Tour"
       },
       "title": {
-        "zh": "女双金牌赛高光",
+        "zh-hant": "女雙金牌賽高光",
+        "zh-cn": "女双金牌赛高光",
         "ja": "女子プロダブルス金メダルマッチ・ハイライト",
         "en": "Women's Pro Doubles Gold Medal Match Highlights"
+      },
+      "bilibili": {
+        "bvid": "BV13RkvzrETg",
+        "duration": 139,
+        "channel": "指尖缘2251",
+        "channelUrl": "https://space.bilibili.com/615823911",
+        "url": "https://www.bilibili.com/video/BV13RkvzrETg/",
+        "title": "2026成都混团女双首秀精彩球",
+        "event": "女双精彩球"
       }
     }
   ],
@@ -137,9 +221,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=HVTQ-_vQhK8",
       "title": {
-        "zh": "什么是厨房区？",
+        "zh-hant": "什麼是廚房區？",
+        "zh-cn": "什么是厨房区？",
         "ja": "キッチンとは何か",
         "en": "What Is the Kitchen in Pickleball?"
+      },
+      "bilibili": {
+        "bvid": "BV13SPjzZEdk",
+        "duration": 234,
+        "channel": "匹克球笔记",
+        "channelUrl": "https://space.bilibili.com/400349771",
+        "url": "https://www.bilibili.com/video/BV13SPjzZEdk/",
+        "title": "匹克球：1-4 厨房区规则"
       }
     },
     {
@@ -149,9 +242,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=edD9zL9Wmt4",
       "title": {
-        "zh": "如何打第三拍吊球",
+        "zh-hant": "如何打第三拍吊球",
+        "zh-cn": "如何打第三拍吊球",
         "ja": "サードショット・ドロップの打ち方",
         "en": "How to Hit a Third Shot Drop"
+      },
+      "bilibili": {
+        "bvid": "BV1NiPwz3Eqg",
+        "duration": 259,
+        "channel": "匹克球笔记",
+        "channelUrl": "https://space.bilibili.com/400349771",
+        "url": "https://www.bilibili.com/video/BV1NiPwz3Eqg/",
+        "title": "匹克球：1-7 第三拍轻吊球基础"
       }
     },
     {
@@ -161,9 +263,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=LUA5kl2yHy0",
       "title": {
-        "zh": "如何把截击小球来回持续下去",
+        "zh-hant": "如何把截擊小球來回持續下去",
+        "zh-cn": "如何把截击小球来回持续下去",
         "ja": "ディンク・ラリーを続けるには",
         "en": "How to Sustain a Dink Rally"
+      },
+      "bilibili": {
+        "bvid": "BV1M3BQBHEVn",
+        "duration": 56,
+        "channel": "喵sir爱打匹克球",
+        "channelUrl": "https://space.bilibili.com/518782084",
+        "url": "https://www.bilibili.com/video/BV1M3BQBHEVn/",
+        "title": "三步打出稳定的丁克球"
       }
     },
     {
@@ -173,9 +284,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=cYOuOIt_VTY",
       "title": {
-        "zh": "截击的基本功",
+        "zh-hant": "截擊的基本功",
+        "zh-cn": "截击的基本功",
         "ja": "ボレーの基本",
         "en": "Volley Fundamentals in Pickleball"
+      },
+      "bilibili": {
+        "bvid": "BV182PvzkEzn",
+        "duration": 317,
+        "channel": "匹克球笔记",
+        "channelUrl": "https://space.bilibili.com/400349771",
+        "url": "https://www.bilibili.com/video/BV182PvzkEzn/",
+        "title": "匹克球：1-8 截击球基础"
       }
     },
     {
@@ -185,9 +305,18 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=2bG9IWPp42U",
       "title": {
-        "zh": "厨房线前的步法练习",
+        "zh-hant": "廚房線前的步法練習",
+        "zh-cn": "厨房线前的步法练习",
         "ja": "キッチンラインのフットワーク練習",
         "en": "Footwork Drill for Kitchen-Line Movement"
+      },
+      "bilibili": {
+        "bvid": "BV1aZjM6WE9R",
+        "duration": 284,
+        "channel": "央视网体育",
+        "channelUrl": "https://space.bilibili.com/320563481",
+        "url": "https://www.bilibili.com/video/BV1aZjM6WE9R/",
+        "title": "匹克球基础教学，匹克球常用步法。"
       }
     },
     {
@@ -197,20 +326,67 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=0zOo00MdFfk",
       "title": {
-        "zh": "把原有技术带到匹克球里来",
+        "zh-hant": "把原有技術帶到匹克球裡來",
+        "zh-cn": "把原有技术带到匹克球里来",
         "ja": "これまでの技術をピックルボールへ移す",
         "en": "Transferring Your Skills to Pickleball"
+      },
+      "bilibili": {
+        "bvid": "BV1gdqzYbEWk",
+        "duration": 104,
+        "channel": "蝴蝶夫匹克球拍",
+        "channelUrl": "https://space.bilibili.com/3546648745609874",
+        "url": "https://www.bilibili.com/video/BV1gdqzYbEWk/",
+        "title": "网球转匹克球,这10大差异你绝不能忽视，助你快速适应新赛道！"
       }
     }
   ],
   "highlightChannels": [
-    { "name": "PPA Tour", "url": "https://www.youtube.com/c/PPAtour" },
-    { "name": "Major League Pickleball", "url": "https://www.youtube.com/@MajorLeaguePickleball" },
-    { "name": "APPTV", "url": "https://www.youtube.com/@TheAPPTour" },
-    { "name": "USA Pickleball", "url": "https://www.youtube.com/@USAPickleball" }
+    {
+      "name": "PPA Tour",
+      "url": "https://www.youtube.com/c/PPAtour"
+    },
+    {
+      "name": "Major League Pickleball",
+      "url": "https://www.youtube.com/@MajorLeaguePickleball"
+    },
+    {
+      "name": "APPTV",
+      "url": "https://www.youtube.com/@TheAPPTour"
+    },
+    {
+      "name": "USA Pickleball",
+      "url": "https://www.youtube.com/@USAPickleball"
+    }
   ],
   "tipsChannel": {
     "name": "USA Pickleball",
     "url": "https://www.youtube.com/@USAPickleball"
+  },
+  "highlightChannelsBilibili": [
+    {
+      "name": "涌现之前",
+      "url": "https://space.bilibili.com/542149513"
+    },
+    {
+      "name": "天天匹克球",
+      "url": "https://space.bilibili.com/508747119"
+    },
+    {
+      "name": "匹克球学院",
+      "url": "https://space.bilibili.com/4118850"
+    },
+    {
+      "name": "野比跟谁比",
+      "url": "https://space.bilibili.com/560709902"
+    },
+    {
+      "name": "指尖缘2251",
+      "url": "https://space.bilibili.com/615823911"
+    }
+  ],
+  "tipsChannelBilibili": {
+    "name": "匹克球笔记",
+    "url": "https://space.bilibili.com/400349771"
   }
 }

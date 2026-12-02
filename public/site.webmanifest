@@ -2,7 +2,7 @@
   "name": "Hello Masami",
   "short_name": "Hello Masami",
   "description": "A small independent blog by a pickleball hobbyist.",
-  "start_url": "/zh/",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#fff8f0",

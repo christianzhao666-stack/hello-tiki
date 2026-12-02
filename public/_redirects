@@ -1,0 +1,4 @@
+# The Chinese edition used to live at /zh/ (Simplified). It is now Traditional at /zh-hant/; Simplified is at /zh-cn/.
+/zh /zh-hant/ 301
+/zh/ /zh-hant/ 301
+/zh/* /zh-hant/:splat 301

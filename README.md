@@ -53,3 +53,9 @@ SITE_URL=https://your-cn-domain.example npm run build:cn
 ```
 
 Output: `dist-cn/` (only the Simplified edition, flattened to the site root, with `/zh-cn/` rewritten to `/`; no Google Fonts, no YouTube). Serve it as a static site.
+
+### Journal illustrations
+
+Diary entries may list optional figures in frontmatter (`figures: [{ id, src, alt }]`), with a matching `<div data-journal-figure="id"></div>` slot in the body. The slot renders only if the file exists under `public/`; otherwise it is omitted, so missing art never shows as a broken image.
+
+For the aggressive-dink entry, drop the three drawings (lower-body loading, paddle-down U path, placement targets) in `/workspace/hellotiki/journal/aggressive-dink/` as `power.*`, `spin.*`, and `placement.*`, then run `python3 tools/optimize_art.py`. That writes webp/jpeg into `public/images/journal/aggressive-dink/`.

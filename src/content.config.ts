@@ -17,6 +17,16 @@ const journal = defineCollection({
     category: z.enum(['diary', 'tennis-to-pb', 'rules', 'on-court', 'video-notes']),
     tags: z.array(z.string()).default([]),
     status: z.enum(['published', 'draft']).default('published'),
+    figures: z
+      .array(
+        z.object({
+          id: z.string(),
+          src: z.string(),
+          alt: z.string().default(''),
+          caption: z.string().optional(),
+        }),
+      )
+      .optional(),
   }),
 });
 

@@ -11,13 +11,16 @@ status: published
 figures:
   - id: power
     src: /images/journal/aggressive-dink/power.jpg
-    alt: '下肢發力：腿和髖把力量送上來，手臂只負責傳遞'
+    alt: '下肢發力示意：先蹲穩把重心壓低，再由腿和髖把力量向前送出，手臂只負責傳遞'
+    caption: '力量從腿和髖來：先蹲穩，再把重心送上去。'
   - id: spin
     src: /images/journal/aggressive-dink/spin.jpg
-    alt: '拍頭朝下，沿淺淺的 U 形路徑去刷球的下半部'
+    alt: '拍頭朝下，沿淺淺的 U 形路徑刷過球的下半部，帶出上旋'
+    caption: '拍頭朝下，走 U 形路徑，去刷球的下半部。'
   - id: placement
     src: /images/journal/aggressive-dink/placement.jpg
-    alt: '落點優先打內腳，再打持拍一側的髖，有空間再拉外角'
+    alt: '進攻性丁克的三個落點：1 內腳，2 持拍一側的髖，3 外角'
+    caption: '落點優先：①內腳，②持拍一側的髖，③外角。'
 ---
 
 打完球越想越覺得：進攻性丁克不是把球推得更用力。

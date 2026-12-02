@@ -11,13 +11,16 @@ status: published
 figures:
   - id: power
     src: /images/journal/aggressive-dink/power.jpg
-    alt: '下半身でためる：脚と腰が力を送り、腕はそれを伝えるだけ'
+    alt: '下半身でためる：低く構えてから、脚と腰が力を前方へ送り、腕はそれを伝えるだけ'
+    caption: '力は脚と腰から。低く構えて、重心を乗せていく。'
   - id: spin
     src: /images/journal/aggressive-dink/spin.jpg
-    alt: 'パドルの先端を下へ向け、浅い U 字の軌道でボールの下側をこする'
+    alt: 'パドルの先端を下へ向け、浅い U 字の軌道でボールの下側をこすり、トップスピンをかける'
+    caption: 'パドルの先端を下へ。U 字の軌道で、ボールの下側をこする。'
   - id: placement
     src: /images/journal/aggressive-dink/placement.jpg
-    alt: 'コースはまず内側の足、次にパドル側の腰、余裕があれば外側の角'
+    alt: '攻めのディンクの三つのコース：1 内側の足、2 パドル側の腰、3 外側の角'
+    caption: 'コースは①内側の足、②パドル側の腰、③外側の角。'
 ---
 
 打ち終わって考えるほど、そう思えてくる。アグレッシブディンクは、ボールをより強く押し出すことではない。

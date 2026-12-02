@@ -39,16 +39,35 @@ def _stem_key(name: str) -> str:
             s = s[len(prefix):]
     return s
 
+def _slot_for(name: str) -> str | None:
+    s = Path(name).stem.lower().replace('@2x', '')
+    s = s.replace(' ', '-').replace('_', '-').strip('-')
+    for slot, names in JOURNAL_MAP.items():
+        if s in names or any(part in names for part in s.split('-')):
+            return slot
+    return None
+
 if JOURNAL_DINK.is_dir():
-    found = {}
+    candidates: dict[str, list[Path]] = {s: [] for s in JOURNAL_MAP}
     for p in JOURNAL_DINK.iterdir():
         if not p.is_file() or p.suffix.lower() not in {'.jpg', '.jpeg', '.png', '.webp'}:
             continue
-        key = _stem_key(p.name)
-        for slot, names in JOURNAL_MAP.items():
-            if key in names or any(key.startswith(n) or n in key.split('-') for n in names):
-                found[slot] = p
-                break
+        slot = _slot_for(p.name)
+        if slot:
+            candidates[slot].append(p)
+    found = {}
+    for slot, files in candidates.items():
+        if not files:
+            continue
+        def rank(p: Path):
+            stem = p.stem.lower().replace('@2x', '').replace('_', '-').strip('-')
+            exact = 1 if stem == slot else 0
+            try:
+                w, h = Image.open(p).size
+            except Exception:
+                w, h = 0, 0
+            return (exact, w * h)
+        found[slot] = max(files, key=rank)
     if found:
         JOURNAL_OUT.mkdir(parents=True, exist_ok=True)
         for slot, src in found.items():
@@ -59,4 +78,4 @@ if JOURNAL_DINK.is_dir():
                 im = bg
             save(im, JOURNAL_OUT / slot, 960)
             save(im, JOURNAL_OUT / f'{slot}@2x', 1600)
-            print(f'journal aggressive-dink: {src.name} -> {slot}')
+            print(f'journal aggressive-dink: {src.name} ({im.size[0]}x{im.size[1]}) -> {slot}')

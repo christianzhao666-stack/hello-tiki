@@ -11,13 +11,16 @@ status: published
 figures:
   - id: power
     src: /images/journal/aggressive-dink/power.jpg
-    alt: 'Lower-body loading: the legs and hips send the power up, and the arm only transmits it'
+    alt: 'Lower-body loading: a low ready stance, then the legs and hips send the power forward while the arm only transmits it'
+    caption: 'Power starts in the legs and hips: settle low, then send the weight through.'
   - id: spin
     src: /images/journal/aggressive-dink/spin.jpg
-    alt: 'Paddle head down, brushing the lower half of the ball along a shallow U-shaped path'
+    alt: 'Paddle head down, brushing the lower half of the ball along a shallow U-shaped path to add topspin'
+    caption: 'Paddle head down, along a U-shaped path, brushing the lower half of the ball.'
   - id: placement
     src: /images/journal/aggressive-dink/placement.jpg
-    alt: 'Aim first at the inside foot, then the hip on the paddle side, and the wide corner if there is room'
+    alt: 'Three aggressive-dink targets: 1 the inside foot, 2 the hip on the paddle side, 3 the wide corner'
+    caption: 'Aim first at ① the inside foot, then ② the paddle-side hip, then ③ the wide corner.'
 ---
 
 After a game I keep coming back to this: an aggressive dink is not a harder push.

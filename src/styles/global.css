@@ -84,9 +84,24 @@ p { margin: 0 0 1rem; }
   border: 3px solid #fff; box-shadow: var(--shadow);
 }
 .eyebrow { color: var(--coral-deep); font-weight: 700; letter-spacing: 0.04em; margin-bottom: 0.4rem; }
+h1.eyebrow {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  margin: 0 0 0.4rem;
+}
 .hero.hero-with-scene { grid-template-columns: 1fr; gap: 1.25rem; }
 .hero.hero-with-scene .hero-art { max-width: 920px; }
 .hero p { font-size: 1.12rem; }
+.hero .home-verse {
+  color: var(--coral);
+  font-size: 1.3em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+  margin: 0.35rem 0 1rem;
+}
 .actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.2rem; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;

@@ -22,7 +22,7 @@ export function isLang(value: string | undefined): value is Lang {
 const ui = {
   zh: {
     siteName: 'Hello Masami',
-    tagline: '一个匹克球爱好者的独立小博客',
+    tagline: '一个匹克球爱好者的涨球小日记',
     author: 'Masami',
     navHome: '首页',
     navJournal: '日志',
@@ -100,8 +100,9 @@ const ui = {
     habitMarkPickle: '匹克球打法',
     factsNote: '规则说明以常见娱乐打法为准，正式比赛和各地协会可能不同。拿不准的地方，我会在文里标明。',
     allCategories: '全部分类',
-    homeHero: '威基基的一个下午，我站在围网外看人打球，一道彩虹正从青色的场地上空弯过来。',
-    homeLead: '情不知所起，一网而深，虽然我依然爱网球。如果我是个母亲，匹克球就是我的二胎宝宝。网球是老大，匹克球是老二，只有先来后到，爱没有偏重。这里是我的日记本，也想摊开给同样在学的朋友看。',
+    homeHero: '夏威夷威基基沙滩的一个下午，我站在匹克球场外看别人打球，一道双彩虹横空跨过。从那个下午起，我爱上了匹克球。',
+    homeVerse: '情不知所起，一“网”而深。',
+    homeLead: '虽然我曾经是个网球热爱者，可同时拥有两个爱好，仿佛自己是一个有两个宝宝的母亲：网球是老大，匹克球是老二。一个母亲对老大老二的爱没有偏倚，只有先来后到。我一边爱着网球，一边想在这个小空间里，和同样曾经热爱网球、像我一样对匹克球产生了浓厚兴趣的你们结伴而行，共同分享涨球之路。',
   },
   ja: {
     siteName: 'Hello Masami',
@@ -184,6 +185,7 @@ const ui = {
     factsNote: 'ルールの説明は、よくあるレクリエーションの遊び方を基準にしています。公式戦や地域の協会では違う場合があります。自信のないところは本文で注記します。',
     allCategories: 'すべてのカテゴリー',
     homeHero: 'ワイキキの午後、私はフェンスの外に立って人が打つのを見ていて、大きな虹が青緑のコートの上空を弧に渡っていました。',
+    homeVerse: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。',
     homeLead: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。この日記を、同じように学んでいる友達にも開いておきたいのです。',
   },
   en: {
@@ -267,6 +269,7 @@ const ui = {
     factsNote: 'Rule notes follow common recreational play. Tournaments and local associations can differ. Where I am unsure, I mark it in the text.',
     allCategories: 'All categories',
     homeHero: 'One afternoon in Waikiki, I stood outside the fence and watched a rainbow arch over the teal courts.',
+    homeVerse: 'Love begins without notice, and runs as deep as the net.',
     homeLead: 'Love begins without notice, and runs as deep as the net — though I still love tennis. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite. This diary is here for friends who are learning alongside me.',
   },
 } as const;

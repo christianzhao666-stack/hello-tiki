@@ -25,9 +25,20 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
 <BaseLayout lang={lang} title={t(lang, 'siteName')} description={t(lang, 'tagline')} paths={paths} current="home">
   <section class={waikikiArt ? "hero hero-with-scene" : "hero"}>
     <div>
-      <p class="eyebrow">{t(lang, 'tagline')}</p>
-      <h1>{t(lang, 'homeHero')}</h1>
-      <p>{t(lang, 'homeLead')}</p>
+      {lang === 'zh' ? (
+        <>
+          <h1 class="eyebrow">{t(lang, 'tagline')}</h1>
+          <p class="home-intro">{t(lang, 'homeHero')}</p>
+          <p class="home-verse">{t(lang, 'homeVerse')}</p>
+          <p class="home-lead">{t(lang, 'homeLead')}</p>
+        </>
+      ) : (
+        <>
+          <p class="eyebrow">{t(lang, 'tagline')}</p>
+          <h1>{t(lang, 'homeHero')}</h1>
+          <p>{t(lang, 'homeLead')}</p>
+        </>
+      )}
       <div class="actions">
         <a class="btn btn-primary" href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a>
         <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>

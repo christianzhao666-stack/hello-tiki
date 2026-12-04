@@ -1,5 +1,5 @@
 ---
-title: One-up, one-back in pickleball is not net pressure and a pass
+title: 'Tennis vs Pickleball: How Everyday Training Differs'
 description: In tennis, one-up, one-back is about attack and defense; in pickleball, it is about switching between fast and slow. Soft volleys at the net, the third-shot drop from the back, and the court measurements behind those differences.
 slug: one-up-one-back
 translationKey: one-up-one-back
@@ -40,6 +40,14 @@ The distance is short, so the ball arrives sooner. Hands and paddle face have to
 
 <div data-journal-figure="net"></div>
 
+## The backhand dink: lock the wrist, and send the ball as if you were tossing a bean bag
+
+Moving up to the kitchen line, there is another place where tennis and pickleball really part ways: the backhand dink.
+
+In tennis, the backhand leans on the wrist and a full swing to brush topspin. The pickleball backhand dink does the opposite: keep the wrist locked, let the shoulder carry the paddle forward, hold a stable face, and keep the motion small.
+
+I saw a drill that is easy to remember. Rest a bean bag on the paddle face, and with a backhand motion, gently toss it over to the other side. Then, when you hit the ball, use that same tossing motion. It trains a quiet wrist and a soft push.
+
 ## At the back
 
 The player at the back is at the baseline or in the transition zone, and the core shot is the third-shot drop: a soft ball from the back that lands in the other kitchen, sits up low, and forces them to lift up — which is when you can move in to the net. Tennis has no exact equivalent.
@@ -68,6 +76,7 @@ Keep this line: in tennis, one-up, one-back is about attack and defense; in pick
 <li>At the net: stay outside the kitchen line, set the feet, and do not drift in; soak up pace with a soft volley back into the kitchen.</li>
 <li>At the back: use a third-shot drop to get to the net; reset when you are pinned; move forward, stopping in stages.</li>
 <li>Passing shots and lobs are only a backup — less space, more risk.</li>
+<li>Backhand dink: lock the wrist, let the shoulder carry the paddle; keep the face stable and the motion small. The bean-bag toss is the same motion you want on the ball.</li>
 <li>In tennis, one-up, one-back is about attack and defense; in pickleball, it is about switching between fast and slow.</li>
 </ul>
 </div>

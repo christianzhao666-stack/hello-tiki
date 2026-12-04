@@ -10,32 +10,45 @@ export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/about/`)])) as Record<Lang, string>;
 const waikikiArt = getWaikikiArt();
+const longTitle: Record<Lang, string> = {
+  'zh-cn': '关于我｜从网球到匹克球，始于威基基海滩上空的一道双彩虹',
+  ja: 'まさみについて｜テニスからピックルボールへ、始まりはワイキキの空の二重の虹',
+  en: 'About me | From tennis to pickleball, beginning with a double rainbow over Waikiki Beach',
+  vi: 'Về mình | Từ tennis đến pickleball, bắt đầu từ một cầu vồng đôi trên bãi biển Waikiki',
+};
 
 const copy = {
   'zh-cn': zhAbout,
   ja: [
-    '今年のハワイ旅行、ワイキキビーチのそばでの、ある午後のことでした。私はもともとテニスを打っていて、ピックルボールのことも、以前から聞いていました。ただ、コートのフェンスの外に立って、実際に人が打つのを見たのは、あの日が初めてでした。運動着のまま、中で何組もの若者たちが楽しそうに打ち合うのを眺めていました。ボールがネットの前を行ったり来たりします。そのとき、コートの上空に、ひとすじの虹がかかりました。くっきりと、色もはっきり。しばらく見上げていて、ようやく気づきました。その上にもう一本、淡く、見えたり消えたりする虹があることに。二重の虹でした。',
-    'こんな午後に、こんなふうに出会えたこと。私には、神さまの計らいのように感じられました。私にくださった、一つの贈り物のようでした。その日から、いつ恋に落ちたのかも分からないまま、ネットに絡め取られるように、深く、深く。',
-    'まさみです。ふたご座 · INTJ。テニスはいまも好きですし、ピックルボールも、もう心から離せなくなりました。いまは旅行のたびに、近くに屋内か屋外のピックルボールコートがないか、まず調べます。',
-    'テニスが教えてくれたことは、いまも残っています。ただ、この小さなコートは、かつての大きなスイングを受け止めてはくれません。パドルは短く、ボールにも自分の考えがある。だから私は、直しながら、こうして書きとめています。',
-    'この小さなサイトの名前は、Hello Masami。教科書でも、レッスンでもなく、私の日記です。あなたも学んでいる途中なら、気軽にのぞいていってください。急がず、ゆっくり行きましょう。',
-    'コートの外では、かわいいものが、なんでも好きです。たとえば、Hello Kitty。',
-    '私は今年、三十九歳。もうすぐ四十です。ずいぶん先の目標を、自分に立てました。いつか、かわいいおばあちゃんになること。まじめにプレーして、かわいく暮らす。テニスとピックルボールには、ずっとそばにいてほしい。私の体が元気でいられるように、とても長い道のりを、一緒に歩いてほしい。白髪になっても、笑ってコートに立てる、その日まで。',
+    '私はもともと、テニスをやっていました。',
+    '今年、ハワイを旅行したとき、ワイキキビーチのそばで、コートの前を通りかかりました。中には入らず、フェンス越しに、人が打つのを見ていただけです。手にしているラケットは、テニスラケットよりひと回り小さく、ボールはネットの前を行ったり来たりして、リズムは軽やかでした。',
+    'そのとき、コートの空に、ひとすじの虹が浮かびました。淡く、見えたり消えたりしています。よく見ると、その横にもう一本。二重の虹でした。',
+    'あの日から、私のバッグの中に、ラケットが一本増えました。テニスは、いまも好きです。ピックルボールも、大好きになりました。いまは旅行のたびに、近くに屋内か屋外のピックルボールコートがないか、まず調べます。',
+    'このブログに書いているのは、そういうことです。コート、旅、そしてその途中の小さな発見。ふたご座の好奇心は、いつも新しい突破口や、成長の可能性を見つけたくなります。INTJの私は、人生で出会う、ひとつひとつの確かな美しさを、つい真剣に考え込んでしまいます。それから、かわいいものは、なんでも好きです。たとえば、Hello Kitty😝',
+    '私は、ずいぶん先の目標を自分に立てました。いつか、かわいいおばあちゃんになること。テニスとピックルボールには、ずっとそばにいてほしい。心も体も健やかでいられるように。人生の輝きを、一緒に味わっていけるように。',
+    'あなたも、ピックルボールを好きになったのなら。あるいは、どこかのフェンスの外で、入ろうか迷っているなら。どうぞ、入って座っていってください。',
   ],
   en: [
-    'It was an afternoon beside Waikiki Beach, on a trip to Hawaii. In my workout clothes, I stood outside the fence of a pickleball court, watching several teams of lively young people inside having fun with the game. Just then, a rainbow just as bright and lively appeared overhead. From that moment, a love I could not trace to any beginning grew deeper and deeper.',
-    'I\'m Masami, a Gemini · INTJ. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite.',
-    'Tennis has not left me. This smaller court simply cannot hold the long, confident strokes I used to trust. The paddle is shorter, the ball has its own ideas, and I write these things down as I go.',
-    'This little site is called Hello Masami. It is my diary, not a lesson and not a clinic. If you are learning too, you are welcome to read along. We can take our time.',
-  ],  vi: [
-    'Đó là một buổi chiều bên bãi biển Waikiki, trong chuyến du lịch Hawaii. Mình mặc đồ tập, đứng ngoài lưới chắn của sân pickleball, ngắm mấy nhóm bạn trẻ tràn đầy sức sống đang tận hưởng niềm vui pickleball trong sân. Vừa đúng lúc ấy, một dải cầu vồng cũng rực rỡ và tràn đầy sức sống như thế hiện ra giữa trời. Từ đó, tình chẳng biết bắt đầu từ đâu, chỉ biết mỗi ngày một sâu đậm.',
-    'Mình là Masami, Song Tử · INTJ. Nếu mình là một người mẹ, pickleball sẽ là đứa con thứ hai. Tennis là đứa lớn, pickleball là đứa nhỏ — chỉ có đứa đến trước, đứa đến sau, tình thương thì không thiên vị.',
-    'Những gì tennis dạy mình vẫn còn đó, chỉ là sân nhỏ này không chứa nổi những động tác lớn ngày trước. Vợt ngắn hơn, quả bóng cũng có ý riêng của nó, nên mình vừa sửa vừa ghi lại.',
-    'Trang nhỏ này tên là Hello Masami. Đây là cuốn nhật ký của mình, không phải giáo trình, cũng không phải lớp học. Nếu bạn cũng đang học, cứ ghé đọc cùng. Mình đi chậm thôi, không vội.',
+    'I used to play tennis.',
+    'This year I went to Hawaii. Beside Waikiki Beach, I wandered past a court. I didn’t go in; I just watched through the fence as other people played. The paddles in their hands were a size smaller than a tennis racket. The ball went back and forth over the net, light and quick.',
+    'Just then a rainbow rose over the court, faint, there and not there. I looked again. Beside it was another. A double rainbow.',
+    'From that day, there was one more paddle in my bag. I still love tennis, and pickleball has found its own place in my heart. Whenever I travel now, the first thing I look up is whether there are courts nearby, indoors or out.',
+    'This blog is where I keep all of that: courts, trips, and the small discoveries along the way. The Gemini in me is always curious, always hoping to find a new breakthrough, a new way to grow. The INTJ in me can’t help turning over, carefully, every small and true beauty in life. And I love anything cute. Hello Kitty😝, for one.',
+    'I’ve set myself a very long-term goal: to become a cute old granny someday. I hope tennis and pickleball will stay with me, keep me well in body and mind, and help me live a life that’s radiant.',
+    'If you’ve fallen for pickleball too, or you’re standing outside some fence somewhere, wondering whether to go in, come in and stay a while.',
+  ],
+  vi: [
+    'Mình vốn chơi tennis.',
+    'Năm nay đi Hawaii, bên bãi biển Waikiki, mình đi ngang một khu sân, không bước vào, chỉ đứng sau hàng rào xem người ta chơi. Cây vợt trong tay họ nhỏ hơn vợt tennis một chút, quả bóng đi qua đi lại trước lưới, nhịp nhẹ và nhanh.',
+    'Đúng lúc ấy, trên sân hiện lên một cầu vồng, nhạt nhạt, lúc có lúc không. Nhìn kỹ hơn, bên cạnh còn một cầu vồng nữa. Là cầu vồng đôi.',
+    'Từ hôm đó, trong túi vợt của mình có thêm một cây vợt. Tennis mình vẫn thích, còn pickleball cũng thành món mình yêu. Giờ mỗi lần đi xa, mình đều tìm trước xem gần đó có sân pickleball nào, trong nhà hay ngoài trời.',
+    'Blog này ghi lại đúng những điều ấy: sân bóng, chuyến đi, và những điều nhỏ nhặt mình bắt gặp trên đường. Cái tò mò của Song Tử luôn muốn mình đi tìm những bước đột phá và khả năng trưởng thành mới; phần INTJ trong mình thì không nhịn được mà nghiền ngẫm kỹ từng điều đẹp đẽ có thật trong đời. Ngoài ra, mình thích mọi thứ dễ thương, chẳng hạn Hello Kitty😝',
+    'Mình tự đặt cho mình một mục tiêu rất dài hạn: sau này làm một bà lão đáng yêu. Mong tennis và pickleball cứ ở bên mình, cho mình thân tâm khỏe mạnh, cùng mình đi qua những ngày rực rỡ của cuộc đời.',
+    'Nếu bạn cũng vừa đem lòng yêu pickleball, hoặc đang đứng ngoài một hàng rào nào đó, phân vân có nên bước vào không, thì mời bạn vào ngồi chơi một lát.',
   ],
 };
 ---
-<BaseLayout lang={lang} title={lang === 'zh-cn' ? '关于我｜从网球到匹克球，始于威基基海滩上空的一道双彩虹' : t(lang, 'aboutTitle')} exactTitle={lang === 'zh-cn'} description={lang === 'zh-cn' ? t(lang, 'aboutDescription') : undefined} paths={paths} current="about">
+<BaseLayout lang={lang} title={longTitle[lang]} exactTitle description={t(lang, 'aboutDescription')} paths={paths} current="about">
   <div class="page-hero">
     <TikiPortrait size="card" alt={t(lang, 'placeholderLabel')} />
     <div>

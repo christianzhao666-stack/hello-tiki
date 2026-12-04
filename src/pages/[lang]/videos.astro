@@ -11,7 +11,7 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
 const captionsHint = t(lang, 'captionsHint') || undefined;
 const featured = videos.featured;
 ---
-<BaseLayout lang={lang} title={t(lang, 'videosTitle')} description={lang === 'zh-cn' ? t(lang, 'videosDescription') : undefined} paths={paths} current="videos">
+<BaseLayout lang={lang} title={t(lang, 'videosTitle')} description={t(lang, 'videosDescription')} paths={paths} current="videos">
   <h1>{t(lang, 'videosTitle')}</h1>
   <p>{t(lang, 'videosLead')}</p>
   <div class="feature-card" style="margin: 1rem 0 1.5rem;">
@@ -27,7 +27,7 @@ const featured = videos.featured;
 
   <section class="video-shelf">
     <h2>{t(lang, 'highlightsTitle')}</h2>
-    <p>{t(lang, 'highlightsLead')}</p>
+    {t(lang, 'highlightsLead').split('\n\n').map((para) => <p>{para}</p>)}
     <div class="yt-grid">
       {videos.highlights.map((item) => (
         <VideoEmbed lang={lang} item={item} showEvent captionsHint={captionsHint} />

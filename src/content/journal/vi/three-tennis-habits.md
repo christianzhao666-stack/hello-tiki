@@ -1,6 +1,6 @@
 ---
-title: Ba thói quen tennis mình đang cố bỏ trước tiên
-description: Kéo vợt ra sau quá dài, đứng mãi ở cuối sân, và giao bóng trên đầu — kèm đường dẫn đến bộ truyện tranh đối chiếu tám khung.
+title: "Từ tennis sang pickleball: ba thói quen mình phải sửa trước tiên"
+description: "Kéo vợt quá xa, ở mãi cuối sân, và giao bóng từ trên đầu: ba thói quen tennis mình phải sửa trước tiên. Bản đối chiếu đầy đủ nằm trong bộ truyện tranh tám khung."
 slug: three-tennis-habits
 translationKey: three-tennis-habits
 lang: vi
@@ -10,14 +10,39 @@ tags: [tennis-habit, serve, dink, kitchen]
 status: published
 ---
 
-Tennis cho mình cảm giác thời điểm và bộ chân, mình rất vui khi giữ được những thứ đó. Nhưng trên sân pickleball, có vài thói quen cản đường trước tiên. Đây là ba thói quen mình hay bắt gặp ở bản thân nhất. Bộ đầy đủ tám cặp đối chiếu nằm ở trang [truyện tranh từ tennis sang pickleball](/vi/learn/tennis-to-pickleball/).
+Tennis cho mình khả năng phán đoán và cảm giác bước chân, những thứ mình rất trân trọng. Nhưng vừa bước vào sân pickleball, vài thói quen lại ùa ra trước để làm khó mình. Dưới đây là ba thói quen mình hay mắc nhất. Bản đối chiếu đủ tám khung nằm ở [truyện tranh từ tennis sang pickleball](/vi/learn/tennis-to-pickleball/).
 
-**Thứ nhất, kéo vợt ra sau quá dài.** Trong tennis, mình kéo vợt ra sau thật xa rồi vung trọn. Sân pickleball nhỏ hơn, bóng đến sớm hơn, nên cú vung ấy thường bị trễ, hoặc bóng bay quá dài. Mình đang tập giữ vợt ở phía trước và rút ngắn động tác. Đây không phải lệnh cấm đánh mạnh; chỉ là cách để hoàn thành cú đánh ở phía trước người trước đã.
+## 1. Kéo vợt quá xa: giữ vợt ở trước người
 
-**Thứ hai, mình đứng mãi ở cuối sân.** Trong tennis, đôi công có thể diễn ra ở đó rất lâu. Còn trong pickleball, nếu sau cú thứ ba mình không tiến lên, đội bên kia đã chiếm lưới và mình cứ phải phòng thủ. Mình tự nhắc: tiến lên được thì tiến, và giữ vị trí ngay sau vạch bếp thay vì lùi về cuối sân cho thoải mái.
+**Mình khi chơi tennis:** quen kéo vợt thật xa ra sau, rồi quét trọn một đường.
 
-**Thứ ba, mình vẫn muốn giao bóng như tennis.** Giao bóng trên đầu không thuộc về nơi này. Giao bóng vô lê phải thấp tay, điểm chạm bóng dưới thắt lưng. Cũng có thể giao kiểu thả bóng: bóng nảy trước, khi đó không còn giới hạn thấp tay và thắt lưng. Với mình, điều này thay đổi cả nhịp lẫn kỹ thuật: giao bóng là để bắt đầu pha bóng cho chắc, hơn là thắng điểm ngay.
+**Trên sân pickleball:** sân nhỏ, bóng đến nhanh, kéo vợt lớn thường không kịp, và dễ đánh bay bóng.
 
-Truyện tranh còn so sánh cú dink, chân trong bếp, xoáy lên và cách cầm vợt. Mình đang chuyển từ kiểu cầm western chặt tay của tennis sang kiểu continental thả lỏng hơn, như nhiều hướng dẫn cho người mới gợi ý. Mình không coi đó là cách cầm đúng duy nhất, chỉ là cách mình đang tập.
+**Giờ mình tập thế này:** giữ vợt ở trước người, làm động tác ngắn lại, trước hết học cách hoàn tất cú đánh ngay trước người. Không phải là mãi mãi không được dùng lực, chỉ là trước hết tập cho vững chuyện “trước người” này.
 
-Nếu bạn cũng chuyển sang từ tennis, mong bạn xem tám khung ấy rồi quay lại đọc bài này.
+## 2. Ở mãi cuối sân: sau cú thứ ba, tiến lên
+
+**Mình khi chơi tennis:** đánh qua đánh lại ở cuối sân rất lâu, và không thấy có gì sai.
+
+**Trên sân pickleball:** sau cú thứ ba mà vẫn chưa tiến lên vạch bếp, đối phương đã đứng sát lưới, còn mình cứ mãi bị động.
+
+**Lời tự nhắc:** lên được thì lên, đứng ngay sau vạch bếp, đừng lùi về vạch cuối sân quen thuộc cho dễ chịu.
+
+## 3. Giao bóng vẫn theo kiểu tennis: giao thấp tay
+
+Tung bóng lên rồi quất từ trên đầu như tennis thì ở đây không đúng luật.
+
+- **Giao vô lê (volley serve):** đánh từ dưới lên, điểm chạm bóng dưới thắt lưng.
+- **Drop serve:** thả bóng cho nảy lên rồi mới đánh. Lúc này không còn bị giới hạn “thấp tay” và “dưới thắt lưng” nữa.
+
+Với mình, đổi không chỉ là động tác mà cả nhịp: giao bóng bây giờ là giữ cho bóng ổn định, đưa nó vào pha bóng, chứ không phải một cú giành điểm.
+
+## Còn vài chỗ nữa, mình đang học
+
+Cú dink, chân trong bếp, xoáy lên, cách cầm vợt: trong truyện tranh đều có đối chiếu trái phải.
+
+Về cách cầm vợt, mình đang chuyển từ kiểu western của tennis sang kiểu continental thả lỏng hơn. Nhiều hướng dẫn cho người mới cũng gợi ý như vậy, nhưng đó không phải cách cầm đúng duy nhất, chỉ là cách mình đang tập.
+
+Sửa thói quen là chuyện tay luôn chậm hơn đầu nửa nhịp. Mình không vội, từng thứ một.
+
+Nếu bạn cũng từ tennis sang, mời bạn xem tám khung ấy trước, rồi quay lại bài này đối chiếu cùng mình.

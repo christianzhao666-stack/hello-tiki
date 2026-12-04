@@ -1,6 +1,6 @@
 ---
-title: Aggressive dinks are not a harder push
-description: Power from the legs, spin from the paddle, placement from the eyes. How to hit an aggressive dink, plus two drills to run next time on court.
+title: "Aggressive dinks in pickleball: power from the legs, spin from the paddle, placement from the eyes"
+description: "An aggressive pickleball dink is not a harder push: power from the legs and hips, spin from the paddle head, placement from the eyes. Plus two drills to repeat on court."
 slug: aggressive-dink
 translationKey: aggressive-dink
 lang: en
@@ -28,33 +28,40 @@ video:
 
 After a game I keep coming back to this: an aggressive dink is not a harder push.
 
-## Power
+The ball floats toward you at the net, and your hand wants to add a little more force. But the force does not live in the hand.
 
-That force has to come from the legs and hips, with the weight traveling through. The arm is only a channel that delivers the energy to the paddle; it should not be the engine.
+## Power: from the legs and hips
+
+Settle low, then send the weight forward and up through the legs and hips. The arm is only a channel that delivers the energy to the paddle; it should not be the engine.
 
 <div data-journal-figure="power"></div>
 
-## Spin
+## Spin: paddle head down, brush the lower half
 
-Start with the paddle head down, and brush the lower half of the ball. A flat face only meets the ball at its equator, and the shot stays level and floaty — easy to return without taking a step.
+Start with the paddle head down, and brush the lower half of the ball along a shallow U-shaped path. That is what puts topspin on it. A flat face only meets the ball at its equator, and the shot stays level and floaty, easy to return without taking a step.
 
 <div data-journal-figure="spin"></div>
 
-## Placement
+## Placement: not for the point, for the next ball
 
-The point of this shot is not to win the rally right there. It is to make the other person hit while moving, or off balance, then put the next ball away when it sits up. Do not feed the ball into the space directly in front of their body.
+The point of this shot is not to win the rally right there. It is to make the other player hit while moving, or off balance, then put the next ball away when it sits up. Do not feed it into the space directly in front of their body.
+
+Aim in this order: **① the inside foot, ② the hip on the paddle side, ③ the wide corner.**
 
 <div data-journal-figure="placement"></div>
 
-## Three things to practice
+## Three things to tell yourself before you hit
 
-- **Do not plant the feet.** Split-step to catch the rhythm, and put your weight into the ball.
+- **Do not plant your feet.** Split-step to catch the rhythm, and put your weight into the ball.
 - **Paddle head down first.** The path is a U: forward, then up, as two separate moves.
-- **Look at the feet before you swing.** Go first to the inside foot, then the hip on the paddle side, and the wide corner if there is room.
+- **Look at the feet before you swing.** Inside foot first, then the paddle-side hip, then the wide corner if there is room.
 
-If the ball is still below the tape, only lift it — do not push. Only when it is above the tape do you press down.
+If the ball is still below the tape, only lift it; do not push. Only when it is above the tape do you press down.
 
-Two drills are worth repeating. One is a figure-eight dink, twenty shots at a time, watching only whether the paddle head is down. The other is three cross-court balls that get wider, then a fourth that changes direction to the inside foot — and when the ball sits up, that is when you add pace.
+## Two drills
+
+1. **A figure-eight dink.** Twenty shots at a time, watching only one thing: is the paddle head down?
+2. **Three cross-court balls, then a change.** Make the first three wider and wider, then change direction on the fourth to the inside foot. When the ball sits up, that is when you add pace.
 
 Keep this line: the legs give the power, the paddle gives the spin, and the eyes find the placement.
 

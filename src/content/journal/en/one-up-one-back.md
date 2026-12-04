@@ -1,6 +1,6 @@
 ---
-title: 'One-Up, One-Back: Tennis Trains Volleys and Passing Shots, Pickleball Trains Attack and Reset'
-description: The same formation — one player at the net, one in the back. In tennis it is volleys versus passing shots; in pickleball it is attack at the kitchen, and a reset plus defend-then-counter from the transition zone.
+title: "One up, one back: tennis trains volleys and passing shots, pickleball trains attack and reset"
+description: "The same formation, one player at the net and one in the back. In tennis it is volleys against passing shots; in pickleball it is attack at the kitchen line, plus a reset and defend-then-counter from the transition zone."
 slug: one-up-one-back
 translationKey: one-up-one-back
 lang: en
@@ -22,54 +22,70 @@ video:
   bilibili: BV1JGyWztEs1
 ---
 
-I watched a practice between two strong players today, and the formation looked instantly familiar: one already at the net, the other in the back. In tennis, this is usually a "volleys versus baseline passing shots" drill. One person at the net works on volleys; the other, in the backcourt, works on controlling and pressuring the net player. Each side is training something different. But after I watched this pickleball drill through, I realized the two sports are not training quite the same thing.
+I watched a practice between two strong players today, and the formation looked instantly familiar: one already at the net, the other staying back.
+
+It was like spotting a familiar face in a crowd and walking over, only to find it was someone else.
+
+In tennis, this formation is usually a “volleys versus baseline passing shots” drill. But after watching the pickleball version all the way through, I realized the same formation trains something different. I will start with tennis, then pickleball, then put the two side by side.
 
 ## Tennis: volleys at the net, passing shots from the baseline
 
+One player works on volleys at the net; the other, in the backcourt, works on controlling the ball and pressuring the net player. Each side is training something different.
+
 ### The net player (the volleyer)
 
-- **Volley fundamentals:** Keep the motion small. Don't take a big swing. Use the angle of the paddle face, and the body moving forward, to block the ball and borrow its pace.
-- **Reaction and preparation:** Keep the paddle head up in front of your body. When the opponent hits, take a small split step, then quickly decide forehand or backhand.
-- **Low volleys:** They will go at your feet, so practice bending your knees, dropping your center of gravity, and punching the low ball deep or off at an angle.
-- **Overheads:** When they lob, turn sideways, move back, and smash it down.
-- **Placement:** Volley deep to pin them back, or cut a sharp crosscourt angle to finish the point. Sometimes you also practice a drop volley.
+- **Volley fundamentals.** Small motion, no big swing. Use the racket-face angle and a step forward to block the ball and borrow its pace.
+- **Reaction and preparation.** Keep the racket head up in front of you. A small split step as the opponent hits, then a quick read: forehand or backhand.
+- **Low volleys.** The opponent hits at your feet. Bend the knees, lower your weight, and block the low ball deep, or at an angle.
+- **The overhead.** When the opponent lobs, turn sideways, retreat, and smash it down.
+- **Placement.** Volley deep to pin them back, or cut an angle for a winner. Sometimes practice the drop volley too.
 
-### The back player (the baseliner)
+### The baseline player
 
-- **Control and consistency:** Feed the ball back and forth, keeping the forehand and backhand steady and the placement accurate.
-- **Passing shots:** Go down the line or crosscourt, past the net player.
-- **At the feet:** Hit a topspin dipping ball that forces them to volley low.
-- **Lobs:** When the net player has come in too close, lob over their head.
-- **Handling the fast volley coming back:** The ball comes back quickly, in a short rhythm, so you practice quick movement and a compact swing.
+- **Control and consistency.** Trade balls back and forth, steady on both wings, accurate on placement.
+- **The passing shot.** Down the line or crosscourt, past the net player.
+- **Pinning the feet.** A dipping topspin ball that forces a low volley.
+- **The lob.** If the net player crowds in, go over their head.
+- **Handling fast balls back.** The volleys come back quickly and the rhythm is short, so the movement is quick and the swing is short.
 
-## Pickleball: attack at the net, reset from the transition zone
+## Pickleball: attack at the kitchen line, reset from the transition zone
 
-This drill is more like a singles-style practice for two people. One player is already at the kitchen line — the net. The other stands about two steps inside the baseline, in the transition zone. In this formation, the two players have different training goals.
+This is a drill for two players. One is already at the kitchen line, which is the net. The other stands in the transition zone, about two steps inside the baseline. The formation is the same, but the two players’ goals are different.
 
-The player at the kitchen line is working more on offense, keeping the pressure coming — down at the transition player's feet and body.
-
-The player in the transition zone is working on reset shots, and on defending and then countering. What I watched for especially was the movement: a low center of gravity, a wide, steady stance, and a split step before every hit. The block itself is compact — a short forehand block, often a two-handed backhand block — absorbing the pace and dropping the ball softly back into the kitchen. Once the reset is in, they look for a chance to move forward.
+**The player at the kitchen line trains attack.** Keep the pressure coming down, at the transition-zone player’s feet and body, without a break.
 
 <div data-journal-figure="net"></div>
 
+**The player in the transition zone trains the reset, and defend-then-counter.** This is the player I watched most closely:
+
+- Weight low, feet wide, steady.
+- A split step before every shot.
+- A very small backswing: a short block on the forehand, often a two-handed block on the backhand.
+- Soak up the pace and send the ball softly back into the kitchen.
+
+Once the reset is made, look for the chance to move forward.
+
 <div data-journal-figure="back"></div>
 
-## Same formation, different work in the back
+## Same formation, a different back player
 
-This practice is actually a lot like tennis, and also not the same. In the same one-up, one-back shape, the net side is almost the same skill: volleys, reactions, picking up balls at the feet — nearly identical to the quick exchanges at the kitchen line. That is why people who have played tennis often pick up pickleball volleys very quickly.
+At the net, the job is almost the same. Volleys, reactions, blocking the ball at the feet: they are close to the quick exchanges at the kitchen line. That is why tennis players often pick up pickleball volleys fast.
 
-The back player, though, is training something else. In tennis the back player attacks the net player — passing shots, topspin dips at the feet, lobs over the head. In pickleball the player in the transition zone first resets the ball into the kitchen, slows the rally down, and earns the chance to move forward, before thinking about a counter.
+But the player in the back is training something different:
 
-One more thing I keep reminding myself: in tennis we are taught to stay out of mid-court, out of no-man's-land. In pickleball, the transition zone is a place you have to learn to stand in, reset from, and then walk forward.
+- **Tennis backcourt:** attack the net player, with the passing shot, the dipping topspin at the feet, the lob over the head.
+- **Pickleball transition zone:** reset the ball into the kitchen first, bring the pace down, and earn a way forward. The counterattack comes after that.
 
-One line to remember: same one-up, one-back — the net is still training the volley, but the back is training attack in one sport and the reset in the other.
+One more thing I remind myself of. In tennis we are taught to stay out of midcourt, the no man’s land. In pickleball, the transition zone is exactly where I have to learn to stand, to reset, and then to move forward.
+
+To remember it: the same one-up, one-back, but at the net both are working on volleys, while in the back one trains attack and the other trains the reset.
 
 <div class="callout">
-<p><strong>A note for next time on court</strong></p>
+<p><strong>A pocket note for next time on court</strong></p>
 <ul>
-<li>Tennis at the net: small motion, paddle head in front, split step; bend for the low ball, and also use the overhead, the deep volley, and the angle.</li>
+<li>Tennis at the net: small motion, racket head in front, split step; bend for the low ball, and also use the overhead, the deep volley, and the angle.</li>
 <li>Tennis in the back: first keep it steady, then work on the passing shot, the ball at the feet, the lob, and handling the fast volley coming back.</li>
-<li>Pickleball at the net: stand outside the kitchen line and keep the attacking pressure on.</li>
+<li>Pickleball at the kitchen line: stand outside the line and keep the attacking pressure on.</li>
 <li>Pickleball in the transition zone: stay low, split-step, use a short block to take the pace off, reset into the kitchen, then move forward.</li>
 <li>The net is similar, so volleys come quickly. The back is different: in tennis you attack through, in pickleball you reset.</li>
 </ul>

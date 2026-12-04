@@ -9,7 +9,7 @@ export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/tennis-to-pickleball/`)])) as Record<Lang, string>;
 ---
-<BaseLayout lang={lang} title={t(lang, 'tennisTitle')} description={lang === 'zh-cn' ? t(lang, 'tennisDescription') : tennisComic.intro[lang]} paths={paths} current="tennis">
+<BaseLayout lang={lang} title={t(lang, 'tennisTitle')} description={t(lang, 'tennisDescription')} paths={paths} current="tennis">
   <div class="page-hero comic-intro">
     <img class="comic-mascot" src="/images/tiki/mascot-256.webp" srcset="/images/tiki/mascot-256.webp 256w, /images/tiki/mascot-512.webp 512w" sizes="88px" width="88" height="88" alt="" />
     <div>

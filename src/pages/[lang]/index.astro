@@ -22,16 +22,14 @@ const featured = videos.featured ?? videos.items[0];
 const waikikiArt = getWaikikiArt();
 const captionsHint = t(lang, 'captionsHint') || undefined;
 ---
-<BaseLayout lang={lang} title={lang === 'zh-cn' ? `${t(lang, 'siteName')}｜${t(lang, 'tagline')}` : t(lang, 'siteName')} description={t(lang, 'tagline')} paths={paths} current="home">
+<BaseLayout lang={lang} title={`${t(lang, 'siteName')}｜${t(lang, 'tagline')}`} description={t(lang, 'tagline')} paths={paths} current="home">
   <section class={waikikiArt ? "hero hero-with-scene" : "hero"}>
     <div>
       <h1 class="eyebrow">{t(lang, 'tagline')}</h1>
       <p class="home-intro">{t(lang, 'homeHero').split('\n').map((line, n) => <>{n > 0 && <br />}{line}</>)}</p>
       <p class="home-verse">{t(lang, 'homeVerse')}</p>
       <p class="home-lead">{t(lang, 'homeLead')}</p>
-      {(lang === 'zh-cn' || lang === 'ja') && (
-        <p class="home-story-link"><a href={localePath(lang, 'about')}>{t(lang, 'aboutStoryLink')}</a></p>
-      )}
+      <p class="home-story-link"><a href={localePath(lang, 'about')}>{t(lang, 'aboutStoryLink')}</a></p>
       <div class="actions">
         <a class="btn btn-primary" href={localePath(lang, lang === 'zh-cn' ? 'journal' : 'videos')}>{lang === 'zh-cn' ? t(lang, 'allPosts') : t(lang, 'navVideos')}</a>
         <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>
@@ -56,7 +54,7 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
       <h2>{t(lang, 'highlightsTitle')}</h2>
       <a href={localePath(lang, 'videos')}>{t(lang, 'navVideos')}</a>
     </div>
-    <p>{t(lang, 'highlightsLead')}</p>
+    {t(lang, 'highlightsLead').split('\n\n').map((para) => <p>{para}</p>)}
     <div class="yt-grid">
       {videos.highlights.map((item) => (
         <VideoEmbed lang={lang} item={item} showEvent captionsHint={captionsHint} />

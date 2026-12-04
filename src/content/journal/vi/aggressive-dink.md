@@ -1,6 +1,6 @@
 ---
-title: Dink tấn công không phải là đẩy bóng mạnh hơn
-description: Lực từ chân, xoáy từ vợt, điểm rơi từ đôi mắt. Cách đánh cú dink tấn công, kèm hai bài tập cho lần ra sân tới.
+title: "Dink tấn công trong pickleball: lực từ chân, xoáy từ đầu vợt, điểm rơi nhờ đôi mắt"
+description: "Dink tấn công không phải là đẩy bóng mạnh hơn: lực đến từ chân và hông, xoáy đến từ đầu vợt, điểm rơi nhờ đôi mắt. Kèm hai bài tập nhỏ để luyện đi luyện lại."
 slug: aggressive-dink
 translationKey: aggressive-dink
 lang: vi
@@ -26,44 +26,53 @@ video:
   bilibili: BV19SHj6bE8F
 ---
 
-Đánh xong một trận, mình cứ nghĩ mãi về điều này: dink tấn công không phải là đẩy bóng mạnh hơn.
+Đánh xong, mình càng nghĩ càng thấy: dink tấn công không phải là đẩy bóng mạnh hơn.
 
-## Lực
+Bóng chậm rãi bay đến sát lưới, tay cứ muốn thêm cho nó một chút lực. Nhưng lực thật sự không nằm ở tay.
 
-Lực ấy phải đến từ chân và hông, trọng tâm đi xuyên qua bóng. Cánh tay chỉ là đường dẫn đưa năng lượng tới vợt, không phải là động cơ.
+## Lực: từ chân và hông
+
+Hạ thấp người cho vững, hạ trọng tâm xuống, rồi để chân và hông đẩy sức về phía trước, hướng lên. Cánh tay chỉ là đường dẫn, đưa năng lượng đến mặt vợt; đừng để cánh tay tự gồng lên làm việc.
 
 <div data-journal-figure="power"></div>
 
-## Xoáy
+## Xoáy: đầu vợt chúc xuống, quét nửa dưới quả bóng
 
-Bắt đầu với đầu vợt chúc xuống, chà vào nửa dưới quả bóng. Mặt vợt phẳng chỉ chạm bóng ở ngang “xích đạo”, bóng bay ngang và bồng bềnh — đối thủ chẳng cần bước chân cũng trả lại được.
+Đầu vợt chúc xuống trước, rồi quét qua nửa dưới của quả bóng theo một đường cong chữ U nông, bóng sẽ mang xoáy lên.
+
+Nếu mặt vợt đẩy thẳng ra, nó chỉ chạm vào “đường xích đạo” của bóng: bóng đi vừa phẳng vừa lơ lửng, đối phương không cần nhích chân cũng trả được.
 
 <div data-journal-figure="spin"></div>
 
-## Điểm rơi
+## Điểm rơi: cú này không phải để ghi điểm
 
-Mục đích của cú này không phải là thắng điểm ngay. Mà là khiến đối thủ phải vừa di chuyển vừa đánh, hoặc mất thăng bằng, rồi khi bóng bật cao thì kết thúc ở quả tiếp theo. Đừng đưa bóng vào khoảng ngay trước người họ.
+Mục đích của cú này không phải ghi điểm ngay, mà là ép đối phương phải di chuyển và mất thăng bằng; đến khi bóng nảy cao, cú sau mới đè xuống. Đừng đưa bóng vào ngay trước người họ, như thế chẳng khác nào mời họ tiện tay đánh trả.
+
+Thứ tự điểm rơi là: **① chân phía trong, ② hông bên cầm vợt, ③ góc ngoài.**
 
 <div data-journal-figure="placement"></div>
 
-## Ba điều cần tập
+## Trước khi ra sân, nhẩm ba điều
 
-- **Đừng đứng chôn chân.** Bước đệm để bắt nhịp, dồn trọng lượng vào bóng.
-- **Đầu vợt chúc xuống trước.** Đường vợt là chữ U: tiến về trước, rồi đi lên, tách thành hai nhịp.
-- **Nhìn chân đối thủ trước khi vung.** Trước tiên nhắm chân phía trong, rồi hông bên tay cầm vợt, còn chỗ thì đánh góc rộng.
+- **Chân đừng đứng chết.** Nhún nhẹ chia chân (split step) để vào nhịp, dồn trọng tâm vào quả bóng này.
+- **Đầu vợt chúc xuống trước.** Đường đi là chữ U: trước hết về phía trước, rồi mới hướng lên, hai nhịp tách rời.
+- **Nhìn chân đối phương trước khi đánh.** Đánh chân phía trong trước, rồi hông bên cầm vợt, còn chỗ thì mới kéo ra góc ngoài.
 
-Nếu bóng còn thấp hơn mép lưới thì chỉ nâng — đừng đẩy. Chỉ khi bóng cao hơn mép lưới mới ép xuống.
+Bóng còn dưới mép lưới thì chỉ nâng, không đẩy; lên trên mép lưới rồi mới đè xuống.
 
-Có hai bài tập đáng lặp lại. Một là dink hình số tám, mỗi lượt hai mươi quả, chỉ để ý xem đầu vợt có chúc xuống không. Hai là ba quả chéo sân mỗi quả rộng hơn, quả thứ tư đổi hướng vào chân phía trong — và khi bóng bật cao, đó là lúc tăng tốc.
+## Hai bài tập nhỏ
 
-Một câu để nhớ: chân cho lực, vợt cho xoáy, mắt tìm điểm rơi.
+1. **Dink hình số 8.** Hai mươi cú một hiệp, chỉ nhìn một điều: đầu vợt có chúc xuống không.
+2. **Ba cú chéo kéo rộng, cú thứ tư đổi đường.** Ba cú đầu kéo đối phương ra rộng, cú thứ tư đổi hướng vào chân phía trong; bóng vừa nảy cao thì mới tăng tốc.
+
+Nhớ một câu: chân cho lực, vợt cho xoáy, mắt cho điểm rơi.
 
 <div class="callout">
-<p><strong>Ghi chú cho lần ra sân tới</strong></p>
+<p><strong>Tờ nhớ cho lần ra sân tới</strong></p>
 <ul>
-<li>Đừng chôn chân. Đầu vợt chúc xuống trước. Nhìn chân đối thủ trước khi vung.</li>
-<li>Bóng thấp hơn lưới thì chỉ nâng; cao hơn lưới mới ép.</li>
-<li>Bài tập: dink hình số tám, mỗi lượt hai mươi quả; ba quả chéo sân rộng dần, rồi đổi hướng vào chân phía trong.</li>
-<li>Chân cho lực, vợt cho xoáy, mắt tìm điểm rơi.</li>
+<li>Chân đừng đứng chết; đầu vợt chúc xuống trước; nhìn chân đối phương trước khi đánh.</li>
+<li>Dưới mép lưới chỉ nâng, trên mép lưới mới đè.</li>
+<li>Bài tập: dink hình số 8 hai mươi cú; ba cú chéo kéo rộng, cú thứ tư đổi đường vào chân phía trong.</li>
+<li>Chân cho lực, vợt cho xoáy, mắt cho điểm rơi.</li>
 </ul>
 </div>

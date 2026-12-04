@@ -93,17 +93,4 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
     {posts.map((post) => <PostCard lang={lang} post={post} />)}
   </div>
 
-  <div class="grid-cards">
-    <article class="feature-card mint">
-      <div class="icon-row"><img src="/icons/paddle.svg" alt="" width="40" height="40" /><h2>{t(lang, 'tennisTeaserTitle')}</h2></div>
-      <p>{t(lang, 'tennisTeaserBody')}</p>
-      <p><a href={localePath(lang, 'journal/tennis-to-pickleball-comic')}>{t(lang, 'tennisLink')}</a></p>
-    </article>
-    <article class="feature-card sky">
-      <div class="icon-row"><img src="/icons/court.svg" alt="" width="40" height="40" /><h2>{t(lang, 'aboutTeaserTitle')}</h2></div>
-      <p>{t(lang, 'aboutTeaserBody')}</p>
-      <p><a href={localePath(lang, 'about')}>{t(lang, 'aboutLink')}</a></p>
-    </article>
-  </div>
-
 </BaseLayout>

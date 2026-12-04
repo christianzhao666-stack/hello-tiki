@@ -29,6 +29,7 @@ HANT_OVERRIDES = [
     ("站點", "網站"),
     ("球后", "球後"),
     ("只託不推", "只托不推"),
+    ("要髮長", "要發長"),
     # YouTube's own settings menu wording in Traditional Chinese
     ("可點選設定 → 字幕 → 自動翻譯 → 中文", "可點選設定 → 字幕 → 自動翻譯 → 中文（繁體）"),
 ]

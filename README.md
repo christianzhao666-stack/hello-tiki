@@ -56,6 +56,6 @@ Output: `dist-cn/` (only the Simplified edition, flattened to the site root, wit
 
 ### Journal illustrations
 
-Diary entries may list optional figures in frontmatter (`figures: [{ id, src, alt }]`), with a matching `<div data-journal-figure="id"></div>` slot in the body. The slot renders only if the file exists under `public/`; otherwise it is omitted, so missing art never shows as a broken image.
+Diary entries may list optional figures in frontmatter (`figures: [{ id, src, alt, caption? }]`), with a matching `<div data-journal-figure="id"></div>` slot in the body. The slot renders only if the file exists under `public/`; otherwise it is omitted, so missing art never shows as a broken image.
 
-For the aggressive-dink entry, drop the three drawings (lower-body loading, paddle-down U path, placement targets) in `/workspace/hellotiki/journal/aggressive-dink/` as `power.*`, `spin.*`, and `placement.*`, then run `python3 tools/optimize_art.py`. That writes webp/jpeg into `public/images/journal/aggressive-dink/`.
+美工 drops drawings in `/workspace/hellotiki/journal/<slug>/` as `<slot>.*` and `<slot>@2x.*` (for example `net.jpg`). Then run `python3 tools/optimize_art.py`, which writes webp/jpeg into `public/images/journal/<slug>/`. Do not copy reviewed-pending art into `public/` until it has been approved.

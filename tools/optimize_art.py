@@ -23,59 +23,80 @@ if WAIKIKI.exists():
     im = Image.open(WAIKIKI)
     save(im, out / 'waikiki-rainbow', 960); save(im, out / 'waikiki-rainbow@2x', 1600)
 
-# Journal illustrations (optional). 美工 drops files in this folder; skip work/ and unknowns.
-JOURNAL_DINK = Path('/workspace/hellotiki/journal/aggressive-dink')
-JOURNAL_OUT = ROOT / 'public/images/journal/aggressive-dink'
-JOURNAL_MAP = {
-    'power': {'power', 'legs', 'leg', 'loading', 'lower-body', 'lower_body', 'lowerbody', '力量', '下肢'},
-    'spin': {'spin', 'paddle', 'paddle-down', 'paddle_down', 'paddledown', 'u-path', 'upath', 'u_path', '旋转', '旋轉', '拍头', '拍頭'},
-    'placement': {'placement', 'targets', 'target', '落点', '落點'},
+# Journal illustrations (optional). 美工 drops files in /workspace/hellotiki/journal/<slug>/
+# as <slot>.jpg / <slot>@2x.jpg (or png/webp). Subfolders such as work/ are skipped.
+# Run `python3 tools/optimize_art.py` to write webp/jpeg into public/images/journal/<slug>/.
+JOURNAL_SRC = Path('/workspace/hellotiki/journal')
+JOURNAL_PUBLIC = ROOT / 'public/images/journal'
+JOURNAL_SKIP_DIRS = {'work'}
+JOURNAL_SKIP_STEMS = {'sheet', 'ref', 'reference', 'references', 'draft', 'chibi-ref', 'chibi_ref'}
+
+# Extra names that map onto a slot, in addition to the slot id itself.
+JOURNAL_ALIASES: dict[str, dict[str, set[str]]] = {
+    'aggressive-dink': {
+        'power': {'legs', 'leg', 'loading', 'lower-body', 'lowerbody', '力量', '下肢'},
+        'spin': {'paddle', 'paddle-down', 'paddledown', 'u-path', 'upath', '旋转', '旋轉', '拍头', '拍頭'},
+        'placement': {'targets', 'target', '落点', '落點'},
+    },
+    'one-up-one-back': {
+        'net': {'kitchen', 'volley', 'soft-volley', '网前', '網前'},
+        'back': {'baseline', 'drop', 'third-shot', '后场', '後場'},
+        'courts': {'court', 'size', 'overlay', '场地', '場地'},
+    },
 }
 
-def _stem_key(name: str) -> str:
-    s = Path(name).stem.lower().replace(' ', '-').replace('_', '-')
-    for prefix in ('fig-', 'fig_', 'art-', 'art_'):
-        if s.startswith(prefix):
-            s = s[len(prefix):]
-    return s
 
-def _slot_for(name: str) -> str | None:
+def _clean_stem(name: str) -> str:
     s = Path(name).stem.lower().replace('@2x', '')
-    s = s.replace(' ', '-').replace('_', '-').strip('-')
-    for slot, names in JOURNAL_MAP.items():
-        if s in names or any(part in names for part in s.split('-')):
+    return s.replace(' ', '-').replace('_', '-').strip('-')
+
+
+def _journal_slot(slug: str, name: str) -> str | None:
+    s = _clean_stem(name)
+    if not s or s in JOURNAL_SKIP_STEMS or s.split('-')[0] in JOURNAL_SKIP_STEMS:
+        return None
+    aliases = JOURNAL_ALIASES.get(slug)
+    if not aliases:
+        return s
+    if s in aliases:
+        return s
+    for slot, names in aliases.items():
+        if s == slot or s in names or any(part == slot or part in names for part in s.split('-')):
             return slot
     return None
 
-if JOURNAL_DINK.is_dir():
-    candidates: dict[str, list[Path]] = {s: [] for s in JOURNAL_MAP}
-    for p in JOURNAL_DINK.iterdir():
-        if not p.is_file() or p.suffix.lower() not in {'.jpg', '.jpeg', '.png', '.webp'}:
+
+if JOURNAL_SRC.is_dir():
+    for src_dir in sorted(JOURNAL_SRC.iterdir()):
+        if not src_dir.is_dir() or src_dir.name in JOURNAL_SKIP_DIRS:
             continue
-        slot = _slot_for(p.name)
-        if slot:
-            candidates[slot].append(p)
-    found = {}
-    for slot, files in candidates.items():
-        if not files:
+        slug = src_dir.name
+        candidates: dict[str, list[Path]] = {}
+        for img in src_dir.iterdir():
+            if not img.is_file() or img.suffix.lower() not in {'.jpg', '.jpeg', '.png', '.webp'}:
+                continue
+            slot = _journal_slot(slug, img.name)
+            if slot:
+                candidates.setdefault(slot, []).append(img)
+        if not candidates:
             continue
-        def rank(p: Path):
-            stem = p.stem.lower().replace('@2x', '').replace('_', '-').strip('-')
-            exact = 1 if stem == slot else 0
-            try:
-                w, h = Image.open(p).size
-            except Exception:
-                w, h = 0, 0
-            return (exact, w * h)
-        found[slot] = max(files, key=rank)
-    if found:
-        JOURNAL_OUT.mkdir(parents=True, exist_ok=True)
-        for slot, src in found.items():
+        out = JOURNAL_PUBLIC / slug
+        out.mkdir(parents=True, exist_ok=True)
+        for slot, files in candidates.items():
+            def rank(img: Path, slot=slot):
+                stem = _clean_stem(img.name)
+                exact = 1 if stem == slot else 0
+                try:
+                    w, h = Image.open(img).size
+                except Exception:
+                    w, h = 0, 0
+                return (exact, w * h)
+            src = max(files, key=rank)
             im = Image.open(src)
             if im.mode in ('RGBA', 'LA') or (im.mode == 'P' and 'transparency' in im.info):
                 bg = Image.new('RGBA', im.size, 'white')
                 bg.alpha_composite(im.convert('RGBA'))
                 im = bg
-            save(im, JOURNAL_OUT / slot, 960)
-            save(im, JOURNAL_OUT / f'{slot}@2x', 1600)
-            print(f'journal aggressive-dink: {src.name} ({im.size[0]}x{im.size[1]}) -> {slot}')
+            save(im, out / slot, 960)
+            save(im, out / f'{slot}@2x', 1600)
+            print(f'journal {slug}: {src.name} ({im.size[0]}x{im.size[1]}) -> {slot}')

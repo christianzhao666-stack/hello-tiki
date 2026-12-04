@@ -65,7 +65,7 @@ export const zhUi = {
   waikikiArtAlt: '插画：威基基的下午，我站在护网外看球，一道彩虹从青色的匹克球场上弯过去，上方还有一道淡淡的。',
   waikikiArtCaption: '威基基的那个下午',
   introVideosTitle: '入门介绍',
-  contactLead: '想跟我说句话，写在下面就好。我会收到邮件，看到后回复你。',
+  contactLead: '如果你有什么想对Masami说……',
   formName: '称呼',
   formEmail: '邮箱',
   formMessage: '想说的话',

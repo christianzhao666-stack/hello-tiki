@@ -124,7 +124,7 @@ const ui = {
     allCategories: 'すべてのカテゴリー',
     homeHero: 'ワイキキの午後、私はフェンスの外に立って人が打つのを見ていて、大きな虹が青緑のコートの上空を弧に渡っていました。',
     homeVerse: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。',
-    homeLead: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。この日記を、同じように学んでいる友達にも開いておきたいのです。',
+    homeLead: '私もテニスの愛好者です。二つの好きなものを同時に持てるのは、まるで二人の子どもを持つ母親のようで、テニスが上の子、ピックルボールが下の子。母親が上の子と下の子に注ぐ愛に偏りはなく、あるのはただ、生まれた順番だけです。私はテニスを愛し続けながら、この小さな場所で、同じようにテニスを愛し、私と同じくピックルボールに深い興味を持った皆さんと連れ立って歩き、互いの上達の道を分かち合いたいのです。',
   },
   en: {
     siteName: 'Hello Masami',
@@ -211,7 +211,7 @@ const ui = {
     allCategories: 'All categories',
     homeHero: 'One afternoon in Waikiki, I stood outside the fence and watched a rainbow arch over the teal courts.',
     homeVerse: 'Love begins without notice, and runs as deep as the net.',
-    homeLead: 'Love begins without notice, and runs as deep as the net — though I still love tennis. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite. This diary is here for friends who are learning alongside me.',
+    homeLead: 'I am a tennis lover too, and having two loves at once feels as if I were a mother of two babies: tennis is the first child, pickleball the second. A mother\'s love for the first and the second plays no favorites; there is only an order of arrival. While I go on loving tennis, I also hope, in this little space, to walk alongside those of you who love tennis as well and, like me, have taken a deep interest in pickleball — and to share with one another the path of getting better.',
   },
 } as const;
 

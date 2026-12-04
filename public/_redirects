@@ -15,3 +15,13 @@
 /en/subscribe/ /en/contact/ 302
 /vi/subscribe /vi/contact/ 302
 /vi/subscribe/ /vi/contact/ 302
+
+# The short intro page was retired; old links go to the rules comic.
+/zh-cn/learn/intro /zh-cn/learn/rules/ 301
+/zh-cn/learn/intro/ /zh-cn/learn/rules/ 301
+/ja/learn/intro /ja/learn/rules/ 301
+/ja/learn/intro/ /ja/learn/rules/ 301
+/en/learn/intro /en/learn/rules/ 301
+/en/learn/intro/ /en/learn/rules/ 301
+/vi/learn/intro /vi/learn/rules/ 301
+/vi/learn/intro/ /vi/learn/rules/ 301

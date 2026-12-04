@@ -8,7 +8,7 @@
 // 2. flatten dist-cn/zh-cn/* to the site root and rewrite every /zh-cn/ URL to /
 // 3. write a _redirects so old /zh-cn/... links keep working if the files are served from Cloudflare Pages
 import { spawnSync } from 'node:child_process';
-import { cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const out = 'dist-cn';
@@ -41,5 +41,23 @@ let rewritten = 0;
   }
 })(out);
 
-writeFileSync(join(out, '_redirects'), '/zh-cn / 301\n/zh-cn/* /:splat 301\n');
+writeFileSync(
+  join(out, '_redirects'),
+  [
+    '/zh-cn / 301',
+    '/zh-cn/* /:splat 301',
+    // The short intro page was retired; old links go to the rules comic.
+    '/learn/intro /learn/rules/ 301',
+    '/learn/intro/ /learn/rules/ 301',
+    '/zh-cn/learn/intro /learn/rules/ 301',
+    '/zh-cn/learn/intro/ /learn/rules/ 301',
+  ].join('\n') + '\n',
+);
+// Meta-refresh stub so a static host without _redirects still leaves /learn/intro/.
+const introStubDir = join(out, 'learn', 'intro');
+mkdirSync(introStubDir, { recursive: true });
+writeFileSync(
+  join(introStubDir, 'index.html'),
+  '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/learn/rules/"><link rel="canonical" href="/learn/rules/"><title>Redirect</title><p><a href="/learn/rules/">规则漫画</a></p>\n',
+);
 console.log(`dist-cn ready: zh-cn flattened to the root, ${rewritten} files rewritten. Serve ./${out} as a static site.`);

@@ -13,7 +13,6 @@ const { lang, paths, current } = Astro.props;
 const links: { href: string; key: UiKey; id: string }[] = [
   { href: localePath(lang), key: 'navHome', id: 'home' },
   { href: localePath(lang, 'journal'), key: 'navJournal', id: 'journal' },
-  { href: localePath(lang, 'learn/intro'), key: 'navIntro', id: 'intro' },
   { href: localePath(lang, 'learn/rules'), key: 'navRules', id: 'rules' },
   { href: localePath(lang, 'learn/tennis-to-pickleball'), key: 'navTennis', id: 'tennis' },
   { href: localePath(lang, 'videos'), key: 'navVideos', id: 'videos' },

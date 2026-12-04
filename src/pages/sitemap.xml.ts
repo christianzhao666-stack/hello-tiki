@@ -8,7 +8,6 @@ const staticPages = [
   'about',
   'contact',
   'journal',
-  'learn/intro',
   'learn/rules',
   'learn/tennis-to-pickleball',
   'videos',

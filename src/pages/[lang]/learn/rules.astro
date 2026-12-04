@@ -20,8 +20,7 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
   <p class="callout">{t(lang, 'comicSeriesNote')}</p>
   <ComicSeries lang={lang} panels={rulesComic.panels} mode="rules" />
   <p>
-    <a href={localePath(lang, 'journal/basic-rules')}>{t(lang, 'seePost')}</a> ·
-    <a href={localePath(lang, 'learn/intro')}>{t(lang, 'introLink')}</a>
+    <a href={localePath(lang, 'journal/basic-rules')}>{t(lang, 'seePost')}</a>
   </p>
   <p class="tiny">{t(lang, 'factsNote')}</p>
 </BaseLayout>

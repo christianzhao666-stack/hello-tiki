@@ -82,7 +82,7 @@ export const zhUi = {
   emptyCategory: '这一类还没有日记。',
   viewCategory: '查看分类',
   nextRule: '下一条',
-  comicSeriesNote: '这是一套八格原创规则漫画。更完整的说明，写在每格下面。',
+  comicSeriesNote: '这是一套八格原创规则入门。更完整的说明，写在每格下面。',
   tennisComicNote: '这是一套八格对照漫画：左边是网球里常见的习惯，右边是我正在练的匹克球打法。',
   seePost: '阅读相关日记',
   habitMarkTennis: '网球习惯',

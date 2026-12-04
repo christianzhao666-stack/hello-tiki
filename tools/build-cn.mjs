@@ -77,7 +77,7 @@ function writeStub(fromDir, href, label) {
 }
 
 // Meta-refresh stubs so a static host without _redirects still leaves the old URLs.
-writeStub(join(out, 'learn', 'intro'), '/learn/rules/', '规则漫画');
+writeStub(join(out, 'learn', 'intro'), '/learn/rules/', '规则入门');
 for (const slug of ['intro-to-pickleball', 'basic-rules', 'three-tennis-habits']) {
   writeStub(join(out, 'journal', slug), '/journal/', '日记');
 }

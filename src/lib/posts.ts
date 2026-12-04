@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import type { Category, Lang } from '../i18n/ui';
+import { categories, type Category, type Lang } from '../i18n/ui';
 
 export type Post = CollectionEntry<'journal'>;
 
@@ -13,6 +13,12 @@ export async function getPosts(lang: Lang): Promise<Post[]> {
 export async function getPostsByCategory(lang: Lang, category: Category): Promise<Post[]> {
   const posts = await getPosts(lang);
   return posts.filter((post) => post.data.category === category);
+}
+
+export async function getUsedCategories(lang: Lang): Promise<Category[]> {
+  const posts = await getPosts(lang);
+  const seen = new Set(posts.map((post) => post.data.category));
+  return categories.filter((cat) => seen.has(cat));
 }
 
 export async function getPost(lang: Lang, slug: string): Promise<Post | undefined> {

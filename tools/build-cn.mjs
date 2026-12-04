@@ -51,13 +51,37 @@ writeFileSync(
     '/learn/intro/ /learn/rules/ 301',
     '/zh-cn/learn/intro /learn/rules/ 301',
     '/zh-cn/learn/intro/ /learn/rules/ 301',
+    // Three November journal posts were retired; old links go to the journal index.
+    ...['intro-to-pickleball', 'basic-rules', 'three-tennis-habits'].flatMap((slug) => [
+      `/journal/${slug} /journal/ 301`,
+      `/journal/${slug}/ /journal/ 301`,
+      `/zh-cn/journal/${slug} /journal/ 301`,
+      `/zh-cn/journal/${slug}/ /journal/ 301`,
+    ]),
+    // Category pages with no remaining posts go to the journal index.
+    ...['rules', 'tennis-to-pb', 'on-court', 'video-notes'].flatMap((cat) => [
+      `/journal/category/${cat} /journal/ 301`,
+      `/journal/category/${cat}/ /journal/ 301`,
+      `/zh-cn/journal/category/${cat} /journal/ 301`,
+      `/zh-cn/journal/category/${cat}/ /journal/ 301`,
+    ]),
   ].join('\n') + '\n',
 );
-// Meta-refresh stub so a static host without _redirects still leaves /learn/intro/.
-const introStubDir = join(out, 'learn', 'intro');
-mkdirSync(introStubDir, { recursive: true });
-writeFileSync(
-  join(introStubDir, 'index.html'),
-  '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/learn/rules/"><link rel="canonical" href="/learn/rules/"><title>Redirect</title><p><a href="/learn/rules/">规则漫画</a></p>\n',
-);
+
+function writeStub(fromDir, href, label) {
+  mkdirSync(fromDir, { recursive: true });
+  writeFileSync(
+    join(fromDir, 'index.html'),
+    `<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${href}"><link rel="canonical" href="${href}"><title>Redirect</title><p><a href="${href}">${label}</a></p>\n`,
+  );
+}
+
+// Meta-refresh stubs so a static host without _redirects still leaves the old URLs.
+writeStub(join(out, 'learn', 'intro'), '/learn/rules/', '规则漫画');
+for (const slug of ['intro-to-pickleball', 'basic-rules', 'three-tennis-habits']) {
+  writeStub(join(out, 'journal', slug), '/journal/', '日记');
+}
+for (const cat of ['rules', 'tennis-to-pb', 'on-court', 'video-notes']) {
+  writeStub(join(out, 'journal', 'category', cat), '/journal/', '日记');
+}
 console.log(`dist-cn ready: zh-cn flattened to the root, ${rewritten} files rewritten. Serve ./${out} as a static site.`);

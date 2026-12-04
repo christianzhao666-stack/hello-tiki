@@ -1,20 +1,21 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
-import { categories, categoryLabels, t, langs, type Lang } from '../../../i18n/ui';
+import { categoryLabels, t, langs, type Lang } from '../../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
-import { getPosts } from '../../../lib/posts';
+import { getPosts, getUsedCategories } from '../../../lib/posts';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const posts = await getPosts(lang);
+const usedCategories = await getUsedCategories(lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/journal/`)])) as Record<Lang, string>;
 ---
 <BaseLayout lang={lang} title={t(lang, 'journalTitle')} description={t(lang, 'journalDescription')} paths={paths} current="journal">
   <h1>{t(lang, 'journalTitle')}</h1>
   <p>{t(lang, 'journalLead')}</p>
   <p>
-    {categories.map((cat) => (
+    {usedCategories.map((cat) => (
       <a class="pill" href={localePath(lang, `journal/category/${cat}`)}>{categoryLabels[lang][cat]}</a>
     ))}
   </p>

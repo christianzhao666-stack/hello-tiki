@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ComicSeries from '../../../components/ComicSeries.astro';
 import { t, langs, type Lang } from '../../../i18n/ui';
-import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
+import { langPaths, parseLang, switchLangPath } from '../../../i18n/utils';
 import tennisComic from '../../../data/tennis-comic.json';
 
 export function getStaticPaths() { return langPaths(); }
@@ -19,8 +19,5 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
   </div>
   <p class="callout">{t(lang, 'tennisComicNote')}</p>
   <ComicSeries lang={lang} panels={tennisComic.panels} mode="tennis" />
-  <p>
-    <a href={localePath(lang, 'journal/three-tennis-habits')}>{t(lang, 'seePost')}</a>
-  </p>
   <p class="tiny">{t(lang, 'factsNote')}</p>
 </BaseLayout>

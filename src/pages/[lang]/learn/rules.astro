@@ -4,7 +4,7 @@ import ComicSeries from '../../../components/ComicSeries.astro';
 import YouTubeEmbed from '../../../components/YouTubeEmbed.astro';
 import BilibiliEmbed from '../../../components/BilibiliEmbed.astro';
 import { t, langs, type Lang } from '../../../i18n/ui';
-import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
+import { langPaths, parseLang, switchLangPath } from '../../../i18n/utils';
 import rulesComic from '../../../data/rules-comic.json';
 import { rulesAllInOne, rulesPanelExplainers } from '../../../data/rules-videos';
 
@@ -53,8 +53,5 @@ const captionsHint = lang === 'zh-cn' ? '' : (t(lang, 'captionsHint') || undefin
     explainers={rulesPanelExplainers[lang]}
     explainerLabel={t(lang, 'watchExplainer')}
   />
-  <p>
-    <a href={localePath(lang, 'journal/basic-rules')}>{t(lang, 'seePost')}</a>
-  </p>
   <p class="tiny">{t(lang, 'factsNote')}</p>
 </BaseLayout>

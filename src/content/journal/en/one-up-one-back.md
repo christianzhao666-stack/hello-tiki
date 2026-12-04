@@ -19,8 +19,8 @@ figures:
     caption: 'Drop the third shot into the kitchen, split-step, and move forward.'
   - id: courts
     src: /images/journal/one-up-one-back/courts.jpg
-    alt: 'Four pickleball courts fitting inside one tennis court, with the tennis service line and the pickleball kitchen line marked'
-    caption: 'About four pickleball courts fit in one tennis court: the service line is 6.40 m from the net, the kitchen line 2.13 m.'
+    alt: 'Four pickleball courts, each with its own net, laid out inside the footprint of one tennis court including run-off, with the tennis service line and the pickleball kitchen line marked'
+    caption: 'Four pickleball courts, each with its own net, fit inside the footprint of one tennis court, run-off included: the service line is 6.40 m from the net, the kitchen line 2.13 m.'
 video:
   youtube: AWlePtDCqnE
   bilibili: BV1YiADewE4k
@@ -54,7 +54,7 @@ Passing shots and lobs are allowed, but they are secondary. The pickleball court
 
 ## The court
 
-The differences are written into the court as well. A tennis service line sits 6.40 m from the net, and the serve has to be short; a pickleball kitchen line (the non-volley zone line) sits 2.13 m from the net, and the serve has to be long. A pickleball court is 13.41 × 6.10 m; a tennis doubles court is 23.77 × 10.97 m. About four pickleball courts fit inside one tennis court.
+The differences are written into the court as well. A tennis service line sits 6.40 m from the net, and the serve has to be short; a pickleball kitchen line (the non-volley zone line) sits 2.13 m from the net, and the serve has to be long. A pickleball court is 13.41 × 6.10 m; four together measure 26.82 × 12.20 m, which does not fit inside the tennis court lines (a doubles court is 23.77 × 10.97 m). They do fit inside the whole tennis court footprint, including the run-off (36.58 × 18.29 m), and each pickleball court has its own net.
 
 <div data-journal-figure="courts"></div>
 

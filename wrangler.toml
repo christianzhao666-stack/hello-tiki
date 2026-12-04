@@ -2,6 +2,10 @@ name = "hellomasami"
 compatibility_date = "2026-11-30"
 pages_build_output_dir = "dist"
 
+# Keep the Pages build on Node 22 (this file is the source of truth for the project config).
+[vars]
+NODE_VERSION = "22"
+
 # Contact form: the Pages Function sends mail through this internal Worker (workers/contact-mailer).
 # TURNSTILE_SECRET is a Pages secret (set with the API / `wrangler pages secret put`), not stored here.
 [[services]]

@@ -242,6 +242,12 @@ input, textarea {
   border: 2px solid var(--line); background: var(--white); color: var(--ink);
 }
 textarea { min-height: 7rem; resize: vertical; }
+form.contact-form { max-width: 40rem; }
+form.contact-form.is-done > *:not(.form-status) { display: none; }
+form.contact-form textarea { min-height: 15rem; line-height: 1.6; }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status[data-kind="ok"] { font-weight: 700; color: var(--green, #2f7d4f); }
+.form-status[data-kind="error"] { color: #b3261e; }
 .form-status { margin-top: 0.8rem; }
 .site-footer { margin-top: 3rem; border-top: 2px solid var(--line); background: #fff6ea; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.8rem 1.1rem; }

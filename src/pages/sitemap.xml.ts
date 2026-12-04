@@ -12,7 +12,6 @@ const staticPages = [
   'learn/rules',
   'learn/tennis-to-pickleball',
   'videos',
-  'subscribe',
 ];
 
 export const GET: APIRoute = async ({ site }) => {

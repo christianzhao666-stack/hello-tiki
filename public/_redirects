@@ -6,3 +6,12 @@
 # The Chinese edition used to live at /zh/.
 /zh /zh-cn/ 301
 /zh/* /zh-cn/:splat 301
+# Email subscription is not offered for now; the old page redirects to the contact page.
+/zh-cn/subscribe /zh-cn/contact/ 302
+/zh-cn/subscribe/ /zh-cn/contact/ 302
+/ja/subscribe /ja/contact/ 302
+/ja/subscribe/ /ja/contact/ 302
+/en/subscribe /en/contact/ 302
+/en/subscribe/ /en/contact/ 302
+/vi/subscribe /vi/contact/ 302
+/vi/subscribe/ /vi/contact/ 302

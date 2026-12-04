@@ -1,3 +1,9 @@
 name = "hellomasami"
 compatibility_date = "2026-11-30"
 pages_build_output_dir = "dist"
+
+# Contact form: the Pages Function sends mail through this internal Worker (workers/contact-mailer).
+# TURNSTILE_SECRET is a Pages secret (set with the API / `wrangler pages secret put`), not stored here.
+[[services]]
+binding = "MAILER"
+service = "hellomasami-contact-mailer"

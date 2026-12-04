@@ -2,38 +2,99 @@
 import { t, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
+// Public Turnstile sitekey (the secret lives in the Pages project, never in the repo).
+const sitekey = '0x4AAAAAAGfWPQ0MbIvROou7';
+const messages = {
+  sending: t(lang, 'formSending'),
+  submit: t(lang, 'formSubmit'),
+  thanks: t(lang, 'formThanks'),
+  invalid: t(lang, 'formInvalid'),
+  verify: t(lang, 'formVerify'),
+  verifyLoad: t(lang, 'formVerifyLoad'),
+  error: t(lang, 'formError'),
+};
 ---
-<form class="stack" data-demo-form>
-  <p class="tiny">{t(lang, 'formHint')}</p>
+<form class="stack contact-form" data-contact-form data-lang={lang} data-messages={JSON.stringify(messages)} novalidate>
   <label>
     {t(lang, 'formName')}
-    <input type="text" name="name" autocomplete="name" required />
+    <input type="text" name="name" autocomplete="name" maxlength="80" required />
   </label>
   <label>
     {t(lang, 'formEmail')}
-    <input type="email" name="email" autocomplete="email" required />
+    <input type="email" name="email" autocomplete="email" maxlength="120" required />
   </label>
   <label>
     {t(lang, 'formMessage')}
-    <textarea name="message"></textarea>
+    <textarea name="message" rows="10" maxlength="5000" required></textarea>
   </label>
-  <button class="btn btn-primary" type="button" data-demo-submit>{t(lang, 'formSubmit')}</button>
-  <p class="form-status" data-demo-status hidden>{t(lang, 'formThanks')}</p>
+  <!-- Honeypot: hidden from people; bots tend to fill it. -->
+  <div class="hp-field" aria-hidden="true">
+    <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+  <div class="cf-turnstile" data-sitekey={sitekey} data-action="contact" data-language={lang} data-theme="light"></div>
+  <p class="tiny">{t(lang, 'formHint')}</p>
+  <button class="btn btn-primary" type="submit" data-submit>{t(lang, 'formSubmit')}</button>
+  <p class="form-status" data-status role="status" aria-live="polite" hidden></p>
 </form>
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 <script>
-  document.querySelectorAll<HTMLElement>('[data-demo-form]').forEach((form) => {
-    const button = form.querySelector<HTMLButtonElement>('[data-demo-submit]');
-    const status = form.querySelector<HTMLElement>('[data-demo-status]');
-    button?.addEventListener('click', () => {
-      const email = form.querySelector<HTMLInputElement>('input[name="email"]');
-      const name = form.querySelector<HTMLInputElement>('input[name="name"]');
-      if (!name?.value || !email?.validity.valid) {
-        email?.reportValidity();
-        name?.reportValidity();
+  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  if (form) {
+    const msg = JSON.parse(form.dataset.messages || '{}');
+    const button = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const started = Date.now();
+    const show = (text: string, kind: 'ok' | 'error') => {
+      status.textContent = text;
+      status.dataset.kind = kind;
+      status.hidden = false;
+    };
+    const resetCaptcha = () => { try { (window as any).turnstile?.reset(); } catch { /* ignore */ } };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      status.hidden = true;
+      const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
+      const name = field('name').value.trim();
+      const email = field('email').value.trim();
+      const message = field('message').value.trim();
+      if (!name || !message || !(field('email') as HTMLInputElement).validity.valid || !email) {
+        show(msg.invalid, 'error');
         return;
       }
-      if (status) status.hidden = false;
+      const token = (form.querySelector('[name="cf-turnstile-response"]') as HTMLInputElement | null)?.value || '';
+      if (!token) {
+        show((window as any).turnstile ? msg.verify : msg.verifyLoad, 'error');
+        return;
+      }
+      button.disabled = true;
+      button.textContent = msg.sending;
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            name, email, message, token,
+            lang: form.dataset.lang,
+            website: field('website').value,
+            elapsed: Date.now() - started,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.ok) {
+          form.reset();
+          form.classList.add('is-done');
+          show(msg.thanks, 'ok');
+          return;
+        }
+        show(data.error === 'invalid' ? msg.invalid : data.error === 'verify' ? msg.verify : msg.error, 'error');
+      } catch {
+        show(msg.error, 'error');
+      }
+      resetCaptcha();
+      button.disabled = false;
+      button.textContent = msg.submit;
     });
-  });
+  }
 </script>

@@ -11,7 +11,6 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
 <BaseLayout lang={lang} title={t(lang, 'contactTitle')} description={lang === 'zh-cn' ? t(lang, 'contactDescription') : undefined} paths={paths} current="contact">
   <h1>{t(lang, 'contactTitle')}</h1>
   <p>{t(lang, 'contactLead')}</p>
-  <p class="tiny">{t(lang, 'contactEmail')}</p>
   <ContactForm lang={lang} />
   <p style="margin-top:1.5rem;"><a href={localePath(lang, 'rss.xml')}>{t(lang, 'rss')}</a></p>
 </BaseLayout>

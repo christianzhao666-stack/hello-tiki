@@ -19,7 +19,6 @@ const links: { href: string; key: UiKey }[] = [
       <div>
         <div class="footer-links">
           {links.map((link) => <a href={link.href}>{t(lang, link.key)}</a>)}
-          <a href={localePath(lang, 'rss.xml')}>{t(lang, 'rss')}</a>
         </div>
         <p class="tiny">{t(lang, 'footerNote')}</p>
       </div>

@@ -1,17 +1,347 @@
 {
- "1": [],
- "2": [],
- "3": [],
- "4": [],
- "5": [],
- "6": [],
- "7": [],
- "8": [],
- "9": [],
- "10": [],
- "11": [],
- "12": [],
- "13": [],
- "14": [],
- "15": []
+  "1": [
+    {
+      "bvid": "BV1jR4y127K2",
+      "title": "匹克球场地和网球场有什么不一样？",
+      "channel": "大卫飞啊飞",
+      "duration": "2:12",
+      "reason": "直接对比匹克球场与网球场的差别，2分钟看懂尺寸与划线。"
+    },
+    {
+      "bvid": "BV13SPjzZEdk",
+      "title": "匹克球：1-4 厨房区规则",
+      "channel": "匹克球笔记",
+      "duration": "3:54",
+      "reason": "把厨房区（非截击区）的范围和基本规则讲清楚，适合建立场地概念。"
+    },
+    {
+      "bvid": "BV1TM411Y7nk",
+      "title": "彻底理解非截击区规则",
+      "channel": "匹克球学院",
+      "duration": "0:59",
+      "reason": "1分钟讲透非截击区规则，帮助网球选手理解为什么不能踩线截击。"
+    }
+  ],
+  "2": [
+    {
+      "bvid": "BV1Yphv6AEKe",
+      "title": "第一次买匹克球拍怎么选？材质/重量/甜区/厚度一篇看懂",
+      "channel": "匹克球拍研究所",
+      "duration": "2:21",
+      "reason": "从材质、重量、甜区、厚度入手讲选拍，适合从有弦拍转向实心拍的网球选手。"
+    },
+    {
+      "bvid": "BV12mtizPERv",
+      "title": "匹克球拍材质有哪些？",
+      "channel": "广东博皓",
+      "duration": "1:20",
+      "reason": "简明介绍匹克球拍面材质（玻纤/碳纤等）的差异。"
+    },
+    {
+      "bvid": "BV1i64LzsEq9",
+      "title": "如何鉴定匹克球的好坏，这几点你确定知道吗？",
+      "channel": "美橄部落",
+      "duration": "2:22",
+      "reason": "教你判断匹克球（孔球）的好坏，补充器材中“球”的部分。"
+    }
+  ],
+  "3": [
+    {
+      "bvid": "BV12iUDB6E4p",
+      "title": "如何打匹克球 - 规则与计分解释",
+      "channel": "匹克球图书馆",
+      "duration": "20:01",
+      "reason": "20分钟系统讲解匹克球规则与计分，适合作为规则总览。"
+    },
+    {
+      "bvid": "BV1HBNKzJEiX",
+      "title": "匹克球：1-13 双跳规则",
+      "channel": "匹克球笔记",
+      "duration": "5:43",
+      "reason": "专讲双跳规则，对应本章最容易犯错的一条。"
+    },
+    {
+      "bvid": "BV1NRns6NEV6",
+      "title": "【匹克球新手必看】双打规则6分钟讲透：怎么报分、谁来发、站哪边、什么时候能截击？",
+      "channel": "苹果小姐爱运动",
+      "duration": "5:57",
+      "reason": "6分钟讲透双打报分、发球顺序、站位与截击时机。"
+    }
+  ],
+  "4": [
+    {
+      "bvid": "BV1ArkeBrEzA",
+      "title": "匹克球握拍方式全解析：大陆式、东方式与西方式的区别与应用",
+      "channel": "匹克球图书馆",
+      "duration": "5:21",
+      "reason": "对比大陆式、东方式、西方式握拍在匹克球中的用法，网球选手可直接对照。"
+    },
+    {
+      "bvid": "BV12dj36HEsv",
+      "title": "匹克球基础教学 握拍及球感练习",
+      "channel": "央视网体育",
+      "duration": "3:23",
+      "reason": "央视网体育出品的握拍与球感基础教学，规范易懂。"
+    },
+    {
+      "bvid": "BV1bjDFBuEVm",
+      "title": "匹克球：2-18 挥拍路径原理",
+      "channel": "匹克球笔记",
+      "duration": "3:19",
+      "reason": "讲解匹克球挥拍路径原理，帮助网球选手缩小引拍幅度。"
+    }
+  ],
+  "5": [
+    {
+      "bvid": "BV1468g6DEbL",
+      "title": "匹克球基础教学，发球的动作要领。",
+      "channel": "央视网体育",
+      "duration": "2:49",
+      "reason": "央视网体育出品，讲解匹克球发球动作要领（下手发球）。"
+    },
+    {
+      "bvid": "BV1jxM96eEG3",
+      "title": "匹克球基础教学：接发球技术要领",
+      "channel": "央视网体育",
+      "duration": "2:19",
+      "reason": "央视网体育出品，讲解接发球技术要领。"
+    },
+    {
+      "bvid": "BV17BfTYTENK",
+      "title": "发球规则",
+      "channel": "匹克球图书馆",
+      "duration": "5:06",
+      "reason": "讲解发球规则，帮助避免常见的违规发球。"
+    }
+  ],
+  "6": [
+    {
+      "bvid": "BV1nwP1zWEhE",
+      "title": "匹克球：1-10 丁克球基础",
+      "channel": "匹克球笔记",
+      "duration": "9:40",
+      "reason": "丁克球（Dink）基础讲解，是网前小球的入门第一课。"
+    },
+    {
+      "bvid": "BV182PvzkEzn",
+      "title": "匹克球：1-8 截击球基础",
+      "channel": "匹克球笔记",
+      "duration": "5:17",
+      "reason": "截击球基础，帮助网球选手改掉大幅挥拍的截击习惯。"
+    },
+    {
+      "bvid": "BV1uJEr6jEtQ",
+      "title": "2026年每个匹克球玩家都需要掌握的厨房区技巧（像职业选手一样放小球）",
+      "channel": "匹克球图书馆",
+      "duration": "11:10",
+      "reason": "厨房区放小球的实用技巧，适合进阶练习。"
+    }
+  ],
+  "7": [
+    {
+      "bvid": "BV1NiPwz3Eqg",
+      "title": "匹克球：1-7 第三拍轻吊球基础",
+      "channel": "匹克球笔记",
+      "duration": "4:19",
+      "reason": "第三拍轻吊球（Drop）基础，讲清发力与落点。"
+    },
+    {
+      "bvid": "BV1aHfZB8EFV",
+      "title": "终极第三拍指南",
+      "channel": "匹克球图书馆",
+      "duration": "8:23",
+      "reason": "第三拍的系统指南，覆盖技术、选择与练习。"
+    },
+    {
+      "bvid": "BV1dMVg69Et8",
+      "title": "Hayden Patriquin 分享何时在匹克球中进行 Drive 和 Drop。",
+      "channel": "匹克球图书馆",
+      "duration": "2:34",
+      "reason": "职业选手分享第三拍何时用 Drive、何时用 Drop，短小实用。"
+    }
+  ],
+  "8": [
+    {
+      "bvid": "BV1aZjM6WE9R",
+      "title": "匹克球基础教学，匹克球常用步法。",
+      "channel": "央视网体育",
+      "duration": "4:44",
+      "reason": "央视网体育出品，讲解匹克球常用步法。"
+    },
+    {
+      "bvid": "BV1YBKp6TEaT",
+      "title": "匹克球基本步法之一：分腿垫步",
+      "channel": "feiyu0769",
+      "duration": "7:59",
+      "reason": "专讲分腿垫步（split step）的基本做法，网球选手容易上手。"
+    },
+    {
+      "bvid": "BV129rLBdER6",
+      "title": "过渡区练习",
+      "channel": "全天候匹克球",
+      "duration": "9:24",
+      "reason": "过渡区（Transition Zone）移动练习，对应从底线推进到厨房线。"
+    }
+  ],
+  "9": [
+    {
+      "bvid": "BV1kP89z5Ev6",
+      "title": "新手必知的6個匹克球雙打策略",
+      "channel": "匹克球图书馆",
+      "duration": "10:15",
+      "reason": "新手必知的6个双打策略，是本章核心内容的概览。"
+    },
+    {
+      "bvid": "BV1W1421b7MT",
+      "title": "双打站位 要分角色",
+      "channel": "匹克球学院",
+      "duration": "1:06",
+      "reason": "1分钟讲清双打两人的站位与分工。"
+    },
+    {
+      "bvid": "BV1jW421A7b2",
+      "title": "匹克球战术——叠位",
+      "channel": "文武丰",
+      "duration": "4:59",
+      "reason": "讲解叠位（stacking）战术，适合进阶了解。"
+    }
+  ],
+  "10": [
+    {
+      "bvid": "BV1frKwe5EEA",
+      "title": "匹克球单打第三拍战术考量",
+      "channel": "文武丰",
+      "duration": "3:41",
+      "reason": "单打中第三拍的战术考量，网球选手可借助底线经验。"
+    },
+    {
+      "bvid": "BV1yYVd6NEJ6",
+      "title": "亚西匹克球课堂丨单打跑不到位？网前底线这样练",
+      "channel": "WARPINGPOINT",
+      "duration": "2:19",
+      "reason": "单打跑位与网前—底线衔接练习，体能优势转化为得分。"
+    },
+    {
+      "bvid": "BV17jzSBAEMF",
+      "title": "高级匹克球单打策略你需要在2026年 (向专业人士学习...)",
+      "channel": "匹克球图书馆",
+      "duration": "13:56",
+      "reason": "高级单打策略讲解，含职业选手的实战思路。"
+    }
+  ],
+  "11": [
+    {
+      "bvid": "BV1PE3W6BEMu",
+      "title": "我们最喜欢的匹克球体能训练",
+      "channel": "匹克球图书馆",
+      "duration": "15:38",
+      "reason": "匹克球选手常用的体能训练内容，适合安排日常补强。"
+    },
+    {
+      "bvid": "BV1fSJg67EU6",
+      "title": "亚西匹克球课堂丨体能训练才是进阶关键",
+      "channel": "WARPINGPOINT",
+      "duration": "2:46",
+      "reason": "说明体能训练对匹克球进阶的作用，简短易看。"
+    },
+    {
+      "bvid": "BV1Nv4y1X7p9",
+      "title": "快速步法训练，如何加快步法",
+      "channel": "匹克球学院",
+      "duration": "2:20",
+      "reason": "快速步法与敏捷训练，对应本章的“爆发—停顿”节奏。"
+    }
+  ],
+  "12": [
+    {
+      "bvid": "BV1VHNJ6tEdE",
+      "title": "匹克球运动损伤预防指南",
+      "channel": "feiyu0769",
+      "duration": "8:15",
+      "reason": "匹克球运动损伤预防指南，覆盖常见伤与保护方法。"
+    },
+    {
+      "bvid": "BV1zfAezQEEh",
+      "title": "匹克球笔记：1-1 热身流程",
+      "channel": "匹克球笔记",
+      "duration": "3:14",
+      "reason": "打球前的完整热身流程，可直接照做。"
+    },
+    {
+      "bvid": "BV1cNJ96MEuk",
+      "title": "传穿网球鞋打匹克球竟是坑？",
+      "channel": "爱运动的阿信",
+      "duration": "1:39",
+      "reason": "说明为什么不建议穿网球鞋打匹克球，对应鞋具与脚踝风险。"
+    }
+  ],
+  "13": [
+    {
+      "bvid": "BV1ZbdPB5EGV",
+      "title": "匹克球：3-16 重置丁克球",
+      "channel": "匹克球笔记",
+      "duration": "12:48",
+      "reason": "重置丁克球（Reset）详解，稳住局面的关键技术。"
+    },
+    {
+      "bvid": "BV1p9zyBaEmS",
+      "title": "【匹克球】教学之青哥教你reset（重置球）",
+      "channel": "偶是沙克",
+      "duration": "3:23",
+      "reason": "教练讲解重置球，3分钟快速上手。"
+    },
+    {
+      "bvid": "BV1YK4fzqE4q",
+      "title": "掌握“重置球”的3个简单步骤",
+      "channel": "匹克球图书馆",
+      "duration": "9:46",
+      "reason": "重置球3步法，帮助网球选手用耐心代替力量。"
+    }
+  ],
+  "14": [
+    {
+      "bvid": "BV1diDrBiEfW",
+      "title": "匹克球DUPR评分体系全解析",
+      "channel": "NPPB匹克球",
+      "duration": "6:19",
+      "reason": "DUPR 评分体系全解析，对应 NTRP/UTR 的比较。"
+    },
+    {
+      "bvid": "BV173zsB8EtX",
+      "title": "你的真实匹克球评分是多少？| 参加这个技能评估",
+      "channel": "匹克球图书馆",
+      "duration": "17:39",
+      "reason": "通过技能评估判断自己的真实水平，便于对照等级体系。"
+    },
+    {
+      "bvid": "BV1SrHhz3Efu",
+      "title": "3.0 vs 4.0 vs 5.0，是什么真正区分了匹克球的水平？",
+      "channel": "匹克球图书馆",
+      "duration": "6:33",
+      "reason": "对比3.0/4.0/5.0各级别的核心差异，理解等级含义。"
+    }
+  ],
+  "15": [
+    {
+      "bvid": "BV11j8uztEph",
+      "title": "匹克球初学者课程：基本技能",
+      "channel": "匹克球图书馆",
+      "duration": "22:07",
+      "reason": "初学者基本技能课程，适合作为转项第一阶段的整体学习。"
+    },
+    {
+      "bvid": "BV1T4oaB5Eab",
+      "title": "完美的60分钟匹克球训练计划",
+      "channel": "匹克球图书馆",
+      "duration": "11:51",
+      "reason": "60分钟训练计划示范，可参考8周计划中的单次课安排。"
+    },
+    {
+      "bvid": "BV1mbtv67ELv",
+      "title": "大学网球选手对战5.0级匹克球选手",
+      "channel": "匹克球图书馆",
+      "duration": "13:15",
+      "reason": "网球选手对战5.0级选手的实例，直观看到转项的优势与短板。"
+    }
+  ]
 }

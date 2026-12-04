@@ -4,7 +4,8 @@ compatibility_date = "2026-11-30"
 workers_dev = false
 preview_urls = false
 
-# Only the owner's Gmail may ever receive mail from this binding.
+# The owner's inbox is NOT in this public repo. When deploying, add:
+#   allowed_destination_addresses = ["<owner inbox>"]  (restricts the binding to that one recipient)
+#   secret OWNER_EMAIL = <owner inbox>                  (wrangler secret put OWNER_EMAIL)
 [[send_email]]
 name = "EMAIL"
-allowed_destination_addresses = ["christianzhao666@gmail.com"]

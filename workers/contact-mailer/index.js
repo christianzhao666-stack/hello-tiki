@@ -2,9 +2,9 @@
 // It has NO public route and workers.dev is disabled; the only caller is the Pages Function
 // (functions/api/contact.js) through the MAILER service binding, which has already verified Turnstile.
 //
-// Deployed separately from Pages (see workers/contact-mailer/README.md). Binding:
-//   send_email  EMAIL  (allowed_destination_addresses: the owner's Gmail, only)
-const OWNER = 'christianzhao666@gmail.com';
+// Deployed separately from Pages (see workers/contact-mailer/README.md). Bindings:
+//   send_email   EMAIL        (restricted with allowed_destination_addresses to the owner's inbox only)
+//   secret_text  OWNER_EMAIL  (the owner's inbox; kept out of this public repo)
 const FROM = { email: 'contact@mail.hellomasami.com', name: 'Hello Masami 留言表单' };
 
 const clean = (s, max) => String(s ?? '').replace(/[\r\n\t]+/g, ' ').trim().slice(0, max);
@@ -45,7 +45,7 @@ export default {
 
     try {
       await env.EMAIL.send({
-        to: OWNER,
+        to: env.OWNER_EMAIL,
         from: FROM,
         replyTo: email,
         subject: `Hello Masami 留言：${name}`,

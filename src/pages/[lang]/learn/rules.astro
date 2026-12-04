@@ -1,13 +1,19 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ComicSeries from '../../../components/ComicSeries.astro';
+import YouTubeEmbed from '../../../components/YouTubeEmbed.astro';
+import BilibiliEmbed from '../../../components/BilibiliEmbed.astro';
 import { t, langs, type Lang } from '../../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
 import rulesComic from '../../../data/rules-comic.json';
+import { rulesAllInOne, rulesPanelExplainers } from '../../../data/rules-videos';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/rules/`)])) as Record<Lang, string>;
+const allInOne = rulesAllInOne[lang];
+const platformLabel = lang === 'zh-cn' ? t(lang, 'watchOnBilibili') : t(lang, 'watchOnYouTube');
+const captionsHint = lang === 'zh-cn' ? '' : (t(lang, 'captionsHint') || undefined);
 ---
 <BaseLayout lang={lang} title={t(lang, 'rulesTitle')} description={t(lang, 'rulesDescription')} paths={paths} current="rules">
   <div class="page-hero comic-intro">
@@ -17,8 +23,36 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
       <p>{rulesComic.intro[lang]}</p>
     </div>
   </div>
+  <section class="rules-explainer">
+    {allInOne.kind === 'bilibili' ? (
+      <BilibiliEmbed
+        bvid={allInOne.id}
+        title={allInOne.title}
+        channel={allInOne.channel}
+        duration={allInOne.duration}
+        note={t(lang, 'curatedNote')}
+      />
+    ) : (
+      <YouTubeEmbed
+        lang={lang}
+        id={allInOne.id}
+        title={allInOne.title}
+        channel={allInOne.channel}
+        duration={allInOne.duration}
+        note={t(lang, 'curatedNote')}
+        captionsHint={captionsHint}
+      />
+    )}
+    <p class="tiny"><a href={allInOne.url} rel="noreferrer">{platformLabel}</a></p>
+  </section>
   <p class="callout">{t(lang, 'comicSeriesNote')}</p>
-  <ComicSeries lang={lang} panels={rulesComic.panels} mode="rules" />
+  <ComicSeries
+    lang={lang}
+    panels={rulesComic.panels}
+    mode="rules"
+    explainers={rulesPanelExplainers[lang]}
+    explainerLabel={t(lang, 'watchExplainer')}
+  />
   <p>
     <a href={localePath(lang, 'journal/basic-rules')}>{t(lang, 'seePost')}</a>
   </p>

@@ -26,8 +26,10 @@ interface Props {
   lang: Lang;
   panels: ComicPanel[];
   mode?: 'rules' | 'tennis';
+  explainers?: Partial<Record<string, string>>;
+  explainerLabel?: string;
 }
-const { lang, panels, mode = 'rules' } = Astro.props;
+const { lang, panels, mode = 'rules', explainers, explainerLabel } = Astro.props;
 
 function sources(image: string) {
   const webp = image.replace(/\.jpg$/i, '.webp');
@@ -78,6 +80,11 @@ function sources(image: string) {
             </div>
           )}
           <figcaption>{panel.caption[lang]}</figcaption>
+          {explainers?.[panel.id] && explainerLabel && (
+            <p class="tiny comic-explainer">
+              <a href={explainers[panel.id]} rel="noreferrer">{explainerLabel}</a>
+            </p>
+          )}
         </figure>
       </li>
     );

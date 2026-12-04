@@ -207,6 +207,10 @@ h1.eyebrow {
 }
 .comic-index { color: var(--coral-deep); font-family: var(--font-display); font-weight: 600; }
 
+.rules-explainer { margin: 0.2rem 0 1.4rem; }
+.rules-explainer .yt-facade { margin: 0.6rem 0 0.45rem; }
+.comic-explainer { width: min(100%, 640px); margin: 0.45rem 0 0; }
+
 .yt-facade {
   position: relative; width: min(100%, 720px); aspect-ratio: 16 / 9;
   border-radius: 22px; overflow: hidden; background: #2b2420; margin: 0.8rem 0 1.6rem;

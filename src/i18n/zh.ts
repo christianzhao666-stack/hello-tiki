@@ -53,6 +53,7 @@ export const zhUi = {
   journalVideo: '相关视频',
   watchOnYouTube: '在 YouTube 上观看',
   watchOnBilibili: '在哔哩哔哩观看',
+  watchExplainer: '看讲解视频',
   ownVideosSoon: '我自己拍的视频，还在准备。等有了，就放在这里。',
   highlightsTitle: '匹克球比赛高光',
   highlightsLead: '很多年前，没有 YouTube，也没有随手可点的视频，学球只能靠教练的一句话，和自己在场上一遍遍地摸索。那时的打法，和今天很不一样。今天的球员，哪怕只是像我这样的业余爱好者，平均水平也高了许多。\n\n所以我常看别人的比赛高光。一分球，来回看几遍，看着看着，手心就痒了，想马上回到球场。这份冲动，是我练球最好的动力。谢谢这个时代，把这么多好球送到我们眼前。',

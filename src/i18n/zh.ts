@@ -7,7 +7,7 @@ export const zhUi = {
   navHome: '首页',
   navJournal: '日记',
   navIntro: '入门',
-  navRules: '规则漫画',
+  navRules: '规则入门',
   navTennis: '网球转匹克',
   navVideos: '视频',
   navAbout: '关于',

@@ -29,6 +29,9 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
       <p class="home-intro">{t(lang, 'homeHero')}</p>
       <p class="home-verse">{t(lang, 'homeVerse')}</p>
       <p class="home-lead">{t(lang, 'homeLead')}</p>
+      {(lang === 'zh-cn' || lang === 'ja') && (
+        <p class="home-story-link"><a href={localePath(lang, 'about')}>{t(lang, 'aboutStoryLink')}</a></p>
+      )}
       <div class="actions">
         <a class="btn btn-primary" href={localePath(lang, lang === 'zh-cn' ? 'journal' : 'videos')}>{lang === 'zh-cn' ? t(lang, 'allPosts') : t(lang, 'navVideos')}</a>
         <a class="btn btn-ghost" href={localePath(lang, 'learn/tennis-to-pickleball')}>{t(lang, 'tennisLink')}</a>

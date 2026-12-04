@@ -103,6 +103,8 @@ h1.eyebrow {
 .hero.hero-with-scene { grid-template-columns: 1fr; gap: 1.25rem; }
 .hero.hero-with-scene .hero-art { max-width: 920px; }
 .hero p { font-size: 1.12rem; }
+.hero .home-story-link { margin: 0.5rem 0 0; }
+.hero .home-story-link a { font-weight: 700; }
 .hero .home-verse {
   color: var(--coral);
   font-size: 1.3em;

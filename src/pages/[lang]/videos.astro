@@ -11,7 +11,7 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
 const captionsHint = t(lang, 'captionsHint') || undefined;
 const featured = videos.featured;
 ---
-<BaseLayout lang={lang} title={t(lang, 'videosTitle')} paths={paths} current="videos">
+<BaseLayout lang={lang} title={t(lang, 'videosTitle')} description={lang === 'zh-cn' ? t(lang, 'videosDescription') : undefined} paths={paths} current="videos">
   <h1>{t(lang, 'videosTitle')}</h1>
   <p>{t(lang, 'videosLead')}</p>
   <div class="feature-card" style="margin: 1rem 0 1.5rem;">

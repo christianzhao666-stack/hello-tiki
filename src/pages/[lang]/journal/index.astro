@@ -10,7 +10,7 @@ const lang = parseLang(Astro.params.lang);
 const posts = await getPosts(lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/journal/`)])) as Record<Lang, string>;
 ---
-<BaseLayout lang={lang} title={t(lang, 'journalTitle')} paths={paths} current="journal">
+<BaseLayout lang={lang} title={t(lang, 'journalTitle')} description={lang === 'zh-cn' ? t(lang, 'journalDescription') : undefined} paths={paths} current="journal">
   <h1>{t(lang, 'journalTitle')}</h1>
   <p>{t(lang, 'journalLead')}</p>
   <p>

@@ -32,7 +32,7 @@ const copy = {
   ],
 };
 ---
-<BaseLayout lang={lang} title={t(lang, 'aboutTitle')} paths={paths} current="about">
+<BaseLayout lang={lang} title={lang === 'zh-cn' ? `${t(lang, 'aboutTitle')}｜${t(lang, 'siteName')}` : t(lang, 'aboutTitle')} description={lang === 'zh-cn' ? t(lang, 'aboutDescription') : undefined} paths={paths} current="about">
   <div class="page-hero">
     <TikiPortrait size="card" alt={t(lang, 'placeholderLabel')} />
     <div>

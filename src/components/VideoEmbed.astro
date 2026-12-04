@@ -13,12 +13,26 @@ interface Props {
 }
 const { item, lang, showEvent = false, note, captionsHint } = Astro.props;
 const bili = lang === 'zh-cn' ? item.bilibili : undefined;
+// zh-cn usually shows the site title (item.title['zh-cn']). Keep the Bilibili
+// original title/event for the six highlights still awaiting Chris's fact-check
+// (YouTube and Bilibili cuts may not be the same clip).
+const highlightIds = new Set([
+  'zHo3TPlTKfs',
+  'SCyF7pRwgA0',
+  'zwSkTAakrzs',
+  'oYvCosCDLnQ',
+  '8jVqcuPS-jA',
+  'kuuUD2uCF4Y',
+]);
+const useBiliLabel = Boolean(bili && highlightIds.has(item.id));
+const zhTitle = useBiliLabel ? bili.title : item.title[lang];
+const zhEvent = showEvent ? (useBiliLabel ? bili.event : item.event?.[lang]) : undefined;
 ---
 {bili ? (
   <BilibiliEmbed
     bvid={bili.bvid}
-    title={bili.title}
-    eventLabel={showEvent ? bili.event : undefined}
+    title={zhTitle}
+    eventLabel={zhEvent}
     channel={bili.channel}
     duration={bili.duration}
     note={note}

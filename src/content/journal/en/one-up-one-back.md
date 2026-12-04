@@ -1,82 +1,76 @@
 ---
-title: 'Tennis vs Pickleball: How Everyday Training Differs'
-description: In tennis, one-up, one-back is about attack and defense; in pickleball, it is about switching between fast and slow. Soft volleys at the net, the third-shot drop from the back, and the court measurements behind those differences.
+title: 'One-Up, One-Back: Tennis Trains Volleys and Passing Shots, Pickleball Trains Attack and Reset'
+description: The same formation — one player at the net, one in the back. In tennis it is volleys versus passing shots; in pickleball it is attack at the kitchen, and a reset plus defend-then-counter from the transition zone.
 slug: one-up-one-back
 translationKey: one-up-one-back
 lang: en
 date: 2026-12-04
 category: diary
-tags: [positioning, kitchen, tennis]
+tags: [positioning, kitchen, tennis, reset]
 status: published
 figures:
   - id: net
     src: /images/journal/one-up-one-back/net.jpg
-    alt: 'At the net, standing outside the kitchen line and soaking up pace with a soft volley back into the kitchen'
-    caption: 'At the net, stay outside the kitchen line and take the pace off with a soft volley.'
+    alt: 'At the net, standing outside the kitchen line, keeping the motion compact and sending the ball forward'
+    caption: 'At the net, stay outside the kitchen line, keep the motion compact, and send the ball forward.'
   - id: back
     src: /images/journal/one-up-one-back/back.jpg
-    alt: 'From the back, a third-shot drop landing in the kitchen, then a split step and a move forward'
-    caption: 'Drop the third shot into the kitchen, split-step, and move forward.'
-  - id: courts
-    src: /images/journal/one-up-one-back/courts.jpg
-    alt: 'Four pickleball courts, each with its own net, laid out inside the footprint of one tennis court including run-off, with the tennis service line and the pickleball kitchen line marked'
-    caption: 'Four pickleball courts, each with its own net, fit inside the footprint of one tennis court, run-off included: the service line is 6.40 m from the net, the kitchen line 2.13 m.'
+    alt: 'From the transition zone, a reset landing in the kitchen, then a move forward'
+    caption: 'From the transition zone, reset the ball into the kitchen, then move forward.'
 video:
-  youtube: AWlePtDCqnE
-  bilibili: BV1YiADewE4k
+  youtube: _EwQyj9WDa4
+  bilibili: BV1JGyWztEs1
 ---
 
-I came from tennis, where one-up, one-back felt obvious: pressure at the net, and a passing shot from the baseline. In pickleball, I found that this formation asks you to practice a completely different set of things.
+I watched a practice between two strong players today, and the formation looked instantly familiar: one already at the net, the other in the back. In tennis, this is usually a "volleys versus baseline passing shots" drill. One person at the net works on volleys; the other, in the backcourt, works on controlling and pressuring the net player. Each side is training something different. But after I watched this pickleball drill through, I realized the two sports are not training quite the same thing.
 
-In pickleball, “one-up, one-back” means one person just outside the kitchen line and the other at the baseline or in the transition zone. The court is small, the ball is light, the paddle is short, and then there is the kitchen rule — so what you train is a long way from tennis.
+## Tennis: volleys at the net, passing shots from the baseline
 
-## At the net
+### The net player (the volleyer)
 
-The player at the net stands in front of the kitchen line, but cannot step into the kitchen to volley. In tennis you can crowd the net and press in; in pickleball you have to volley from outside the line. So you practice setting your feet, not crossing the line, and not letting your momentum carry you into the kitchen after the volley.
+- **Volley fundamentals:** Keep the motion small. Don't take a big swing. Use the angle of the paddle face, and the body moving forward, to block the ball and borrow its pace.
+- **Reaction and preparation:** Keep the paddle head up in front of your body. When the opponent hits, take a small split step, then quickly decide forehand or backhand.
+- **Low volleys:** They will go at your feet, so practice bending your knees, dropping your center of gravity, and punching the low ball deep or off at an angle.
+- **Overheads:** When they lob, turn sideways, move back, and smash it down.
+- **Placement:** Volley deep to pin them back, or cut a sharp crosscourt angle to finish the point. Sometimes you also practice a drop volley.
 
-A tennis volley is often punched deep, or cut off at an angle. In pickleball you more often practice a soft volley that takes the pace off: you soak up the other person’s power and drop the ball back into the kitchen, so they cannot hit out.
+### The back player (the baseliner)
 
-The distance is short, so the ball arrives sooner. Hands and paddle face have to be ready even faster than in tennis, and the motion stays smaller. Lobs are less common in pickleball, so you rarely work on overheads at the net. What you practice instead is quick exchanges, blocks, and resets.
+- **Control and consistency:** Feed the ball back and forth, keeping the forehand and backhand steady and the placement accurate.
+- **Passing shots:** Go down the line or crosscourt, past the net player.
+- **At the feet:** Hit a topspin dipping ball that forces them to volley low.
+- **Lobs:** When the net player has come in too close, lob over their head.
+- **Handling the fast volley coming back:** The ball comes back quickly, in a short rhythm, so you practice quick movement and a compact swing.
+
+## Pickleball: attack at the net, reset from the transition zone
+
+This drill is more like a singles-style practice for two people. One player is already at the kitchen line — the net. The other stands about two steps inside the baseline, in the transition zone. In this formation, the two players have different training goals.
+
+The player at the kitchen line is working more on offense, keeping the pressure coming — down at the transition player's feet and body.
+
+The player in the transition zone is working on reset shots, and on defending and then countering. What I watched for especially was the movement: a low center of gravity, a wide, steady stance, and a split step before every hit. The block itself is compact — a short forehand block, often a two-handed backhand block — absorbing the pace and dropping the ball softly back into the kitchen. Once the reset is in, they look for a chance to move forward.
 
 <div data-journal-figure="net"></div>
 
-## The backhand dink: lock the wrist, and send the ball as if you were tossing a bean bag
-
-Moving up to the kitchen line, there is another place where tennis and pickleball really part ways: the backhand dink.
-
-In tennis, the backhand leans on the wrist and a full swing to brush topspin. The pickleball backhand dink does the opposite: keep the wrist locked, let the shoulder carry the paddle forward, hold a stable face, and keep the motion small.
-
-I saw a drill that is easy to remember. Rest a bean bag on the paddle face, and with a backhand motion, gently toss it over to the other side. Then, when you hit the ball, use that same tossing motion. It trains a quiet wrist and a soft push.
-
-## At the back
-
-The player at the back is at the baseline or in the transition zone, and the core shot is the third-shot drop: a soft ball from the back that lands in the other kitchen, sits up low, and forces them to lift up — which is when you can move in to the net. Tennis has no exact equivalent.
-
-When you are pinned back, you also practice the reset: a soft block of a hard ball that returns it to the kitchen and slows the rally down.
-
-You move forward toward the kitchen line as you play, but you stop in stages — set your feet before each of their shots, then take the next steps in.
-
-Passing shots and lobs are allowed, but they are secondary. The pickleball court is narrow and the ball is slower, so there is much less room to pass than in tennis. Lobs are risky too, and you do not use them as often.
-
 <div data-journal-figure="back"></div>
 
-## The court
+## Same formation, different work in the back
 
-The differences are written into the court as well. A tennis service line sits 6.40 m from the net, and the serve has to be short; a pickleball kitchen line (the non-volley zone line) sits 2.13 m from the net, and the serve has to be long. A pickleball court is 13.41 × 6.10 m; four together measure 26.82 × 12.20 m, which does not fit inside the tennis court lines (a doubles court is 23.77 × 10.97 m). They do fit inside the whole tennis court footprint, including the run-off (36.58 × 18.29 m), and each pickleball court has its own net.
+This practice is actually a lot like tennis, and also not the same. In the same one-up, one-back shape, the net side is almost the same skill: volleys, reactions, picking up balls at the feet — nearly identical to the quick exchanges at the kitchen line. That is why people who have played tennis often pick up pickleball volleys very quickly.
 
-<div data-journal-figure="courts"></div>
+The back player, though, is training something else. In tennis the back player attacks the net player — passing shots, topspin dips at the feet, lobs over the head. In pickleball the player in the transition zone first resets the ball into the kitchen, slows the rally down, and earns the chance to move forward, before thinking about a counter.
 
-In short, tennis one-up, one-back is about attack and defense: pressure at the net, a pass from the baseline. Pickleball one-up, one-back is about switching between fast and slow: the back court practices using a soft ball to get to the net, and the net practices staying out of the kitchen and taking the pace off.
+One more thing I keep reminding myself: in tennis we are taught to stay out of mid-court, out of no-man's-land. In pickleball, the transition zone is a place you have to learn to stand in, reset from, and then walk forward.
 
-Keep this line: in tennis, one-up, one-back is about attack and defense; in pickleball, it is about switching between fast and slow.
+One line to remember: same one-up, one-back — the net is still training the volley, but the back is training attack in one sport and the reset in the other.
 
 <div class="callout">
-<p><strong>A pocket note for next time</strong></p>
+<p><strong>A note for next time on court</strong></p>
 <ul>
-<li>At the net: stay outside the kitchen line, set the feet, and do not drift in; soak up pace with a soft volley back into the kitchen.</li>
-<li>At the back: use a third-shot drop to get to the net; reset when you are pinned; move forward, stopping in stages.</li>
-<li>Passing shots and lobs are only a backup — less space, more risk.</li>
-<li>Backhand dink: lock the wrist, let the shoulder carry the paddle; keep the face stable and the motion small. The bean-bag toss is the same motion you want on the ball.</li>
-<li>In tennis, one-up, one-back is about attack and defense; in pickleball, it is about switching between fast and slow.</li>
+<li>Tennis at the net: small motion, paddle head in front, split step; bend for the low ball, and also use the overhead, the deep volley, and the angle.</li>
+<li>Tennis in the back: first keep it steady, then work on the passing shot, the ball at the feet, the lob, and handling the fast volley coming back.</li>
+<li>Pickleball at the net: stand outside the kitchen line and keep the attacking pressure on.</li>
+<li>Pickleball in the transition zone: stay low, split-step, use a short block to take the pace off, reset into the kitchen, then move forward.</li>
+<li>The net is similar, so volleys come quickly. The back is different: in tennis you attack through, in pickleball you reset.</li>
 </ul>
 </div>

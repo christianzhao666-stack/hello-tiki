@@ -12,11 +12,11 @@ export type RulesAllInOne = {
 export const rulesAllInOne: Record<Lang, RulesAllInOne> = {
   'zh-cn': {
     kind: 'bilibili',
-    id: 'BV1PyJqz2EX4',
-    title: '一看就懂!最完整的匹克球規則',
-    channel: '黑橙子one',
-    duration: 534,
-    url: 'https://www.bilibili.com/video/BV1PyJqz2EX4/',
+    id: 'BV157Jk68EKR',
+    title: '国内正火的匹克球，规则一次看懂！新手最懵的3件事【一拆就懂09】',
+    channel: '一拆就懂',
+    duration: 398,
+    url: 'https://www.bilibili.com/video/BV157Jk68EKR/',
   },
   ja: {
     kind: 'youtube',

@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
 const cn = process.env.CN_STANDALONE === '1';
 
 export default defineConfig({
-  site: cn ? (process.env.SITE_URL ?? 'https://cn.example.com') : 'https://hellomasami.pages.dev',
+  site: cn ? (process.env.SITE_URL ?? 'https://cn.example.com') : 'https://hellomasami.com',
   outDir: cn ? './dist-cn' : './dist',
   trailingSlash: 'always',
   i18n: {

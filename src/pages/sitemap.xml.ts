@@ -16,7 +16,7 @@ const staticPages = [
 ];
 
 export const GET: APIRoute = async ({ site }) => {
-  const origin = site?.origin ?? 'https://hellomasami.pages.dev';
+  const origin = site?.origin ?? 'https://hellomasami.com';
   const urls: string[] = [`${origin}/`];
 
   for (const lang of langs) {

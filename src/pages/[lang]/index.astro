@@ -18,7 +18,7 @@ const posts = (await getPosts(lang)).slice(0, 3);
 const paths = Object.fromEntries(
   langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/`)]),
 ) as Record<Lang, string>;
-const featured = videos.items[0];
+const featured = videos.featured ?? videos.items[0];
 const waikikiArt = getWaikikiArt();
 const captionsHint = t(lang, 'captionsHint') || undefined;
 ---

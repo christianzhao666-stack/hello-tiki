@@ -321,3 +321,6 @@ textarea { min-height: 7rem; resize: vertical; }
   font-size: 0.9rem;
   color: var(--muted, #5a5248);
 }
+
+.journal-video { margin-top: 2.2rem; }
+.journal-video h2 { margin-bottom: 0.7rem; }

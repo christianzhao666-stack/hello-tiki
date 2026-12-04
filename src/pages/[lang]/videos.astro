@@ -9,6 +9,7 @@ export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/videos/`)])) as Record<Lang, string>;
 const captionsHint = t(lang, 'captionsHint') || undefined;
+const featured = videos.featured;
 ---
 <BaseLayout lang={lang} title={t(lang, 'videosTitle')} paths={paths} current="videos">
   <h1>{t(lang, 'videosTitle')}</h1>
@@ -16,6 +17,13 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
   <div class="feature-card" style="margin: 1rem 0 1.5rem;">
     <p>{t(lang, 'ownVideosSoon')}</p>
   </div>
+
+  {featured && (
+    <section class="video-shelf">
+      <h2>{t(lang, 'featuredVideo')}</h2>
+      <VideoEmbed lang={lang} item={featured} note={t(lang, 'curatedNote')} captionsHint={captionsHint} />
+    </section>
+  )}
 
   <section class="video-shelf">
     <h2>{t(lang, 'highlightsTitle')}</h2>

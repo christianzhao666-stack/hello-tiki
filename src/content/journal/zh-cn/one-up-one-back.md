@@ -21,6 +21,9 @@ figures:
     src: /images/journal/one-up-one-back/courts.jpg
     alt: '一块网球场大约能画四块匹克球场；图上标出网球发球线和匹克球厨房线'
     caption: '大约四块匹克球场叠进一块网球场：发球线离网 6.40 米，厨房线离网 2.13 米。'
+video:
+  youtube: AWlePtDCqnE
+  bilibili: BV1YiADewE4k
 ---
 
 以前打网球，一前一后很清楚：网前压上去，底线找穿越。换成匹克球，才发现这套站位要练的完全不是同一件事。

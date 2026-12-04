@@ -21,6 +21,9 @@ figures:
     src: /images/journal/one-up-one-back/courts.jpg
     alt: 'Four pickleball courts fitting inside one tennis court, with the tennis service line and the pickleball kitchen line marked'
     caption: 'About four pickleball courts fit in one tennis court: the service line is 6.40 m from the net, the kitchen line 2.13 m.'
+video:
+  youtube: AWlePtDCqnE
+  bilibili: BV1YiADewE4k
 ---
 
 I came from tennis, where one-up, one-back felt obvious: pressure at the net, and a passing shot from the baseline. In pickleball, I found that this formation asks you to practice a completely different set of things.

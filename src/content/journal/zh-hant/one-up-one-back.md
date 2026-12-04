@@ -21,6 +21,9 @@ figures:
     src: /images/journal/one-up-one-back/courts.jpg
     alt: '一塊網球場大約能畫四塊匹克球場；圖上標出網球發球線和匹克球廚房線'
     caption: '大約四塊匹克球場疊進一塊網球場：發球線離網 6.40 米，廚房線離網 2.13 米。'
+video:
+  youtube: AWlePtDCqnE
+  bilibili: BV1YiADewE4k
 ---
 
 以前打網球，一前一後很清楚：網前壓上去，底線找穿越。換成匹克球，才發現這套站位要練的完全不是同一件事。

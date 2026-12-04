@@ -21,6 +21,9 @@ figures:
     src: /images/journal/aggressive-dink/placement.jpg
     alt: '进攻性丁克的三个落点：1 内脚，2 持拍一侧的髋，3 外角'
     caption: '落点优先：①内脚，②持拍一侧的髋，③外角。'
+video:
+  youtube: 0KMimiexJnI
+  bilibili: BV19SHj6bE8F
 ---
 
 打完球越想越觉得：进攻性丁克不是把球推得更用力。

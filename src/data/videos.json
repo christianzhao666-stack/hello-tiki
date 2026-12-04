@@ -1,4 +1,25 @@
 {
+  "featured": {
+    "id": "AWlePtDCqnE",
+    "duration": 80,
+    "channel": "tanner.pickleball",
+    "channelUrl": "https://www.youtube.com/@tanner.pickleball",
+    "url": "https://www.youtube.com/watch?v=AWlePtDCqnE",
+    "title": {
+      "zh-hant": "搭檔打第三拍放小球時，你該怎麼站",
+      "zh-cn": "搭档打第三拍放小球时，你该怎么站",
+      "ja": "パートナーがサードショットドロップを打つときの立ち位置",
+      "en": "Proper court positioning when your partner hits the third-shot drop"
+    },
+    "bilibili": {
+      "bvid": "BV1YiADewE4k",
+      "duration": 245,
+      "channel": "文武丰",
+      "channelUrl": "https://space.bilibili.com/536265947",
+      "url": "https://www.bilibili.com/video/BV1YiADewE4k/",
+      "title": "匹克球双打发球方第三拍经典处理与上网策略"
+    }
+  },
   "items": [
     {
       "id": "E4y7TzHwdlM",
@@ -338,6 +359,29 @@
         "channelUrl": "https://space.bilibili.com/3546648745609874",
         "url": "https://www.bilibili.com/video/BV1gdqzYbEWk/",
         "title": "网球转匹克球,这10大差异你绝不能忽视，助你快速适应新赛道！"
+      }
+    }
+  ],
+  "journal": [
+    {
+      "id": "0KMimiexJnI",
+      "duration": 270,
+      "channel": "Selkirk TV",
+      "channelUrl": "https://www.youtube.com/@SelkirkTV",
+      "url": "https://www.youtube.com/watch?v=0KMimiexJnI",
+      "title": {
+        "zh-hant": "如何打出進攻性丁克（Catherine Parenteau）",
+        "zh-cn": "如何打出进攻性丁克（Catherine Parenteau）",
+        "ja": "アグレッシブディンクの打ち方（Catherine Parenteau）",
+        "en": "Mastering the Aggressive Dink in Pickleball with Catherine Parenteau"
+      },
+      "bilibili": {
+        "bvid": "BV19SHj6bE8F",
+        "duration": 809,
+        "channel": "涌现之前",
+        "channelUrl": "https://space.bilibili.com/542149513",
+        "url": "https://www.bilibili.com/video/BV19SHj6bE8F/",
+        "title": "匹克球丁克技巧：上旋、下旋、平推"
       }
     }
   ],

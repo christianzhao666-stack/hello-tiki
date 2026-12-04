@@ -21,6 +21,9 @@ figures:
     src: /images/journal/aggressive-dink/placement.jpg
     alt: 'Three aggressive-dink targets: 1 the inside foot, 2 the hip on the paddle side, 3 the wide corner'
     caption: 'Aim first at ① the inside foot, then ② the paddle-side hip, then ③ the wide corner.'
+video:
+  youtube: 0KMimiexJnI
+  bilibili: BV19SHj6bE8F
 ---
 
 After a game I keep coming back to this: an aggressive dink is not a harder push.

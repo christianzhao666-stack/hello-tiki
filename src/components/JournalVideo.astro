@@ -1,0 +1,39 @@
+---
+// Optional diary-entry video: YouTube for ja / en / zh-hant, Bilibili for zh-cn.
+// Renders a click-to-load embed plus a fallback link to the same platform. zh-cn never loads Google or YouTube assets.
+import VideoEmbed from './VideoEmbed.astro';
+import { t, type Lang } from '../i18n/ui';
+import { findVideo } from '../lib/videos';
+
+interface Props {
+  lang: Lang;
+  youtube: string;
+  bilibili: string;
+}
+
+const { lang, youtube, bilibili } = Astro.props;
+const item = findVideo(youtube, bilibili);
+const fallbackItem = item ?? {
+  id: youtube,
+  duration: undefined,
+  channel: undefined,
+  channelUrl: undefined,
+  url: `https://www.youtube.com/watch?v=${youtube}`,
+  title: { 'zh-hant': '', 'zh-cn': '', ja: '', en: '' },
+  bilibili: {
+    bvid: bilibili,
+    duration: undefined,
+    channel: undefined,
+    channelUrl: undefined,
+    url: `https://www.bilibili.com/video/${bilibili}/`,
+    title: '',
+  },
+};
+const href = lang === 'zh-cn' ? fallbackItem.bilibili.url : fallbackItem.url;
+const linkLabel = lang === 'zh-cn' ? t(lang, 'watchOnBilibili') : t(lang, 'watchOnYouTube');
+---
+<section class="journal-video">
+  <h2>{t(lang, 'journalVideo')}</h2>
+  <VideoEmbed lang={lang} item={fallbackItem} note={t(lang, 'curatedNote')} captionsHint={t(lang, 'captionsHint') || undefined} />
+  <p class="tiny"><a href={href} rel="noreferrer">{linkLabel}</a></p>
+</section>

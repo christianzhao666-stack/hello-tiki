@@ -27,6 +27,12 @@ const journal = defineCollection({
         }),
       )
       .optional(),
+    video: z
+      .object({
+        youtube: z.string(),
+        bilibili: z.string(),
+      })
+      .optional(),
   }),
 });
 

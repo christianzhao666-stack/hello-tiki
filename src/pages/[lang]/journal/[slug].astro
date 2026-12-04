@@ -5,6 +5,7 @@ import { categoryLabels, langs, t, type Lang } from '../../../i18n/ui';
 import { localePath, parseLang, switchLangPath } from '../../../i18n/utils';
 import { formatDate, getPost, getTranslations } from '../../../lib/posts';
 import { injectJournalFigures } from '../../../lib/journal-figures';
+import JournalVideo from '../../../components/JournalVideo.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('journal', ({ data }) => data.status === 'published');
@@ -41,5 +42,8 @@ const bodyHtml = post.rendered?.html
     </p>
     <h1>{post.data.title}</h1>
     {bodyHtml !== null ? <div class="journal-body" set:html={bodyHtml} /> : <Content />}
+    {post.data.video && (
+      <JournalVideo lang={lang} youtube={post.data.video.youtube} bilibili={post.data.video.bilibili} />
+    )}
   </article>
 </BaseLayout>

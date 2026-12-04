@@ -21,6 +21,9 @@ figures:
     src: /images/journal/aggressive-dink/placement.jpg
     alt: '進攻性丁克的三個落點：1 內腳，2 持拍一側的髖，3 外角'
     caption: '落點優先：①內腳，②持拍一側的髖，③外角。'
+video:
+  youtube: 0KMimiexJnI
+  bilibili: BV19SHj6bE8F
 ---
 
 打完球越想越覺得：進攻性丁克不是把球推得更用力。

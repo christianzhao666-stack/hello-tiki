@@ -21,6 +21,9 @@ figures:
     src: /images/journal/aggressive-dink/placement.jpg
     alt: '攻めのディンクの三つのコース：1 内側の足、2 パドル側の腰、3 外側の角'
     caption: 'コースは①内側の足、②パドル側の腰、③外側の角。'
+video:
+  youtube: 0KMimiexJnI
+  bilibili: BV19SHj6bE8F
 ---
 
 打ち終わって考えるほど、そう思えてくる。アグレッシブディンクは、ボールをより強く押し出すことではない。

@@ -43,7 +43,7 @@ export const zhUi = {
   translationMissing: '这篇文章还没有这个语言的版本，可以先读其他语言。',
   aboutTitle: '关于我',
   introTitle: '匹克球入门：写给刚从别的球类转来的人',
-  rulesTitle: '匹克球规则入门：八格记下常用规则',
+  rulesTitle: '匹克球规则入门',
   tennisTitle: '从网球到匹克球：八格对照漫画',
   videosTitle: '匹克球视频：我常看的高光与技巧片',
   contactTitle: '联系我',

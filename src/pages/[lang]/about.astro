@@ -35,7 +35,7 @@ const copy = {
   ],
 };
 ---
-<BaseLayout lang={lang} title={lang === 'zh-cn' ? `${t(lang, 'aboutTitle')}｜${t(lang, 'siteName')}` : t(lang, 'aboutTitle')} description={lang === 'zh-cn' ? t(lang, 'aboutDescription') : undefined} paths={paths} current="about">
+<BaseLayout lang={lang} title={lang === 'zh-cn' ? '关于我｜从网球到匹克球，始于威基基海滩上空的一道双彩虹' : t(lang, 'aboutTitle')} exactTitle={lang === 'zh-cn'} description={lang === 'zh-cn' ? t(lang, 'aboutDescription') : undefined} paths={paths} current="about">
   <div class="page-hero">
     <TikiPortrait size="card" alt={t(lang, 'placeholderLabel')} />
     <div>

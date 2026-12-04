@@ -10,10 +10,11 @@ interface Props {
   description?: string;
   paths: Record<Lang, string>;
   current?: string;
+  exactTitle?: boolean;
 }
-const { lang, title, description = t(lang, 'tagline'), paths, current } = Astro.props;
+const { lang, title, description = t(lang, 'tagline'), paths, current, exactTitle = false } = Astro.props;
 const siteName = t(lang, 'siteName');
-const pageTitle = title === siteName || title.includes(siteName) ? title : `${title} · ${siteName}`;
+const pageTitle = exactTitle || title === siteName || title.includes(siteName) ? title : `${title} · ${siteName}`;
 const siteOrigin = Astro.site?.origin ?? 'https://hellomasami.com';
 const canonical = new URL(Astro.url.pathname, siteOrigin).href;
 const ogImage = new URL('/images/tiki/tiki-full-960.jpg', siteOrigin).href;

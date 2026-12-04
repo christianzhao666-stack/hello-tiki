@@ -6,10 +6,10 @@
     "channelUrl": "https://www.youtube.com/@tanner.pickleball",
     "url": "https://www.youtube.com/watch?v=AWlePtDCqnE",
     "title": {
-      "zh-hant": "搭檔打第三拍放小球時，你該怎麼站",
       "zh-cn": "搭档打第三拍放小球时，你该怎么站",
       "ja": "パートナーがサードショットドロップを打つときの立ち位置",
-      "en": "Proper court positioning when your partner hits the third-shot drop"
+      "en": "Proper court positioning when your partner hits the third-shot drop",
+      "vi": "Đứng ở đâu khi đồng đội đánh cú drop thứ ba"
     },
     "bilibili": {
       "bvid": "BV1YiADewE4k",
@@ -28,10 +28,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=E4y7TzHwdlM",
       "title": {
-        "zh-hant": "匹克球是什麼？（美國匹克球協會）",
         "zh-cn": "匹克球是什么？（美国匹克球协会）",
         "ja": "ピックルボールとは？（USA Pickleball）",
-        "en": "What Is Pickleball? (USA Pickleball)"
+        "en": "What Is Pickleball? (USA Pickleball)",
+        "vi": "Pickleball là gì? (USA Pickleball)"
       },
       "bilibili": {
         "bvid": "BV1nH4y1w7s6",
@@ -49,10 +49,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=a_cvLGKxqOg",
       "title": {
-        "zh-hant": "匹克球基礎（美國匹克球協會）",
         "zh-cn": "匹克球基础（美国匹克球协会）",
         "ja": "ピックルボールの基本（USA Pickleball）",
-        "en": "The Basics of Pickleball (USA Pickleball)"
+        "en": "The Basics of Pickleball (USA Pickleball)",
+        "vi": "Những điều cơ bản về pickleball (USA Pickleball)"
       },
       "bilibili": {
         "bvid": "BV12dj36HEsv",
@@ -72,16 +72,16 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=zHo3TPlTKfs",
       "event": {
-        "zh-hant": "PPA 代託納海灘公開賽 2026",
         "zh-cn": "PPA 代托纳海滩公开赛 2026",
         "ja": "PPAデイトナビーチ・オープン2026",
-        "en": "PPA Daytona Beach Open 2026"
+        "en": "PPA Daytona Beach Open 2026",
+        "vi": "PPA Daytona Beach Open 2026"
       },
       "title": {
-        "zh-hant": "男雙決賽高光：Ge / Johnson 對 Alshon / Daescu",
         "zh-cn": "男双决赛高光：Ge / Johnson 对 Alshon / Daescu",
         "ja": "男子ダブルス決勝ハイライト：Ge / Johnson vs Alshon / Daescu",
-        "en": "Men's Doubles Final Highlights: Ge/Johnson vs. Alshon/Daescu"
+        "en": "Men's Doubles Final Highlights: Ge/Johnson vs. Alshon/Daescu",
+        "vi": "Highlight chung kết đôi nam: Ge/Johnson vs. Alshon/Daescu"
       },
       "bilibili": {
         "bvid": "BV14nyBzEE9F",
@@ -100,16 +100,16 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=SCyF7pRwgA0",
       "event": {
-        "zh-hant": "PPA 代託納海灘公開賽 2026",
         "zh-cn": "PPA 代托纳海滩公开赛 2026",
         "ja": "PPAデイトナビーチ・オープン2026",
-        "en": "PPA Daytona Beach Open 2026"
+        "en": "PPA Daytona Beach Open 2026",
+        "vi": "PPA Daytona Beach Open 2026"
       },
       "title": {
-        "zh-hant": "男單對決：Hunter Johnson 對 Federico Staksrud",
         "zh-cn": "男单对决：Hunter Johnson 对 Federico Staksrud",
         "ja": "男子シングルス：Hunter Johnson vs Federico Staksrud",
-        "en": "Men's Singles: Hunter Johnson vs. Federico Staksrud"
+        "en": "Men's Singles: Hunter Johnson vs. Federico Staksrud",
+        "vi": "Đơn nam: Hunter Johnson vs. Federico Staksrud"
       },
       "bilibili": {
         "bvid": "BV1uh4y1X7Kv",
@@ -128,16 +128,16 @@
       "channelUrl": "https://www.youtube.com/c/PPAtour",
       "url": "https://www.youtube.com/watch?v=zwSkTAakrzs",
       "event": {
-        "zh-hant": "PPA 巡迴賽",
         "zh-cn": "PPA 巡回赛",
         "ja": "PPAツアー",
-        "en": "PPA Tour"
+        "en": "PPA Tour",
+        "vi": "PPA Tour"
       },
       "title": {
-        "zh-hant": "一回合打了 74 拍",
         "zh-cn": "一回合打了 74 拍",
         "ja": "74ショットのラリー",
-        "en": "A 74-Shot Rally"
+        "en": "A 74-Shot Rally",
+        "vi": "Một pha bóng 74 chạm"
       },
       "bilibili": {
         "bvid": "BV1Tj411V7Ys",
@@ -156,16 +156,16 @@
       "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
       "url": "https://www.youtube.com/watch?v=oYvCosCDLnQ",
       "event": {
-        "zh-hant": "職業匹克球大聯盟 MLP",
         "zh-cn": "职业匹克球大联盟 MLP",
         "ja": "メジャーリーグ・ピックルボール（MLP）",
-        "en": "Major League Pickleball"
+        "en": "Major League Pickleball",
+        "vi": "Major League Pickleball"
       },
       "title": {
-        "zh-hant": "MLP 高光：Anna Bright 這一分什麼都有",
         "zh-cn": "MLP 高光：Anna Bright 这一分什么都有",
         "ja": "MLPハイライト：Anna Bright、要素の詰まった一点",
-        "en": "MLP Highlights: That Point Had It All — Anna Bright"
+        "en": "MLP Highlights: That Point Had It All — Anna Bright",
+        "vi": "Highlight MLP: một điểm có đủ mọi thứ — Anna Bright"
       },
       "bilibili": {
         "bvid": "BV1nyNK6NE12",
@@ -184,16 +184,16 @@
       "channelUrl": "https://www.youtube.com/@MajorLeaguePickleball",
       "url": "https://www.youtube.com/watch?v=8jVqcuPS-jA",
       "event": {
-        "zh-hant": "職業匹克球大聯盟 MLP",
         "zh-cn": "职业匹克球大联盟 MLP",
         "ja": "メジャーリーグ・ピックルボール（MLP）",
-        "en": "Major League Pickleball"
+        "en": "Major League Pickleball",
+        "vi": "Major League Pickleball"
       },
       "title": {
-        "zh-hant": "Anna Leigh Waters 與 Meghan Dizon 的雙人組合",
         "zh-cn": "Anna Leigh Waters 与 Meghan Dizon 的双人组合",
         "ja": "Anna Leigh WatersとMeghan Dizonのコンビ",
-        "en": "Anna Leigh Waters and Meghan Dizon, an Unstoppable Duo"
+        "en": "Anna Leigh Waters and Meghan Dizon, an Unstoppable Duo",
+        "vi": "Anna Leigh Waters và Meghan Dizon, cặp đôi không thể cản"
       },
       "bilibili": {
         "bvid": "BV1RXkaBsEkr",
@@ -212,16 +212,16 @@
       "channelUrl": "https://www.youtube.com/@TheAPPTour",
       "url": "https://www.youtube.com/watch?v=kuuUD2uCF4Y",
       "event": {
-        "zh-hant": "APP 巡迴賽",
         "zh-cn": "APP 巡回赛",
         "ja": "APPツアー",
-        "en": "APP Tour"
+        "en": "APP Tour",
+        "vi": "APP Tour"
       },
       "title": {
-        "zh-hant": "女雙金牌賽高光",
         "zh-cn": "女双金牌赛高光",
         "ja": "女子プロダブルス金メダルマッチ・ハイライト",
-        "en": "Women's Pro Doubles Gold Medal Match Highlights"
+        "en": "Women's Pro Doubles Gold Medal Match Highlights",
+        "vi": "Highlight trận tranh huy chương vàng đôi nữ chuyên nghiệp"
       },
       "bilibili": {
         "bvid": "BV13RkvzrETg",
@@ -242,10 +242,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=HVTQ-_vQhK8",
       "title": {
-        "zh-hant": "什麼是廚房區？",
         "zh-cn": "什么是厨房区？",
         "ja": "キッチンとは何か",
-        "en": "What Is the Kitchen in Pickleball?"
+        "en": "What Is the Kitchen in Pickleball?",
+        "vi": "Bếp trong pickleball là gì?"
       },
       "bilibili": {
         "bvid": "BV13SPjzZEdk",
@@ -263,10 +263,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=edD9zL9Wmt4",
       "title": {
-        "zh-hant": "如何打第三拍吊球",
         "zh-cn": "如何打第三拍吊球",
         "ja": "サードショット・ドロップの打ち方",
-        "en": "How to Hit a Third Shot Drop"
+        "en": "How to Hit a Third Shot Drop",
+        "vi": "Cách đánh cú drop thứ ba"
       },
       "bilibili": {
         "bvid": "BV1NiPwz3Eqg",
@@ -284,10 +284,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=LUA5kl2yHy0",
       "title": {
-        "zh-hant": "如何把截擊小球來回持續下去",
         "zh-cn": "如何把截击小球来回持续下去",
         "ja": "ディンク・ラリーを続けるには",
-        "en": "How to Sustain a Dink Rally"
+        "en": "How to Sustain a Dink Rally",
+        "vi": "Cách giữ một loạt dink"
       },
       "bilibili": {
         "bvid": "BV1M3BQBHEVn",
@@ -305,10 +305,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=cYOuOIt_VTY",
       "title": {
-        "zh-hant": "截擊的基本功",
         "zh-cn": "截击的基本功",
         "ja": "ボレーの基本",
-        "en": "Volley Fundamentals in Pickleball"
+        "en": "Volley Fundamentals in Pickleball",
+        "vi": "Kỹ thuật vô lê cơ bản trong pickleball"
       },
       "bilibili": {
         "bvid": "BV182PvzkEzn",
@@ -326,10 +326,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=2bG9IWPp42U",
       "title": {
-        "zh-hant": "廚房線前的步法練習",
         "zh-cn": "厨房线前的步法练习",
         "ja": "キッチンラインのフットワーク練習",
-        "en": "Footwork Drill for Kitchen-Line Movement"
+        "en": "Footwork Drill for Kitchen-Line Movement",
+        "vi": "Bài tập bước chân di chuyển ở vạch bếp"
       },
       "bilibili": {
         "bvid": "BV1aZjM6WE9R",
@@ -347,10 +347,10 @@
       "channelUrl": "https://www.youtube.com/@USAPickleball",
       "url": "https://www.youtube.com/watch?v=0zOo00MdFfk",
       "title": {
-        "zh-hant": "把原有技術帶到匹克球裡來",
         "zh-cn": "把原有技术带到匹克球里来",
         "ja": "これまでの技術をピックルボールへ移す",
-        "en": "Transferring Your Skills to Pickleball"
+        "en": "Transferring Your Skills to Pickleball",
+        "vi": "Chuyển kỹ năng của bạn sang pickleball"
       },
       "bilibili": {
         "bvid": "BV1gdqzYbEWk",
@@ -370,10 +370,10 @@
       "channelUrl": "https://www.youtube.com/@SelkirkTV",
       "url": "https://www.youtube.com/watch?v=0KMimiexJnI",
       "title": {
-        "zh-hant": "如何打出進攻性丁克（Catherine Parenteau）",
         "zh-cn": "如何打出进攻性丁克（Catherine Parenteau）",
         "ja": "アグレッシブディンクの打ち方（Catherine Parenteau）",
-        "en": "Mastering the Aggressive Dink in Pickleball with Catherine Parenteau"
+        "en": "Mastering the Aggressive Dink in Pickleball with Catherine Parenteau",
+        "vi": "Làm chủ cú dink tấn công cùng Catherine Parenteau"
       },
       "bilibili": {
         "bvid": "BV19SHj6bE8F",

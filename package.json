@@ -9,7 +9,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "build:cn": "node tools/build-cn.mjs",
-    "zh-hant": "python3 tools/make_zh_hant.py",
     "preview": "astro preview",
     "astro": "astro"
   },

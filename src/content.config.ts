@@ -12,7 +12,7 @@ const journal = defineCollection({
     description: z.string(),
     slug: z.string(),
     translationKey: z.string(),
-    lang: z.enum(['zh-hant', 'zh-cn', 'ja', 'en']),
+    lang: z.enum(['zh-cn', 'ja', 'en', 'vi']),
     date: z.coerce.date(),
     category: z.enum(['diary', 'tennis-to-pb', 'rules', 'on-court', 'video-notes']),
     tags: z.array(z.string()).default([]),

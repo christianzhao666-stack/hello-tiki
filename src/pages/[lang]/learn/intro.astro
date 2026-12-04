@@ -4,14 +4,12 @@ import TikiPortrait from '../../../components/TikiPortrait.astro';
 import { t, langs, type Lang } from '../../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../../i18n/utils';
 import { zhIntro } from '../../../i18n/zh';
-import { zhHantIntro } from '../../../i18n/zh-hant';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
 const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/learn/intro/`)])) as Record<Lang, string>;
 
 const copy = {
-  'zh-hant': zhHantIntro,
   'zh-cn': zhIntro,
   ja: {
     lead: 'テニスなどほかのスポーツから移ってきた人向けの、ごく短い入門です。もう少し長い文章は日記にあります。',
@@ -27,6 +25,13 @@ const copy = {
       'Pickleball is played on a court much smaller than a tennis court, with a slightly lower net. The paddle is solid, and the ball is plastic with holes. Doubles is the usual format, though singles is played too.',
       'It reminds me of a little tennis, a little badminton, and a little table tennis: the rally feels like tennis, the court is close to a badminton doubles court, and the contact is a bit like a larger ping-pong ball. That is my impression, not a formal definition.',
       'It is commonly said that the sport began in 1965 on Bainbridge Island, in Washington state in the United States. I have heard more than one story about the name, and I have not checked the original sources myself, so I will not treat any of them as settled here.',
+    ],
+  },  vi: {
+    lead: 'Một bài nhập môn rất ngắn, dành cho những ai giống mình, vừa chuyển từ môn thể thao dùng vợt khác sang. Bài viết dài hơn nằm trong phần nhật ký.',
+    p: [
+      'Pickleball được chơi trên một sân nhỏ hơn sân tennis khá nhiều, lưới cũng thấp hơn một chút. Vợt là loại vợt đặc, bóng là bóng nhựa có lỗ. Đánh đôi là phổ biến nhất, nhưng cũng có người chơi đơn.',
+      'Nó làm mình nghĩ đến một chút tennis, một chút cầu lông và một chút bóng bàn: cảm giác đôi công giống tennis, kích thước sân gần với sân cầu lông đánh đôi, còn cảm giác chạm bóng thì hơi giống một quả bóng bàn cỡ lớn. Đây là cảm nhận của riêng mình, không phải định nghĩa chặt chẽ.',
+      'Người ta thường nói môn này ra đời năm 1965 trên đảo Bainbridge, bang Washington, Mỹ. Về nguồn gốc cái tên, mình đã nghe hơn một phiên bản và chưa tự kiểm tra tư liệu gốc, nên ở đây mình chưa khẳng định bản nào.',
     ],
   },
 };

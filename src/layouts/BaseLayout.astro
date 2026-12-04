@@ -21,7 +21,8 @@ const abs = (path: string) => new URL(path, siteOrigin).href;
 
 // Google Fonts for every edition except zh-cn, which is self-hosted (public/fonts) and mainland-friendly.
 const googleFonts: Record<string, string> = {
-  'zh-hant': 'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap',
+  // Vietnamese needs full diacritic coverage: Nunito (body) and Baloo 2 (display) both ship a "vietnamese" subset.
+  vi: 'https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap',
   other: 'https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Noto+Sans+SC:wght@400;500;700&family=Nunito:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap',
 };
 const fontHref = lang === 'zh-cn' ? undefined : (googleFonts[lang] ?? googleFonts.other);

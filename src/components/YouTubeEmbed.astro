@@ -13,10 +13,10 @@ interface Props {
 }
 
 const captionPrefs: Record<Lang, { cc_lang_pref: string; hl: string }> = {
-  'zh-hant': { cc_lang_pref: 'zh-Hant', hl: 'zh-TW' },
   'zh-cn': { cc_lang_pref: 'zh-Hans', hl: 'zh-CN' },
   ja: { cc_lang_pref: 'ja', hl: 'ja' },
   en: { cc_lang_pref: 'en', hl: 'en' },
+  vi: { cc_lang_pref: 'vi', hl: 'vi' },
 };
 
 const { id, title, lang, note, eventLabel, channel, duration, captionsHint } = Astro.props;

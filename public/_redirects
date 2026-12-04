@@ -1,4 +1,8 @@
-# The Chinese edition used to live at /zh/ (Simplified). It is now Traditional at /zh-hant/; Simplified is at /zh-cn/.
-/zh /zh-hant/ 301
-/zh/ /zh-hant/ 301
-/zh/* /zh-hant/:splat 301
+# Default edition is Simplified Chinese.
+/ /zh-cn/ 302
+# The Traditional Chinese edition (/zh-hant/) was retired in favour of Vietnamese (/vi/); old links go to the Simplified edition.
+/zh-hant /zh-cn/ 301
+/zh-hant/* /zh-cn/:splat 301
+# The Chinese edition used to live at /zh/.
+/zh /zh-cn/ 301
+/zh/* /zh-cn/:splat 301

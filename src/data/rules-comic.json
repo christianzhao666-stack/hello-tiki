@@ -1,25 +1,25 @@
 {
   "intro": {
-    "zh-hant": "我把常用規則畫成八格漫畫，格子裡的說明會跟著你選的語言切換。說明以常見娛樂打法為準，正式比賽可能不同。",
     "zh-cn": "我把常用规则画成八格漫画，格子里的说明会跟着你选的语言切换。说明以常见娱乐打法为准，正式比赛可能不同。",
     "ja": "よく使うルールを八コマの漫画にしました。コマの中の説明は、選んだ言語に合わせて変わります。説明はよくあるレクリエーションの遊び方を基準にしています。",
-    "en": "I broke the everyday rules into an eight-panel comic. The words in the panels follow the language you choose. The notes follow common recreational play, which can differ from tournaments."
+    "en": "I broke the everyday rules into an eight-panel comic. The words in the panels follow the language you choose. The notes follow common recreational play, which can differ from tournaments.",
+    "vi": "Mình vẽ những luật hay dùng thành một bộ truyện tranh tám khung. Chữ trong khung sẽ đổi theo ngôn ngữ bạn chọn. Phần giải thích dựa theo cách chơi giải trí phổ biến, có thể khác với thi đấu chính thức."
   },
   "panels": [
     {
       "id": "serve",
       "image": "/comics/rules/01.jpg",
       "title": {
-        "zh-hant": "下手發球",
         "zh-cn": "下手发球",
         "ja": "下手のサーブ",
-        "en": "The underhand serve"
+        "en": "The underhand serve",
+        "vi": "Giao bóng thấp tay"
       },
       "bubble": {
-        "zh-hant": "凌空發球須下手，擊球點在腰部以下。",
         "zh-cn": "凌空发球须下手，击球点在腰部以下。",
         "ja": "ボレーサーブは下手打ちで、腰より下で当てます。",
-        "en": "A volley serve is underhand, with contact below the waist."
+        "en": "A volley serve is underhand, with contact below the waist.",
+        "vi": "Giao vô lê phải thấp tay, chạm bóng dưới thắt lưng."
       },
       "overlays": [
         {
@@ -31,26 +31,26 @@
         }
       ],
       "caption": {
-        "zh-hant": "凌空發球（volley serve）必須由下向上，擊球點在腰部以下，並斜打到對面的發球區。也可以用放下再打的 drop serve：球先落地彈起後再打，這時不再受下手和腰部以下的限制。",
         "zh-cn": "凌空发球（volley serve）必须由下向上，击球点在腰部以下，并斜打到对面的发球区。也可以用放下再打的 drop serve：球先落地弹起后再打，这时不再受下手和腰部以下的限制。",
         "ja": "ボレーサーブは下手打ちで、腰より下で当て、斜め向かいのサービスボックスへ入れます。ドロップサーブも認められています。その場合はボールを一度バウンドさせてから打ち、下手や腰の高さの制限は適用されません。",
-        "en": "A volley serve has to be underhand, with contact below the waist, and it is hit diagonally into the opposite service box. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply."
+        "en": "A volley serve has to be underhand, with contact below the waist, and it is hit diagonally into the opposite service box. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply.",
+        "vi": "Giao bóng vô lê (volley serve) phải vung từ dưới lên, điểm chạm bóng dưới thắt lưng, và đánh chéo sang ô giao bóng phía đối diện. Cũng có thể giao kiểu thả bóng (drop serve): để bóng chạm đất nảy lên rồi mới đánh, khi đó không còn bị giới hạn thấp tay và dưới thắt lưng nữa."
       }
     },
     {
       "id": "serve-landing",
       "image": "/comics/rules/02.jpg",
       "title": {
-        "zh-hant": "發球落點",
         "zh-cn": "发球落点",
         "ja": "サーブの落下地点",
-        "en": "Serve landing"
+        "en": "Serve landing",
+        "vi": "Điểm rơi khi giao bóng"
       },
       "bubble": {
-        "zh-hant": "發球必須越過廚房，壓到廚房線算出錯。",
         "zh-cn": "发球必须越过厨房，压到厨房线算出错。",
         "ja": "サーブはキッチンを越える。キッチンラインに乗ったらフォルト。",
-        "en": "The serve must clear the kitchen. On the kitchen line is a fault."
+        "en": "The serve must clear the kitchen. On the kitchen line is a fault.",
+        "vi": "Bóng giao phải qua khỏi bếp. Chạm vạch bếp là lỗi."
       },
       "overlays": [
         {
@@ -67,35 +67,35 @@
           "width": 27,
           "height": 5.4,
           "text": {
-            "zh-hant": "廚房 · 7 英尺",
             "zh-cn": "厨房 · 7 英尺",
             "ja": "キッチン · 7ft",
-            "en": "Kitchen · 7ft"
+            "en": "Kitchen · 7ft",
+            "vi": "Bếp · 7 ft"
           },
           "chip": true
         }
       ],
       "caption": {
-        "zh-hant": "發球必須越過廚房，落在對面的發球區裡。球壓到廚房線，或落在廚房裡，都算出錯。廚房是網前約 7 英尺（約 2.13 米）的非截擊區。",
         "zh-cn": "发球必须越过厨房，落在对面的发球区里。球压到厨房线，或落在厨房里，都算出错。厨房是网前约 7 英尺（约 2.13 米）的非截击区。",
         "ja": "サーブはキッチンを越えて、向かいのサービスボックスに入らなければいけません。キッチンラインに乗ったサーブも、キッチンの中に落ちたサーブもフォルトです。キッチンはネットの手前約 7 フィート（約 2.13 メートル）です。",
-        "en": "The serve must clear the kitchen and land in the opposite service box. A serve that lands on the kitchen line, or in the kitchen, is a fault. The kitchen is the non-volley zone, about 7 feet (2.13 m) from the net."
+        "en": "The serve must clear the kitchen and land in the opposite service box. A serve that lands on the kitchen line, or in the kitchen, is a fault. The kitchen is the non-volley zone, about 7 feet (2.13 m) from the net.",
+        "vi": "Bóng giao phải bay qua khỏi bếp và rơi vào ô giao bóng phía đối diện. Bóng chạm vạch bếp, hoặc rơi trong bếp, đều tính là lỗi. Bếp là vùng cấm vô lê, cách lưới khoảng 7 feet (khoảng 2,13 m)."
       }
     },
     {
       "id": "two-bounce",
       "image": "/comics/rules/03.jpg",
       "title": {
-        "zh-hant": "兩跳規則",
         "zh-cn": "两跳规则",
         "ja": "ツーバウンド・ルール",
-        "en": "The two-bounce rule"
+        "en": "The two-bounce rule",
+        "vi": "Luật hai lần nảy"
       },
       "bubble": {
-        "zh-hant": "發球和回球都必須先落地，然後才能截擊。",
         "zh-cn": "发球和回球都必须先落地，然后才能截击。",
         "ja": "サーブもリターンも、一度バウンドさせてから。",
-        "en": "The serve and the return must bounce first."
+        "en": "The serve and the return must bounce first.",
+        "vi": "Bóng giao và bóng trả giao đều phải nảy trước."
       },
       "overlays": [
         {
@@ -107,26 +107,26 @@
         }
       ],
       "caption": {
-        "zh-hant": "發球必須先落地，回球也必須先落地，然後雙方才可以截擊。這是匹克球很特別的一條，讓回合先慢下來。",
         "zh-cn": "发球必须先落地，回球也必须先落地，然后双方才可以截击。这是匹克球很特别的一条，让回合先慢下来。",
         "ja": "サーブもリターンも、まず一度バウンドさせてから打ちます。そのあとならボレーできます。ラリーがいきなり速くなりすぎない、ピックルらしいルールです。",
-        "en": "The serve must bounce, and the return must bounce too, before anyone may volley. This is one of the things that makes pickleball feel like itself, and it slows the start of the rally."
+        "en": "The serve must bounce, and the return must bounce too, before anyone may volley. This is one of the things that makes pickleball feel like itself, and it slows the start of the rally.",
+        "vi": "Bóng giao phải nảy, bóng trả giao cũng phải nảy, rồi mới được đánh vô lê. Đây là một trong những điều làm pickleball mang đúng chất của nó, và nó khiến mấy cú đầu của pha bóng chậm lại."
       }
     },
     {
       "id": "kitchen-volley",
       "image": "/comics/rules/04.jpg",
       "title": {
-        "zh-hant": "廚房裡不能截擊",
         "zh-cn": "厨房里不能截击",
         "ja": "キッチンでのボレー禁止",
-        "en": "No volley in the kitchen"
+        "en": "No volley in the kitchen",
+        "vi": "Không vô lê trong bếp"
       },
       "bubble": {
-        "zh-hant": "站在廚房裡或踩線時，不能凌空擊球。",
         "zh-cn": "站在厨房里或踩线时，不能凌空击球。",
         "ja": "キッチンの中やラインに触れたままボレーはできない。",
-        "en": "No volley while in the kitchen or on the line."
+        "en": "No volley while in the kitchen or on the line.",
+        "vi": "Không vô lê khi đang đứng trong bếp hoặc trên vạch."
       },
       "overlays": [
         {
@@ -143,35 +143,35 @@
           "width": 21,
           "height": 6.2,
           "text": {
-            "zh-hant": "不能截擊！",
             "zh-cn": "不能截击！",
             "ja": "ボレー禁止！",
-            "en": "No volley!"
+            "en": "No volley!",
+            "vi": "Cấm vô lê!"
           },
           "chip": true
         }
       ],
       "caption": {
-        "zh-hant": "網前約 7 英尺（約 2.13 米）的非截擊區叫廚房。站在裡面或踩線時，不能凌空擊球。截擊後的衝力把你帶進廚房，通常也算出錯。",
         "zh-cn": "网前约 7 英尺（约 2.13 米）的非截击区叫厨房。站在里面或踩线时，不能凌空击球。截击后的冲力把你带进厨房，通常也算出错。",
         "ja": "ネットの手前約 7 フィート（約 2.13 メートル）がノンボレーゾーン、通称キッチンです。この中やラインに触れたままボレーはできません。ボレーした勢いで踏み込むのも、たいていフォルトです。",
-        "en": "The non-volley zone, about 7 feet (2.13 m) from the net, is the kitchen. You cannot volley while standing in it or on the line. Momentum that carries you in after a volley is usually a fault too."
+        "en": "The non-volley zone, about 7 feet (2.13 m) from the net, is the kitchen. You cannot volley while standing in it or on the line. Momentum that carries you in after a volley is usually a fault too.",
+        "vi": "Vùng cấm vô lê, cách lưới khoảng 7 feet (khoảng 2,13 m), chính là bếp. Bạn không được vô lê khi đang đứng trong đó hoặc dẫm lên vạch. Vô lê xong mà quán tính kéo chân vào bếp thì thường cũng tính là lỗi."
       }
     },
     {
       "id": "kitchen-enter",
       "image": "/comics/rules/05.jpg",
       "title": {
-        "zh-hant": "球落地後可以進廚房",
         "zh-cn": "球落地后可以进厨房",
         "ja": "バウンド後なら入ってよい",
-        "en": "You may enter after a bounce"
+        "en": "You may enter after a bounce",
+        "vi": "Bóng nảy rồi thì được vào"
       },
       "bubble": {
-        "zh-hant": "球在廚房落地以後，走進去打是可以的。",
         "zh-cn": "球在厨房落地以后，走进去打是可以的。",
         "ja": "キッチンでバウンドしたあとなら、入って打ってよい。",
-        "en": "After it bounces in the kitchen, you may step in."
+        "en": "After it bounces in the kitchen, you may step in.",
+        "vi": "Bóng nảy trong bếp rồi thì bạn được bước vào."
       },
       "overlays": [
         {
@@ -183,26 +183,26 @@
         }
       ],
       "caption": {
-        "zh-hant": "球在廚房裡落地以後，走進去打是可以的。關鍵是不要凌空擊球，而不是永遠不能踩進這條線。",
         "zh-cn": "球在厨房里落地以后，走进去打是可以的。关键是不要凌空击球，而不是永远不能踩进这条线。",
         "ja": "ボールがキッチンでバウンドしたあとなら、入って打ってかまいません。入れないのではなく、空中の球を打ってはいけない、ということです。",
-        "en": "After the ball bounces in the kitchen, you may step in and hit it. The restriction is on volleying, not on ever crossing the line."
+        "en": "After the ball bounces in the kitchen, you may step in and hit it. The restriction is on volleying, not on ever crossing the line.",
+        "vi": "Khi bóng đã nảy trong bếp, bạn được bước vào để đánh. Luật chỉ cấm vô lê trong bếp, chứ không cấm bước qua vạch."
       }
     },
     {
       "id": "scoring",
       "image": "/comics/rules/06.jpg",
       "title": {
-        "zh-hant": "傳統計分",
         "zh-cn": "传统计分",
         "ja": "伝統的なスコア",
-        "en": "Traditional scoring"
+        "en": "Traditional scoring",
+        "vi": "Cách tính điểm truyền thống"
       },
       "bubble": {
-        "zh-hant": "娛樂賽常打到 11 分，開場多喊 0-0-2。",
         "zh-cn": "娱乐赛常打到 11 分，开场多喊 0-0-2。",
         "ja": "レクは 11 点が多く、始めは 0-0-2 と呼ぶ。",
-        "en": "Rec games often go to 11 and start at 0-0-2."
+        "en": "Rec games often go to 11 and start at 0-0-2.",
+        "vi": "Trận giải trí thường chơi đến 11, bắt đầu từ 0-0-2."
       },
       "overlays": [
         {
@@ -214,26 +214,26 @@
         }
       ],
       "caption": {
-        "zh-hant": "娛樂賽通常只在發球方得分，打到 11 分、須淨勝 2 分。雙打報分是三個數字：我方分、對方分、第幾個發球的人。開場常喊 0-0-2，因為先發球的一方只有一個人發。有些聯賽用每球得分，我還沒打過多少，以當場約定為準。",
         "zh-cn": "娱乐赛通常只在发球方得分，打到 11 分、须净胜 2 分。双打报分是三个数字：我方分、对方分、第几个发球的人。开场常喊 0-0-2，因为先发球的一方只有一个人发。有些联赛用每球得分，我还没打过多少，以当场约定为准。",
         "ja": "レクリエーションでは、サーブ側だけが得点し、11 点・2 点差で勝ち、というのが多いです。ダブルスのコールは 3 つの数字で、最初は 0-0-2 と呼びます。先にサーブする側は一人しか打てないからです。ラリーポイント制の大会もあり、私はあまり経験がないので、その場の取り決めを確認します。",
-        "en": "In most rec games only the serving side scores, and play goes to 11, win by 2. Doubles scores are three numbers: our score, their score, and which server you are. Games often start at 0-0-2, because the starting side has only one serve. Some leagues use rally scoring, which I have not played much; go by what your group agrees."
+        "en": "In most rec games only the serving side scores, and play goes to 11, win by 2. Doubles scores are three numbers: our score, their score, and which server you are. Games often start at 0-0-2, because the starting side has only one serve. Some leagues use rally scoring, which I have not played much; go by what your group agrees.",
+        "vi": "Ở phần lớn các trận giải trí, chỉ bên giao bóng mới được ghi điểm, chơi đến 11 và phải hơn 2 điểm. Điểm đánh đôi gồm ba số: điểm bên mình, điểm bên kia, và bạn là người giao thứ mấy. Trận thường bắt đầu ở 0-0-2, vì bên giao đầu tiên chỉ có một lượt giao. Một số giải dùng cách tính điểm rally, mình chưa chơi nhiều; cứ theo cách nhóm bạn thống nhất."
       }
     },
     {
       "id": "lines",
       "image": "/comics/rules/07.jpg",
       "title": {
-        "zh-hant": "壓線界內",
         "zh-cn": "压线界内",
         "ja": "ラインはイン",
-        "en": "Balls on the line"
+        "en": "Balls on the line",
+        "vi": "Bóng chạm vạch"
       },
       "bubble": {
-        "zh-hant": "球壓線，一般算界內。",
         "zh-cn": "球压线，一般算界内。",
         "ja": "ラインに触れた球は、だいたいイン。",
-        "en": "A ball that touches a line is usually in."
+        "en": "A ball that touches a line is usually in.",
+        "vi": "Bóng chạm vạch thường được tính là trong."
       },
       "overlays": [
         {
@@ -250,34 +250,34 @@
           "width": 93.2,
           "height": 4.1,
           "text": {
-            "zh-hant": "例外：發球壓到廚房線，算出錯。",
             "zh-cn": "例外：发球压到厨房线，算出错。",
             "ja": "例外：サーブがキッチンラインに乗るとフォルト。",
-            "en": "Exception: a serve on the kitchen line is a fault."
+            "en": "Exception: a serve on the kitchen line is a fault.",
+            "vi": "Ngoại lệ: giao bóng chạm vạch bếp là lỗi."
           }
         }
       ],
       "caption": {
-        "zh-hant": "球壓線一般算界內。唯一要記住的例外是：發球壓到廚房線，算出錯。",
         "zh-cn": "球压线一般算界内。唯一要记住的例外是：发球压到厨房线，算出错。",
         "ja": "ラインに触れた球は、だいたいインです。覚えておきたい例外はひとつで、サーブがキッチンラインに乗ったときはフォルトです。",
-        "en": "A ball that touches a line is usually in. The exception to remember is a serve that lands on the kitchen line: that is a fault."
+        "en": "A ball that touches a line is usually in. The exception to remember is a serve that lands on the kitchen line: that is a fault.",
+        "vi": "Bóng chạm vạch thường được tính là bóng trong. Ngoại lệ cần nhớ là bóng giao rơi trúng vạch bếp: đó là lỗi."
       }
     },
     {
       "id": "doubles",
       "image": "/comics/rules/08.jpg",
       "title": {
-        "zh-hant": "雙打站位",
         "zh-cn": "双打站位",
         "ja": "ダブルスの位置",
-        "en": "Doubles positioning"
+        "en": "Doubles positioning",
+        "vi": "Vị trí khi đánh đôi"
       },
       "bubble": {
-        "zh-hant": "雙打更常見。開球後站到廚房線後面。",
         "zh-cn": "双打更常见。开球后站到厨房线后面。",
         "ja": "ダブルスが一般的。始まるとキッチンの後ろへ。",
-        "en": "Doubles is usual; then hold the kitchen line."
+        "en": "Doubles is usual; then hold the kitchen line.",
+        "vi": "Thường chơi đánh đôi; khi đó hãy giữ vạch bếp."
       },
       "overlays": [
         {
@@ -295,10 +295,10 @@
           "width": 14,
           "height": 4.6,
           "text": {
-            "zh-hant": "對方",
             "zh-cn": "对方",
             "ja": "相手",
-            "en": "Them"
+            "en": "Them",
+            "vi": "Đối thủ"
           }
         },
         {
@@ -309,10 +309,10 @@
           "width": 14,
           "height": 4.6,
           "text": {
-            "zh-hant": "對方",
             "zh-cn": "对方",
             "ja": "相手",
-            "en": "Them"
+            "en": "Them",
+            "vi": "Đối thủ"
           }
         },
         {
@@ -323,10 +323,10 @@
           "width": 14,
           "height": 4.6,
           "text": {
-            "zh-hant": "搭檔",
             "zh-cn": "搭档",
             "ja": "ペア",
-            "en": "Partner"
+            "en": "Partner",
+            "vi": "Đồng đội"
           }
         },
         {
@@ -337,18 +337,18 @@
           "width": 14,
           "height": 4.6,
           "text": {
-            "zh-hant": "發球",
             "zh-cn": "发球",
             "ja": "サーブ",
-            "en": "Server"
+            "en": "Server",
+            "vi": "Giao"
           }
         }
       ],
       "caption": {
-        "zh-hant": "雙打更常見。開球後，雙方往往會很快站到廚房線後面。右邊的人先發球，得分後兩人交換左右。開局只有一名發球隊員，所以會喊到「2」。細節我仍在用身體記。",
         "zh-cn": "双打更常见。开球后，双方往往会很快站到厨房线后面。右边的人先发球，得分后两人交换左右。开局只有一名发球队员，所以会喊到「2」。细节我仍在用身体记。",
         "ja": "ダブルスが一般的です。ラリーが始まると、お互いキッチンの後ろに詰めることが多いです。右の人からサーブし、得点するたびに左右を交代します。ゲームの最初はサーバーが一人だけで、だから「2」と呼びます。細部はまだ体で覚えている途中です。",
-        "en": "Doubles is the usual format. After the first shots, both teams often move up and stand just behind the kitchen line. The player on the right serves first, and partners switch sides after a point. The starting team has only one serve, which is why you hear “2.” I am still learning this with my feet."
+        "en": "Doubles is the usual format. After the first shots, both teams often move up and stand just behind the kitchen line. The player on the right serves first, and partners switch sides after a point. The starting team has only one serve, which is why you hear “2.” I am still learning this with my feet.",
+        "vi": "Đánh đôi là thể thức phổ biến nhất. Sau mấy cú đầu, cả hai đội thường tiến lên đứng ngay sau vạch bếp. Người đứng bên phải giao trước, ghi điểm xong thì hai người đổi bên. Đội giao đầu tiên chỉ có một lượt giao, nên bạn sẽ nghe đọc số “2”. Mình vẫn đang học điều này bằng đôi chân."
       }
     }
   ]

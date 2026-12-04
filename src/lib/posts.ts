@@ -32,7 +32,7 @@ export async function getTranslations(translationKey: string): Promise<Partial<R
 }
 
 export function formatDate(date: Date, lang: Lang): string {
-  const locale = lang === 'zh-hant' ? 'zh-TW' : lang === 'zh-cn' ? 'zh-CN' : lang === 'ja' ? 'ja-JP' : 'en-US';
+  const locale = lang === 'zh-cn' ? 'zh-CN' : lang === 'ja' ? 'ja-JP' : lang === 'vi' ? 'vi-VN' : 'en-US';
   return new Intl.DateTimeFormat(locale, {
     year: 'numeric',
     month: 'long',

@@ -5,7 +5,6 @@ import TikiPortrait from '../../components/TikiPortrait.astro';
 import { t, langs, type Lang } from '../../i18n/ui';
 import { langPaths, localePath, parseLang, switchLangPath } from '../../i18n/utils';
 import { zhAbout } from '../../i18n/zh';
-import { zhHantAbout } from '../../i18n/zh-hant';
 
 export function getStaticPaths() { return langPaths(); }
 const lang = parseLang(Astro.params.lang);
@@ -13,19 +12,23 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
 const waikikiArt = getWaikikiArt();
 
 const copy = {
-  'zh-hant': zhHantAbout,
   'zh-cn': zhAbout,
   ja: [
-    'ワイキキの、ある午後のことでした。運動着のまま、私は金網の外に立って、人が打つのを見ていました。中は青緑の屋外コートで、うしろにはヤシの木と高いホテルが並び、大きな虹がコートの上空を弧に渡っていました。恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。いまもテニスは愛しています。',
+    'ハワイ旅行中の、ワイキキビーチのそばでの、ある午後のことでした。運動着のまま、私はピックルボールコートの防球ネットの外に立ち、コートの中で生き生きとした若者たちが何組も、ピックルボールを楽しんでいるのを眺めていました。ちょうどそのとき、同じように鮮やかで生き生きとした虹が、空にかかったのです。それ以来、いつ始まったとも知れない想いが、ひたすら深くなっていきました。',
     'まさみです。ふたご座 · INTJ。もし私が母親なら、ピックルボールは二人目の赤ちゃん。テニスが長女で、ピックルボールが次女。あるのは生まれた順番だけで、愛情に優劣はありません。',
     'テニスが教えてくれたことは、今も残っています。ただ、この小さなコートは、かつての大きなスイングをそのまま受け止めてはくれません。パドルは短く、ボールにも自分の意思がある。私はそれを直しながら、静かに書き留めています。',
     'この小さなサイトの名前は、Hello Masami。教科書でも講座でもなく、私の日記です。同じように学び始めている友達にも、開いておきたい場所。よかったら、覗いていってください。',
   ],
   en: [
-    'It was an afternoon in Waikiki. I had on my workout clothes, and I stood outside the chain-link fence watching people play. The courts were teal and open to the air; behind them were palm trees and the high-rise hotels, and a large rainbow was arching over the play. Love begins without notice, and runs as deep as the net — though I still love tennis.',
+    'It was an afternoon beside Waikiki Beach, on a trip to Hawaii. In my workout clothes, I stood outside the fence of a pickleball court, watching several teams of lively young people inside having fun with the game. Just then, a rainbow just as bright and lively appeared overhead. From that moment, a love I could not trace to any beginning grew deeper and deeper.',
     'I\'m Masami, a Gemini · INTJ. If I were a mother, pickleball would be my second baby. Tennis is the firstborn, pickleball the second — there\'s only an order of arrival, never a favorite.',
     'Tennis has not left me. This smaller court simply cannot hold the long, confident strokes I used to trust. The paddle is shorter, the ball has its own ideas, and I write these things down as I go.',
     'This little site is called Hello Masami. It is my diary, not a lesson and not a clinic. If you are learning too, you are welcome to read along. We can take our time.',
+  ],  vi: [
+    'Đó là một buổi chiều bên bãi biển Waikiki, trong chuyến du lịch Hawaii. Mình mặc đồ tập, đứng ngoài lưới chắn của sân pickleball, ngắm mấy nhóm bạn trẻ tràn đầy sức sống đang tận hưởng niềm vui pickleball trong sân. Vừa đúng lúc ấy, một dải cầu vồng cũng rực rỡ và tràn đầy sức sống như thế hiện ra giữa trời. Từ đó, tình chẳng biết bắt đầu từ đâu, chỉ biết mỗi ngày một sâu đậm.',
+    'Mình là Masami, Song Tử · INTJ. Nếu mình là một người mẹ, pickleball sẽ là đứa con thứ hai. Tennis là đứa lớn, pickleball là đứa nhỏ — chỉ có đứa đến trước, đứa đến sau, tình thương thì không thiên vị.',
+    'Những gì tennis dạy mình vẫn còn đó, chỉ là sân nhỏ này không chứa nổi những động tác lớn ngày trước. Vợt ngắn hơn, quả bóng cũng có ý riêng của nó, nên mình vừa sửa vừa ghi lại.',
+    'Trang nhỏ này tên là Hello Masami. Đây là cuốn nhật ký của mình, không phải giáo trình, cũng không phải lớp học. Nếu bạn cũng đang học, cứ ghé đọc cùng. Mình đi chậm thôi, không vội.',
   ],
 };
 ---

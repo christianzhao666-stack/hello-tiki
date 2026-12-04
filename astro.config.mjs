@@ -10,8 +10,8 @@ export default defineConfig({
   outDir: cn ? './dist-cn' : './dist',
   trailingSlash: 'always',
   i18n: {
-    locales: cn ? ['zh-cn'] : ['zh-hant', 'zh-cn', 'ja', 'en'],
-    defaultLocale: cn ? 'zh-cn' : 'zh-hant',
+    locales: cn ? ['zh-cn'] : ['zh-cn', 'ja', 'en', 'vi'],
+    defaultLocale: 'zh-cn',
     routing: {
       prefixDefaultLocale: true,
       redirectToDefaultLocale: true,

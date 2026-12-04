@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the Traditional Chinese (zh-hant) edition from the Simplified source with OpenCC (s2twp).
+"""RETIRED (2026-12-04): the zh-hant edition was replaced by Vietnamese (vi); /zh-hant/* now 301s to /zh-cn/*.
+Kept only for reference. It does nothing unless run with --force, and its output is no longer built.
+
+Generate the Traditional Chinese (zh-hant) edition from the Simplified source with OpenCC (s2twp).
 
 Sources of truth (edit these, then re-run this script):
   src/i18n/zh.ts                 -> src/i18n/zh-hant.ts   (section above the 'zh-cn only' marker)
@@ -11,6 +14,9 @@ Run:    python3 tools/make_zh_hant.py
 Hand-tuned Traditional wording lives in HANT_OVERRIDES below (applied after conversion).
 """
 import json, re, sys
+if __name__ == '__main__' and '--force' not in sys.argv:
+    print('make_zh_hant.py is retired (zh-hant was replaced by vi). Nothing done.')
+    sys.exit(0)
 from pathlib import Path
 from opencc import OpenCC
 

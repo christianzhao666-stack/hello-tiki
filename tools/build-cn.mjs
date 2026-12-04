@@ -4,7 +4,7 @@
 //   npm run build:cn                       -> ./dist-cn  (site URL: https://cn.example.com)
 //   SITE_URL=https://example.cn npm run build:cn
 //
-// 1. astro build with CN_STANDALONE=1 (only zh-cn pages, no ja/en/zh-hant, no language switcher, Bilibili instead of YouTube)
+// 1. astro build with CN_STANDALONE=1 (only zh-cn pages, no ja/en/vi, no language switcher, Bilibili instead of YouTube)
 // 2. flatten dist-cn/zh-cn/* to the site root and rewrite every /zh-cn/ URL to /
 // 3. write a _redirects so old /zh-cn/... links keep working if the files are served from Cloudflare Pages
 import { spawnSync } from 'node:child_process';

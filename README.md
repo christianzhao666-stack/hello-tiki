@@ -1,6 +1,6 @@
 # Hello Masami
 
-Masami 的独立个人博客：匹克球爱好者笔记，中文、日文、英文三个完整版本。
+Masami 的独立个人博客：匹克球爱好者笔记，简体中文、日文、英文、越南语四个完整版本。
 
 生产地址：https://hellomasami.com  
 代码仓库仍为 `christianzhao666-stack/hello-tiki`。
@@ -12,7 +12,7 @@ npm install
 npm run dev
 ```
 
-打开 http://localhost:4321/ 会跳到 `/zh-hant/`。
+打开 http://localhost:4321/ 会跳到 `/zh-cn/`。
 
 ```bash
 npm run build
@@ -23,8 +23,8 @@ Cloudflare Pages 项目名：`hellomasami`。构建命令：`npm run build`，�
 
 ## 语言与内容
 
-- 地址前缀：`/zh-hant/`、`/zh-cn/`、`/ja/`、`/en/`
-- 日志在 `src/content/journal/{zh-hant,zh-cn,ja,en}/`，用同一个 `translationKey` 和英文 `slug` 对应
+- 地址前缀：`/zh-cn/`、`/ja/`、`/en/`、`/vi/`
+- 日志在 `src/content/journal/{zh-cn,ja,en,vi}/`，用同一个 `translationKey` 和英文 `slug` 对应
 - 规则漫画文案：`src/data/rules-comic.json`
 - 网球转匹克漫画文案：`src/data/tennis-comic.json`
 - 界面文案：`src/i18n/ui.ts`
@@ -38,13 +38,11 @@ Cloudflare Pages 项目名：`hellomasami`。构建命令：`npm run build`，�
 
 | Path | Edition | Notes |
 | --- | --- | --- |
-| `/zh-hant/` | 繁體中文 (default) | Generated from the Simplified source with OpenCC `s2twp` (`python tools/make_zh_hant.py`, needs `opencc-python-reimplemented`). Videos are YouTube. |
-| `/zh-cn/` | 简体中文 | Source of truth for Chinese copy (`src/i18n/zh.ts`, `src/content/journal/zh-cn/`, `zh-cn` keys in `src/data/*.json`). Videos are Bilibili (`bilibili` field in `src/data/videos.json`); no Google-hosted assets. |
-| `/ja/`, `/en/` | 日本語, English | Unchanged. |
+| `/zh-cn/` | 简体中文 (default) | Source of truth for Chinese copy (`src/i18n/zh.ts`, `src/content/journal/zh-cn/`, `zh-cn` keys in `src/data/*.json`). Videos are Bilibili (`bilibili` field in `src/data/videos.json`); no Google-hosted assets. |
+| `/ja/`, `/en/` | 日本語, English | Videos are YouTube. |
+| `/vi/` | Tiếng Việt | Hand-written translation (`vi` keys in `src/i18n/ui.ts` and `src/data/*.json`, `src/content/journal/vi/`). Videos are YouTube. Fonts: Nunito + Baloo 2 (Vietnamese subsets). |
 
-`/zh/*` (the old Simplified URLs) 301-redirects to `/zh-hant/*` via `public/_redirects`.
-
-Edit Simplified text first, then re-run `tools/make_zh_hant.py` to refresh Traditional.
+The Traditional Chinese edition (`/zh-hant/`) was retired on 2026-12-04 and replaced by Vietnamese. `/zh-hant/*` and the older `/zh/*` 301-redirect to `/zh-cn/*`, and `/` goes to `/zh-cn/` (`public/_redirects`). `tools/make_zh_hant.py` is kept for reference only and does nothing unless run with `--force`.
 
 ### Standalone mainland-China build
 

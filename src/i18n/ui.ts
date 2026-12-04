@@ -1,43 +1,41 @@
 import { zhUi, zhCategoryLabels, zhCnUiOverrides } from './zh';
-import { zhHantUi, zhHantCategoryLabels } from './zh-hant';
 
-// Editions: Traditional Chinese (default), Simplified Chinese, Japanese, English.
+// Editions: Simplified Chinese (default), Japanese, English, Vietnamese.
 // CN_STANDALONE=1 builds only the Simplified edition (see tools/build-cn.mjs).
 export const CN_STANDALONE = process.env.CN_STANDALONE === '1';
-export const allLangs = ['zh-hant', 'zh-cn', 'ja', 'en'] as const;
+export const allLangs = ['zh-cn', 'ja', 'en', 'vi'] as const;
 export type Lang = (typeof allLangs)[number];
 export const langs: readonly Lang[] = CN_STANDALONE ? ['zh-cn'] : allLangs;
 
 export const langNames: Record<Lang, string> = {
-  'zh-hant': '繁體中文',
   'zh-cn': '简体中文',
   ja: '日本語',
   en: 'English',
+  vi: 'Tiếng Việt',
 };
 
 // BCP 47 tags for <html lang>, hreflang, and RSS <language>.
 export const langLocale: Record<Lang, string> = {
-  'zh-hant': 'zh-Hant',
   'zh-cn': 'zh-Hans',
   ja: 'ja',
   en: 'en',
+  vi: 'vi',
 };
 
 export const ogLocale: Record<Lang, string> = {
-  'zh-hant': 'zh_TW',
   'zh-cn': 'zh_CN',
   ja: 'ja',
   en: 'en',
+  vi: 'vi_VN',
 };
 
-export const defaultLang: Lang = CN_STANDALONE ? 'zh-cn' : 'zh-hant';
+export const defaultLang: Lang = 'zh-cn';
 
 export function isLang(value: string | undefined): value is Lang {
   return (allLangs as readonly string[]).includes(value ?? '');
 }
 
 const ui = {
-  'zh-hant': zhHantUi,
   'zh-cn': { ...zhUi, ...zhCnUiOverrides },
   ja: {
     siteName: 'Hello Masami',
@@ -74,7 +72,7 @@ const ui = {
     placeholderLabel: 'まさみ',
     comicPlaceholder: '漫画',
     journalTitle: '日記',
-    journalLead: 'プレーのこと、学び、日常をここに書いていきます。三つの言語でそろえて更新します。',
+    journalLead: 'プレーのこと、学び、日常をここに書いていきます。各言語版をそろえて更新します。',
     categoryLabel: 'カテゴリー',
     postedOn: '公開日',
     related: '関連ページ',
@@ -124,7 +122,7 @@ const ui = {
     allCategories: 'すべてのカテゴリー',
     homeHero: 'ワイキキの午後、私はフェンスの外に立って人が打つのを見ていて、大きな虹が青緑のコートの上空を弧に渡っていました。',
     homeVerse: '恋はいつ始まったのか分からないまま、ネットの向こうへ深く落ちていきました。',
-    homeLead: '私もテニスの愛好者です。二つの好きなものを同時に持てるのは、まるで二人の子どもを持つ母親のようで、テニスが上の子、ピックルボールが下の子。母親が上の子と下の子に注ぐ愛に偏りはなく、あるのはただ、生まれた順番だけです。私はテニスを愛し続けながら、この小さな場所で、同じようにテニスを愛し、私と同じくピックルボールに深い興味を持った皆さんと連れ立って歩き、互いの上達の道を分かち合いたいのです。',
+    homeLead: '私もテニスの愛好者です。二つの好きなものを同時に持つのは、まるで二人の子どもを持つ母親のようで、テニスが上の子、ピックルボールが下の子。母親が上の子と下の子に注ぐ愛に偏りはなく、あるのはただ、生まれた順番だけです。私はテニスを続けながら、この小さな場所で、同じようにテニスを愛し、私と同じくピックルボールに深い興味を持った皆さんと連れ立って歩き、互いの上達の道を分かち合いたいのです。',
   },
   en: {
     siteName: 'Hello Masami',
@@ -161,7 +159,7 @@ const ui = {
     placeholderLabel: 'Masami',
     comicPlaceholder: 'Comic',
     journalTitle: 'Journal',
-    journalLead: 'Notes on playing, learning, and ordinary days. Posts go up in all three languages together.',
+    journalLead: 'Notes on playing, learning, and ordinary days. Posts go up in every language together.',
     categoryLabel: 'Category',
     postedOn: 'Published',
     related: 'Related',
@@ -211,7 +209,94 @@ const ui = {
     allCategories: 'All categories',
     homeHero: 'One afternoon in Waikiki, I stood outside the fence and watched a rainbow arch over the teal courts.',
     homeVerse: 'Love begins without notice, and runs as deep as the net.',
-    homeLead: 'I am a tennis lover too, and having two loves at once feels as if I were a mother of two babies: tennis is the first child, pickleball the second. A mother\'s love for the first and the second plays no favorites; there is only an order of arrival. While I go on loving tennis, I also hope, in this little space, to walk alongside those of you who love tennis as well and, like me, have taken a deep interest in pickleball — and to share with one another the path of getting better.',
+    homeLead: 'I am a tennis lover too, and having two loves at once feels as if I were a mother of two babies: tennis is the first child, pickleball the second. A mother\'s love for the first and the second plays no favorites; there is only an order of arrival. While I keep up with tennis, I also hope, in this little space, to walk alongside those of you who love tennis as well and, like me, have taken a deep interest in pickleball — and to share with one another the path of getting better.',
+  },
+  vi: {
+    siteName: 'Hello Masami',
+    tagline: 'Nhật ký lên tay nho nhỏ của một người mê pickleball',
+    author: 'Masami',
+    navHome: 'Trang chủ',
+    navJournal: 'Nhật ký',
+    navIntro: 'Nhập môn',
+    navRules: 'Truyện tranh luật chơi',
+    navTennis: 'Từ tennis sang pickleball',
+    navVideos: 'Video',
+    navAbout: 'Giới thiệu',
+    navContact: 'Liên hệ & theo dõi',
+    langLabel: 'Ngôn ngữ',
+    latestPosts: 'Bài mới nhất',
+    allPosts: 'Tất cả bài viết',
+    readMore: 'Đọc tiếp',
+    featuredVideo: 'Video tuần này',
+    introTeaserTitle: 'Pickleball là gì?',
+    introTeaserBody: 'Một sân nhỏ, một quả bóng nhựa có lỗ, và một vạch ai cũng gọi là “bếp”. Mình chuyển từ tennis sang, vừa chơi vừa học, và ghi lại những gì học được ở đây.',
+    introLink: 'Đọc phần nhập môn',
+    rulesLink: 'Xem truyện tranh luật chơi',
+    tennisTeaserTitle: 'Từ tennis sang pickleball',
+    tennisTeaserBody: 'Có thói quen tennis rất có ích, cũng có thói quen gây rắc rối trước vạch bếp. Mình vẽ tám cặp đối chiếu thường gặp thành truyện tranh.',
+    tennisLink: 'Xem truyện tranh đối chiếu',
+    aboutTeaserTitle: 'Mình là Masami',
+    aboutTeaserBody: 'Song Tử · INTJ. Tình chẳng biết bắt đầu từ đâu, chỉ biết đã sa “lưới” thật sâu, dù mình vẫn yêu tennis. Cuốn nhật ký này dành cho những người bạn cũng đang học.',
+    aboutLink: 'Về Hello Masami',
+    subscribeTitle: 'Nhận bài mới',
+    subscribeBody: 'Phần đăng ký nhận email chưa có máy chủ. Bạn có thể theo dõi qua RSS trước, hoặc để lại email ở trang liên hệ, khi nào sẵn sàng mình sẽ mở.',
+    subscribeCta: 'Đến trang liên hệ',
+    rss: 'RSS',
+    footerNote: 'Hello Masami là trang cá nhân hoàn toàn độc lập, không dựa vào mạng xã hội.',
+    placeholderLabel: 'Masami',
+    comicPlaceholder: 'Truyện tranh',
+    journalTitle: 'Nhật ký',
+    journalLead: 'Mình ghi lại chuyện ra sân, chuyện học và những ngày bình thường ở đây. Các phiên bản ngôn ngữ được cập nhật cùng lúc.',
+    categoryLabel: 'Chuyên mục',
+    postedOn: 'Đăng ngày',
+    related: 'Liên quan',
+    translationMissing: 'Bài này chưa có bản dịch sang ngôn ngữ này. Bạn có thể đọc trước bằng ngôn ngữ khác bên dưới.',
+    aboutTitle: 'Về Hello Masami',
+    introTitle: 'Nhập môn pickleball',
+    rulesTitle: 'Truyện tranh luật chơi',
+    tennisTitle: 'Từ tennis sang pickleball',
+    videosTitle: 'Video',
+    contactTitle: 'Liên hệ & theo dõi',
+    subscribeTitlePage: 'Theo dõi',
+    videosLead: 'Trước mắt, đây là kệ video highlight trận đấu từ các kênh chính thức và những clip kỹ thuật ngắn, không clip nào dài quá năm phút. Trình phát chỉ tải khi bạn bấm play. Video do mình tự quay sẽ có sau.',
+    curatedNote: 'Video tuyển chọn, không phải mình quay.',
+    journalVideo: 'Video cho bài này',
+    watchOnYouTube: 'Xem trên YouTube',
+    watchOnBilibili: 'Xem trên Bilibili',
+    ownVideosSoon: 'Video của mình sẽ được cập nhật sau.',
+    highlightsTitle: 'Highlight các trận đấu',
+    highlightsLead: 'Có những điểm mình xem đi xem lại: không phải để thần tượng, mà để tự xác nhận rằng — hóa ra bóng còn có thể đi như thế.',
+    highlightsMore: 'Xem thêm highlight trên các kênh chính thức:',
+    tipsTitle: 'Mẹo luyện tập',
+    tipsLead: 'Trước vạch bếp, điều mình cần không phải là vung mạnh hơn, mà là một bài học ngắn tháo rời động tác ra rồi nhẹ nhàng đặt lại vào tay mình.',
+    tipsMore: 'Xem thêm clip kỹ thuật trên kênh USA Pickleball.',
+    captionsHint: 'Nếu không có phụ đề tiếng Việt, hãy bấm Cài đặt → Phụ đề → Tự động dịch → Tiếng Việt.',
+    waikikiArtAlt: 'Một buổi chiều ở Waikiki: cầu vồng vắt ngang qua những sân pickleball màu xanh ngọc',
+    waikikiArtCaption: 'Buổi chiều ấy ở Waikiki',
+    introVideosTitle: 'Bắt đầu',
+    contactLead: 'Nếu bạn muốn chào mình một tiếng, hoặc muốn được báo khi phần đăng ký email sẵn sàng, hãy dùng biểu mẫu bên dưới. Hiện biểu mẫu chỉ hiện thông báo trên trang, chưa có máy chủ.',
+    formName: 'Tên',
+    formEmail: 'Email',
+    formMessage: 'Lời nhắn (không bắt buộc)',
+    formSubmit: 'Lưu (bản thử)',
+    formThanks: 'Cảm ơn bạn. Phần đăng ký chưa được kết nối nên nội dung này chưa được gửi đi. Trong lúc chờ, bạn có thể theo dõi bài mới qua RSS.',
+    formHint: 'Đây là biểu mẫu tạm, không gửi lên máy chủ.',
+    contactEmail: 'Email liên hệ công khai sẽ được đăng khi sẵn sàng.',
+    notFound: 'Không tìm thấy trang này.',
+    backHome: 'Về trang chủ',
+    emptyCategory: 'Chuyên mục này chưa có bài nào.',
+    viewCategory: 'Xem chuyên mục',
+    nextRule: 'Tiếp theo',
+    comicSeriesNote: 'Đây là bộ truyện tranh luật chơi tám khung do mình tự làm. Chữ trong khung đổi theo ngôn ngữ bạn chọn, phần giải thích đầy đủ nằm dưới mỗi khung.',
+    tennisComicNote: 'Bộ truyện tranh đối chiếu tám khung: một bên là thói quen tennis, một bên là cách đánh pickleball mình đang tập. Chữ trong khung đổi theo ngôn ngữ bạn chọn.',
+    seePost: 'Đọc bài liên quan',
+    habitMarkTennis: 'Thói quen tennis',
+    habitMarkPickle: 'Cách đánh pickleball',
+    factsNote: 'Phần luật dựa theo cách chơi giải trí phổ biến. Giải đấu chính thức và các hiệp hội địa phương có thể khác. Chỗ nào chưa chắc, mình sẽ ghi chú trong bài.',
+    allCategories: 'Tất cả chuyên mục',
+    homeHero: 'Một buổi chiều trên bãi biển Waikiki ở Hawaii, mình đứng ngoài sân pickleball xem mọi người chơi, một dải cầu vồng đôi mờ ảo vắt ngang bầu trời. Từ buổi chiều ấy, mình đã phải lòng pickleball.',
+    homeVerse: 'Tình chẳng biết bắt đầu từ đâu, chỉ biết đã sa “lưới” thật sâu.',
+    homeLead: 'Mình cũng là người mê tennis. Cùng lúc có hai niềm đam mê, mình thấy như một người mẹ có hai đứa con: tennis là đứa lớn, pickleball là đứa nhỏ. Tình thương của mẹ dành cho đứa lớn và đứa nhỏ không hề thiên vị, chỉ có đứa đến trước, đứa đến sau. Mình vẫn kiên trì với tennis, đồng thời muốn ở góc nhỏ này được đồng hành cùng các bạn — những người cũng yêu tennis và, giống mình, đã say mê pickleball — để cùng nhau chia sẻ hành trình lên tay của mỗi người.',
   },
 } as const;
 
@@ -225,7 +310,6 @@ export const categories = ['diary', 'tennis-to-pb', 'rules', 'on-court', 'video-
 export type Category = (typeof categories)[number];
 
 export const categoryLabels: Record<Lang, Record<Category, string>> = {
-  'zh-hant': zhHantCategoryLabels,
   'zh-cn': zhCategoryLabels,
   ja: {
     diary: '日常日記',
@@ -240,5 +324,12 @@ export const categoryLabels: Record<Lang, Record<Category, string>> = {
     rules: 'Rules and intro',
     'on-court': 'On-court notes',
     'video-notes': 'Video notes',
+  },
+  vi: {
+    diary: 'Nhật ký',
+    'tennis-to-pb': 'Từ tennis sang pickleball',
+    rules: 'Luật và nhập môn',
+    'on-court': 'Ghi chép trên sân',
+    'video-notes': 'Ghi chép video',
   },
 };

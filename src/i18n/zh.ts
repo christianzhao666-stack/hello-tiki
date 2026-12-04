@@ -1,5 +1,4 @@
 // Simplified Chinese base copy (the source of truth for both Chinese editions).
-// src/i18n/zh-hant.ts is GENERATED from the section above the marker line by tools/make_zh_hant.py (OpenCC s2twp). Do not hand-edit it.
 
 export const zhUi = {
   siteName: 'Hello Masami',
@@ -36,7 +35,7 @@ export const zhUi = {
   placeholderLabel: 'Masami',
   comicPlaceholder: '漫画',
   journalTitle: '日志',
-  journalLead: '我把打球、学习和日常记在这里。三语版本会一起更新。',
+  journalLead: '我把打球、学习和日常记在这里。各语言版本会一起更新。',
   categoryLabel: '分类',
   postedOn: '发布于',
   related: '相关页面',
@@ -86,7 +85,7 @@ export const zhUi = {
   allCategories: '全部分类',
   homeHero: '夏威夷威基基沙滩的一个下午，我站在匹克球场外看别人打球，一道若隐若现的双彩虹横空跨过。从那个下午起，我爱上了匹克球。',
   homeVerse: '情不知所起，一“网”而深。',
-  homeLead: '我也是个网球热爱者，可同时拥有两个爱好，仿佛自己是一个有两个宝宝的母亲：网球是老大，匹克球是老二。一个母亲对老大老二的爱没有偏倚，只有先来后到。我一边爱着网球，一边想在这个小空间里，和同样也热爱网球、像我一样对匹克球产生了浓厚兴趣的你们结伴而行，共同分享彼此的涨球之路。',
+  homeLead: '我也是个网球热爱者，同时拥有两个爱好，仿佛自己是一个有两个宝宝的母亲：网球是老大，匹克球是老二。一个母亲对老大老二的爱没有偏倚，只有先来后到。我一边依旧坚持着网球，一边想在这个小空间里，和同样也热爱网球、像我一样对匹克球产生了浓厚兴趣的你们结伴而行，共同分享彼此的涨球之路。',
 } as const;
 
 export const zhCategoryLabels = {
@@ -98,7 +97,7 @@ export const zhCategoryLabels = {
 };
 
 export const zhAbout: string[] = [
-  '那是威基基的一个下午。我穿着运动服，站在铁丝网外面看人打球。网里是青色的室外球场，后面有棕榈树和高楼，一道很大的彩虹正从场地上空弯过去。情不知所起，一网而深，虽然我依然爱网球。',
+  '那是夏威夷旅行时威基基沙滩旁的一个下午。我穿着运动服，站在匹克球场护网外面看场内的几队极具活力的年轻人享受着匹克球的乐趣。刚巧一道同样鲜明有活力的彩虹当空而现。自此，情不知所起，一往而深。',
   '我是 Masami，双子座 · INTJ。如果我是个母亲，匹克球就是我的二胎宝宝。网球是老大，匹克球是老二，只有先来后到，爱没有偏重。',
   '网球教给我的东西还在，只是这片小场地，容不下以前那些大动作。拍子短了，球也有自己的想法，我便一面改，一面把这些记下来。',
   '这个小站叫 Hello Masami。它是我的日记本，不是教材，也不是教练课。若你也在学，欢迎过来翻一翻。我们可以走得不急。',

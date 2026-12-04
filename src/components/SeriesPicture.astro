@@ -1,0 +1,9 @@
+---
+// webp with a jpg fallback. Source art is 16:10.
+interface Props { webp: string; jpg: string; fallback: string; sizes: string; alt?: string; class?: string; eager?: boolean }
+const { webp, jpg, fallback, sizes, alt = '', class: cls, eager = false } = Astro.props;
+---
+<picture class={cls}>
+  <source type="image/webp" srcset={webp} sizes={sizes} />
+  <img src={fallback} srcset={jpg} sizes={sizes} width="1920" height="1200" alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} />
+</picture>

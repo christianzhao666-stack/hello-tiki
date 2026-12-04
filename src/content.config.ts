@@ -27,6 +27,7 @@ const journal = defineCollection({
         }),
       )
       .optional(),
+    comic: z.enum(['tennis']).optional(),
     video: z
       .object({
         youtube: z.string(),

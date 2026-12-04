@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { langs } from '../i18n/ui';
 import { localePath } from '../i18n/utils';
 import { getPosts, getUsedCategories } from '../lib/posts';
+import { SERIES_BASE, getSeries } from '../lib/series';
 
 const staticPages = [
   '',
@@ -19,6 +20,9 @@ export const GET: APIRoute = async ({ site }) => {
   for (const lang of langs) {
     for (const page of staticPages) {
       urls.push(new URL(localePath(lang, page), origin).href);
+    }
+    for (const ch of getSeries(lang).chapters) {
+      urls.push(new URL(localePath(lang, `${SERIES_BASE}/${ch.slug}`), origin).href);
     }
     const posts = await getPosts(lang);
     for (const category of await getUsedCategories(lang)) {

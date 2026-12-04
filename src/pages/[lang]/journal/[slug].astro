@@ -6,6 +6,8 @@ import { localePath, parseLang, switchLangPath } from '../../../i18n/utils';
 import { formatDate, getPost, getTranslations } from '../../../lib/posts';
 import { injectJournalFigures } from '../../../lib/journal-figures';
 import JournalVideo from '../../../components/JournalVideo.astro';
+import ComicSeries from '../../../components/ComicSeries.astro';
+import tennisComic from '../../../data/tennis-comic.json';
 
 export async function getStaticPaths() {
   const posts = await getCollection('journal', ({ data }) => data.status === 'published');
@@ -42,6 +44,13 @@ const bodyHtml = post.rendered?.html
     </p>
     <h1>{post.data.title}</h1>
     {bodyHtml !== null ? <div class="journal-body" set:html={bodyHtml} /> : <Content />}
+    {post.data.comic === 'tennis' && (
+      <>
+        <p class="callout">{t(lang, 'tennisComicNote')}</p>
+        <ComicSeries lang={lang} panels={tennisComic.panels} mode="tennis" />
+        <p class="tiny">{t(lang, 'factsNote')}</p>
+      </>
+    )}
     {post.data.video && (
       <JournalVideo lang={lang} youtube={post.data.video.youtube} bilibili={post.data.video.bilibili} />
     )}

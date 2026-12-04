@@ -11,13 +11,17 @@ interface Props {
   paths: Record<Lang, string>;
   current?: string;
   exactTitle?: boolean;
+  og?: { src: string; width: number; height: number; alt?: string };
 }
-const { lang, title, description = t(lang, 'tagline'), paths, current, exactTitle = false } = Astro.props;
+const { lang, title, description = t(lang, 'tagline'), paths, current, exactTitle = false, og } = Astro.props;
 const siteName = t(lang, 'siteName');
 const pageTitle = exactTitle || title === siteName || title.includes(siteName) ? title : `${title} · ${siteName}`;
 const siteOrigin = Astro.site?.origin ?? 'https://hellomasami.com';
 const canonical = new URL(Astro.url.pathname, siteOrigin).href;
-const ogImage = new URL('/images/tiki/tiki-full-960.jpg', siteOrigin).href;
+const ogImage = new URL(og?.src ?? '/images/tiki/tiki-full-960.jpg', siteOrigin).href;
+const ogWidth = og?.width ?? 960;
+const ogHeight = og?.height ?? 1280;
+const ogAlt = og?.alt ?? t(lang, 'placeholderLabel');
 const abs = (path: string) => new URL(path, siteOrigin).href;
 
 // Google Fonts for every edition except zh-cn, which is self-hosted (public/fonts) and mainland-friendly.
@@ -64,9 +68,9 @@ const fontHref = lang === 'zh-cn' ? undefined : (googleFonts[lang] ?? googleFont
     ))}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="960" />
-    <meta property="og:image:height" content="1280" />
-    <meta property="og:image:alt" content={t(lang, 'placeholderLabel')} />
+    <meta property="og:image:width" content={String(ogWidth)} />
+    <meta property="og:image:height" content={String(ogHeight)} />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />

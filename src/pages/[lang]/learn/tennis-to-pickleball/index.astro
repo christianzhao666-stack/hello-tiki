@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SeriesPicture from '../../../../components/SeriesPicture.astro';
+import { langs, type Lang } from '../../../../i18n/ui';
+import { langPaths, localePath, parseLang, switchLangPath } from '../../../../i18n/utils';
+import { SERIES_BASE, SERIES_IMG, chapterSrcset, getSeries, heroSrcset } from '../../../../lib/series';
+
+export function getStaticPaths() { return langPaths(); }
+const lang = parseLang(Astro.params.lang);
+const series = getSeries(lang);
+const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/${SERIES_BASE}/`)])) as Record<Lang, string>;
+const og = { src: `${SERIES_IMG}/og-${lang}.jpg`, width: 1200, height: 630, alt: series.title };
+---
+<BaseLayout lang={lang} title={series.title} description={series.motto} paths={paths} current="tennis" og={og}>
+  <section class="series-index">
+    <SeriesPicture class="series-hero" eager webp={heroSrcset(lang, 'webp')} jpg={heroSrcset(lang, 'jpg')} fallback={`${SERIES_IMG}/hero-${lang}-1280.jpg`} sizes="(min-width: 1112px) 1080px, calc(100vw - 2rem)" alt={series.title} />
+    <h1>{series.title}</h1>
+    <p class="series-motto">{series.motto}</p>
+    <h2>{series.fiveHeading}</h2>
+    <div class="series-five"><ol>{series.five.map((item) => <li>{item}</li>)}</ol></div>
+    <h2>{series.tocHeading}</h2>
+    <div class="series-grid">
+      {series.chapters.map((ch) => {
+        const id = String(ch.n).padStart(2, '0');
+        return (
+          <a class="series-card" href={localePath(lang, `${SERIES_BASE}/${ch.slug}`)}>
+            <SeriesPicture class="series-thumb" webp={chapterSrcset(ch.n, 'webp', [480, 800])} jpg={chapterSrcset(ch.n, 'jpg', [480, 800])} fallback={`${SERIES_IMG}/ch${id}-480.jpg`} sizes="(min-width: 900px) 340px, (min-width: 600px) 45vw, 92vw" />
+            <div class="series-card-body">
+              <picture class="series-icon">
+                <source type="image/webp" srcset={`${SERIES_IMG}/icon-ch${id}.webp`} />
+                <img src={`${SERIES_IMG}/icon-ch${id}.png`} width="56" height="56" alt="" loading="lazy" decoding="async" />
+              </picture>
+              <div>
+                <span class="series-pill">{ch.pill}</span>
+                <h3>{ch.title}</h3>
+                <p>{ch.oneLiner}</p>
+              </div>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

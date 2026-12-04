@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SeriesPicture from '../../../../components/SeriesPicture.astro';
+import YouTubeEmbed from '../../../../components/YouTubeEmbed.astro';
+import BilibiliEmbed from '../../../../components/BilibiliEmbed.astro';
+import { langs, t, type Lang } from '../../../../i18n/ui';
+import { langPaths, localePath, parseLang, switchLangPath } from '../../../../i18n/utils';
+import { SERIES_BASE, SERIES_IMG, chapterSrcset, getChapterVideos, getSeries } from '../../../../lib/series';
+
+export function getStaticPaths() {
+  return langPaths().flatMap(({ params }) =>
+    getSeries(parseLang(params.lang)).chapters.map((ch) => ({ params: { lang: params.lang, chapter: ch.slug } })),
+  );
+}
+const lang = parseLang(Astro.params.lang);
+const series = getSeries(lang);
+const index = series.chapters.findIndex((ch) => ch.slug === Astro.params.chapter);
+const ch = series.chapters[index];
+const prev = series.chapters[index - 1];
+const next = series.chapters[index + 1];
+const videos = getChapterVideos(lang, ch.n);
+const id = String(ch.n).padStart(2, '0');
+const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang, item, `/${lang}/${SERIES_BASE}/${ch.slug}/`)])) as Record<Lang, string>;
+---
+<BaseLayout lang={lang} title={ch.shortTitle} description={ch.lead} paths={paths} current="tennis">
+  <div class="series-chapter">
+    <p class="series-crumb"><a href={localePath(lang, SERIES_BASE)}>{series.title}</a></p>
+    <SeriesPicture class="series-hero" eager webp={chapterSrcset(ch.n, 'webp', [800, 1280, 1920])} jpg={chapterSrcset(ch.n, 'jpg', [800, 1280, 1920])} fallback={`${SERIES_IMG}/ch${id}-1280.jpg`} sizes="(min-width: 1112px) 1080px, calc(100vw - 2rem)" />
+    <article class="series-article">
+      <h1>{ch.h1}</h1>
+      <div class="series-body" set:html={ch.beforeVideosHtml} />
+      {videos.length > 0 && (
+        <section class="series-videos">
+          <h2>{ch.videosHeading}</h2>
+          {videos.map((v) =>
+            v.kind === 'youtube'
+              ? <YouTubeEmbed id={v.id} title={v.title} lang={lang} channel={v.channel} duration={v.duration} note={v.reason} />
+              : <BilibiliEmbed bvid={v.bvid} title={v.title} channel={v.channel} duration={v.duration} note={v.reason} />,
+          )}
+        </section>
+      )}
+      <div class="series-body" set:html={ch.afterVideosHtml} />
+    </article>
+    <nav class="series-pager">
+      {prev ? <a class="series-prev" href={localePath(lang, `${SERIES_BASE}/${prev.slug}`)}><span>← {t(lang, 'seriesPrev')}</span><strong>{prev.title}</strong></a> : <span />}
+      <a class="series-back" href={localePath(lang, SERIES_BASE)}>{t(lang, 'seriesBack')}</a>
+      {next ? <a class="series-next" href={localePath(lang, `${SERIES_BASE}/${next.slug}`)}><span>{t(lang, 'seriesNext')} →</span><strong>{next.title}</strong></a> : <span />}
+    </nav>
+  </div>
+</BaseLayout>

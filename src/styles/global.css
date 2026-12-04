@@ -339,3 +339,40 @@ form.contact-form textarea { min-height: 15rem; line-height: 1.6; }
 
 .journal-video { margin-top: 2.2rem; }
 .journal-video h2 { margin-bottom: 0.7rem; }
+
+/* 网球 VS 匹克球 series */
+.series-hero img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow, 0 10px 24px #3a2f2a14); }
+.series-hero { display: block; margin: 1.6rem 0 0.6rem; }
+.series-index h1 { margin: 1.2rem 0 0.3rem; }
+.series-motto { color: var(--coral-deep, #c91e64); font-weight: 700; margin: 0 0 1.6rem; }
+.series-five { background: var(--white, #fff); border-radius: var(--radius); padding: 0.9rem 1.5rem; box-shadow: var(--shadow, 0 10px 24px #3a2f2a14); max-width: 52rem; }
+.series-five li { margin: 0.35rem 0; }
+.series-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.1rem; margin: 1.2rem 0 3rem; }
+.series-card { display: block; background: var(--white, #fff); border-radius: var(--radius); box-shadow: var(--shadow, 0 10px 24px #3a2f2a14); overflow: hidden; color: inherit; text-decoration: none; transition: transform 0.15s ease; }
+.series-card:hover, .series-card:focus-visible { transform: translateY(-3px); }
+.series-thumb img { width: 100%; height: auto; }
+.series-card-body { display: flex; gap: 0.75rem; padding: 0.8rem 1rem 1rem; }
+.series-icon img { width: 56px; height: 56px; flex: 0 0 56px; }
+.series-card h3 { font-size: 1rem; margin: 0.25rem 0; line-height: 1.4; }
+.series-card p { font-size: 0.85rem; margin: 0; color: var(--ink-soft); }
+.series-pill { display: inline-block; background: var(--coral, #e8327a); color: #fff; border-radius: 999px; padding: 0 0.65rem; font-size: 0.75rem; font-weight: 700; }
+.series-crumb { margin: 1.2rem 0 0; font-size: 0.9rem; }
+.series-chapter .series-hero { margin-top: 0.6rem; }
+.series-article { max-width: 46rem; margin: 0 auto; }
+.series-article h1 { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.35; }
+.series-body table { border-collapse: collapse; width: 100%; font-size: 0.9rem; background: var(--white, #fff); margin: 1rem 0; display: block; overflow-x: auto; }
+.series-body th, .series-body td { border: 1px solid var(--line, #ead9c4); padding: 0.4rem 0.6rem; vertical-align: top; text-align: left; }
+.series-body th { background: var(--mint, #c9ebd4); }
+.series-body blockquote { border-left: 6px solid var(--coral, #e8327a); margin: 0.8rem 0; padding: 0.2rem 1rem; background: var(--white, #fff); border-radius: 0 16px 16px 0; }
+.series-videos .yt-block { margin: 1rem 0 1.4rem; }
+.series-pager { display: grid; grid-template-columns: 1fr auto 1fr; gap: 1rem; align-items: center; max-width: 46rem; margin: 2.4rem auto 3rem; }
+.series-pager a { text-decoration: none; }
+.series-prev, .series-next { display: grid; gap: 0.2rem; background: var(--white, #fff); border-radius: 16px; padding: 0.7rem 0.9rem; box-shadow: var(--shadow, 0 10px 24px #3a2f2a14); color: inherit; }
+.series-next { text-align: right; }
+.series-prev span, .series-next span { font-size: 0.8rem; color: var(--coral-deep, #c91e64); font-weight: 700; }
+.series-prev strong, .series-next strong { font-size: 0.9rem; line-height: 1.4; }
+.series-back { font-weight: 700; }
+@media (max-width: 700px) {
+  .series-pager { grid-template-columns: 1fr; }
+  .series-back { text-align: center; order: 3; }
+}

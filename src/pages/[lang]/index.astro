@@ -29,11 +29,6 @@ const captionsHint = t(lang, 'captionsHint') || undefined;
       <p class="home-intro">{t(lang, 'homeHero').split('\n').map((line, n) => <>{n > 0 && <br />}{line}</>)}</p>
       <p class="home-verse">{t(lang, 'homeVerse')}</p>
       <p class="home-lead">{t(lang, 'homeLead')}</p>
-      <p class="home-story-link"><a href={localePath(lang, 'about')}>{t(lang, 'aboutStoryLink')}</a></p>
-      <div class="actions">
-        <a class="btn btn-primary" href={localePath(lang, 'journal')}>{t(lang, 'allPosts')}</a>
-        <a class="btn btn-ghost" href={localePath(lang, 'journal/tennis-to-pickleball-comic')}>{t(lang, 'tennisLink')}</a>
-      </div>
     </div>
     {waikikiArt ? (
       <figure class="hero-art">

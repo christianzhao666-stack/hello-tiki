@@ -247,6 +247,9 @@ input, textarea {
 }
 textarea { min-height: 7rem; resize: vertical; }
 form.contact-form { max-width: 40rem; }
+.about-contact { margin: 2.4rem 0 0; }
+.about-contact h2 { margin-bottom: 0.7rem; }
+#contact { scroll-margin-top: 6rem; }
 form.contact-form.is-done > *:not(.form-status) { display: none; }
 form.contact-form textarea { min-height: 15rem; line-height: 1.6; }
 .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

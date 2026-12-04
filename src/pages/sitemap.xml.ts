@@ -6,7 +6,6 @@ import { getPosts, getUsedCategories } from '../lib/posts';
 const staticPages = [
   '',
   'about',
-  'contact',
   'journal',
   'learn/rules',
   'learn/tennis-to-pickleball',

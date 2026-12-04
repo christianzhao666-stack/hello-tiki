@@ -10,7 +10,7 @@ export const zhUi = {
   navRules: '规则入门',
   navTennis: '网球转匹克',
   navVideos: '视频',
-  navAbout: '关于',
+  navAbout: '你的伙伴Masami',
   navContact: '联系我',
   langLabel: '语言',
   latestPosts: '最新日记',

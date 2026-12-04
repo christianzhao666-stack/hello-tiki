@@ -46,6 +46,15 @@ writeFileSync(
   [
     '/zh-cn / 301',
     '/zh-cn/* /:splat 301',
+    // The standalone contact page was merged into About; subscribe already pointed at contact.
+    '/contact /about/#contact 301',
+    '/contact/ /about/#contact 301',
+    '/zh-cn/contact /about/#contact 301',
+    '/zh-cn/contact/ /about/#contact 301',
+    '/subscribe /about/#contact 301',
+    '/subscribe/ /about/#contact 301',
+    '/zh-cn/subscribe /about/#contact 301',
+    '/zh-cn/subscribe/ /about/#contact 301',
     // The short intro page was retired; old links go to the rules comic.
     '/learn/intro /learn/rules/ 301',
     '/learn/intro/ /learn/rules/ 301',
@@ -78,6 +87,8 @@ function writeStub(fromDir, href, label) {
 
 // Meta-refresh stubs so a static host without _redirects still leaves the old URLs.
 writeStub(join(out, 'learn', 'intro'), '/learn/rules/', '规则入门');
+writeStub(join(out, 'contact'), '/about/#contact', '你的伙伴Masami');
+writeStub(join(out, 'subscribe'), '/about/#contact', '你的伙伴Masami');
 for (const slug of ['intro-to-pickleball', 'basic-rules', 'three-tennis-habits']) {
   writeStub(join(out, 'journal', slug), '/journal/', '日记');
 }

@@ -2,8 +2,9 @@
 import { getWaikikiArt } from '../../lib/waikiki-art';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TikiPortrait from '../../components/TikiPortrait.astro';
+import ContactForm from '../../components/ContactForm.astro';
 import { t, langs, type Lang } from '../../i18n/ui';
-import { langPaths, localePath, parseLang, switchLangPath } from '../../i18n/utils';
+import { langPaths, parseLang, switchLangPath } from '../../i18n/utils';
 import { zhAbout } from '../../i18n/zh';
 
 export function getStaticPaths() { return langPaths(); }
@@ -76,6 +77,10 @@ const copy = {
       </figure>
     )}
     {copy[lang].slice(1).map((para) => <p>{para}</p>)}
-    <p><a href={localePath(lang, 'contact')}>{t(lang, 'navContact')}</a></p>
   </div>
+  <section id="contact" class="about-contact">
+    <h2>{t(lang, 'contactTitle')}</h2>
+    <p>{t(lang, 'contactLead')}</p>
+    <ContactForm lang={lang} />
+  </section>
 </BaseLayout>

@@ -6,15 +6,25 @@
 # The Chinese edition used to live at /zh/.
 /zh /zh-cn/ 301
 /zh/* /zh-cn/:splat 301
-# Email subscription is not offered for now; the old page redirects to the contact page.
-/zh-cn/subscribe /zh-cn/contact/ 302
-/zh-cn/subscribe/ /zh-cn/contact/ 302
-/ja/subscribe /ja/contact/ 302
-/ja/subscribe/ /ja/contact/ 302
-/en/subscribe /en/contact/ 302
-/en/subscribe/ /en/contact/ 302
-/vi/subscribe /vi/contact/ 302
-/vi/subscribe/ /vi/contact/ 302
+# Email subscription is not offered for now; the old page redirects to the contact form on About.
+/zh-cn/subscribe /zh-cn/about/#contact 301
+/zh-cn/subscribe/ /zh-cn/about/#contact 301
+/ja/subscribe /ja/about/#contact 301
+/ja/subscribe/ /ja/about/#contact 301
+/en/subscribe /en/about/#contact 301
+/en/subscribe/ /en/about/#contact 301
+/vi/subscribe /vi/about/#contact 301
+/vi/subscribe/ /vi/about/#contact 301
+
+# The standalone contact page was merged into About; old links go to the form at the bottom.
+/zh-cn/contact /zh-cn/about/#contact 301
+/zh-cn/contact/ /zh-cn/about/#contact 301
+/ja/contact /ja/about/#contact 301
+/ja/contact/ /ja/about/#contact 301
+/en/contact /en/about/#contact 301
+/en/contact/ /en/about/#contact 301
+/vi/contact /vi/about/#contact 301
+/vi/contact/ /vi/about/#contact 301
 
 # The short intro page was retired; old links go to the rules comic.
 /zh-cn/learn/intro /zh-cn/learn/rules/ 301

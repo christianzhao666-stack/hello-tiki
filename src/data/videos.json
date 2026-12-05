@@ -383,6 +383,50 @@
         "url": "https://www.bilibili.com/video/BV19SHj6bE8F/",
         "title": "匹克球丁克技巧：上旋、下旋、平推"
       }
+    },
+    {
+      "id": "5-ty-cyg6sI",
+      "duration": 351,
+      "channel": "PlayPickleball.com",
+      "url": "https://www.youtube.com/watch?v=5-ty-cyg6sI",
+      "title": {
+        "zh-cn": "匹克球：1-10 丁克球基础",
+        "ja": "How To Dink In Pickleball, The RIGHT Way: The Definitive Beginner's Guide to Dinking",
+        "en": "How To Dink In Pickleball, The RIGHT Way: The Definitive Beginner's Guide to Dinking",
+        "vi": "How To Dink In Pickleball, The RIGHT Way: The Definitive Beginner's Guide to Dinking"
+      },
+      "bilibili": {
+        "bvid": "BV1nwP1zWEhE",
+        "duration": 580,
+        "channel": "匹克球笔记",
+        "url": "https://www.bilibili.com/video/BV1nwP1zWEhE/",
+        "title": "匹克球：1-10 丁克球基础",
+        "channelUrl": "https://space.bilibili.com/400349771"
+      }
+    },
+    {
+      "id": "81JKqhTlDww",
+      "duration": 558,
+      "channel": "Pickleball Tokyo【ピックルボール】",
+      "url": "https://www.youtube.com/watch?v=81JKqhTlDww",
+      "title": {
+        "zh-cn": "【永久保存版】これ知らないと上達しない！ディンクの基礎から応用まで、全米9冠王者が実演解説します。【ピックルボール】",
+        "ja": "【永久保存版】これ知らないと上達しない！ディンクの基礎から応用まで、全米9冠王者が実演解説します。【ピックルボール】",
+        "en": "【永久保存版】これ知らないと上達しない！ディンクの基礎から応用まで、全米9冠王者が実演解説します。【ピックルボール】",
+        "vi": "【永久保存版】これ知らないと上達しない！ディンクの基礎から応用まで、全米9冠王者が実演解説します。【ピックルボール】"
+      }
+    },
+    {
+      "id": "Waxa0iiagrE",
+      "duration": 370,
+      "channel": "VNTA Academy",
+      "url": "https://www.youtube.com/watch?v=Waxa0iiagrE",
+      "title": {
+        "zh-cn": "Hướng dẫn kỹ thuật Dink dễ hiểu nhất cho người mới bắt đầu Pickleball | VNTA Pickleball",
+        "ja": "Hướng dẫn kỹ thuật Dink dễ hiểu nhất cho người mới bắt đầu Pickleball | VNTA Pickleball",
+        "en": "Hướng dẫn kỹ thuật Dink dễ hiểu nhất cho người mới bắt đầu Pickleball | VNTA Pickleball",
+        "vi": "Hướng dẫn kỹ thuật Dink dễ hiểu nhất cho người mới bắt đầu Pickleball | VNTA Pickleball"
+      }
     }
   ],
   "highlightChannels": [

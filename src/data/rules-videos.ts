@@ -7,12 +7,16 @@ export type RulesAllInOne = {
   channel: string;
   duration: number;
   url: string;
+  aid?: number;
+  cid?: number;
 };
 
 export const rulesAllInOne: Record<Lang, RulesAllInOne> = {
   'zh-cn': {
     kind: 'bilibili',
     id: 'BV157Jk68EKR',
+    aid: 117443565456346,
+    cid: 42758834826,
     title: '国内正火的匹克球，规则一次看懂！新手最懵的3件事【一拆就懂09】',
     channel: '一拆就懂',
     duration: 398,

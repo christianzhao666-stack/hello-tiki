@@ -35,7 +35,7 @@ export interface Series {
 }
 export type SeriesVideo =
   | { kind: 'youtube'; id: string; title: string; channel: string; duration?: number; reason?: string }
-  | { kind: 'bilibili'; bvid: string; title: string; channel: string; duration?: number; reason?: string };
+  | { kind: 'bilibili'; bvid: string; aid?: number; cid?: number; title: string; channel: string; duration?: number; reason?: string };
 
 const data: Record<Lang, Series> = { 'zh-cn': zh, ja, en, vi } as Record<Lang, Series>;
 
@@ -51,13 +51,13 @@ function seconds(label?: string): number | undefined {
 }
 
 type RawVideo = { chapter: number; id: string; title: string; channel: string; duration?: string; reason?: string };
-type ZhVideo = { bvid: string; title: string; channel: string; duration?: string; reason?: string };
+type ZhVideo = { bvid: string; aid?: number; cid?: number; title: string; channel: string; duration?: string; reason?: string };
 const youtube: Partial<Record<Lang, RawVideo[]>> = { ja: videosJa, en: videosEn, vi: videosVi };
 
 export function getChapterVideos(lang: Lang, n: number): SeriesVideo[] {
   if (lang === 'zh-cn') {
     const list = ((videosZh as Record<string, ZhVideo[]>)[String(n)] ?? []).filter((v) => /^BV[0-9A-Za-z]{10}$/.test(v.bvid));
-    return list.map((v) => ({ kind: 'bilibili', bvid: v.bvid, title: v.title, channel: v.channel, duration: seconds(v.duration), reason: v.reason }));
+    return list.map((v) => ({ kind: 'bilibili', bvid: v.bvid, aid: v.aid, cid: v.cid, title: v.title, channel: v.channel, duration: seconds(v.duration), reason: v.reason }));
   }
   return (youtube[lang] ?? [])
     .filter((v) => v.chapter === n)

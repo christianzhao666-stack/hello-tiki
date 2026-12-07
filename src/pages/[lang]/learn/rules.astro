@@ -26,6 +26,8 @@ const captionsHint = lang === 'zh-cn' ? '' : (t(lang, 'captionsHint') || undefin
     {allInOne.kind === 'bilibili' ? (
       <BilibiliEmbed
         bvid={allInOne.id}
+        aid={allInOne.aid}
+        cid={allInOne.cid}
         title={allInOne.title}
         channel={allInOne.channel}
         duration={allInOne.duration}

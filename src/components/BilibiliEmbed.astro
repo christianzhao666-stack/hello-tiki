@@ -3,6 +3,8 @@
 // No thumbnail is requested: nothing is fetched from Bilibili until the visitor clicks play.
 interface Props {
   bvid: string;
+  aid?: number | string;
+  cid?: number | string;
   title: string;
   note?: string;
   eventLabel?: string;
@@ -10,7 +12,7 @@ interface Props {
   duration?: number;
 }
 
-const { bvid, title, note, eventLabel, channel, duration } = Astro.props;
+const { bvid, aid, cid, title, note, eventLabel, channel, duration } = Astro.props;
 const durationLabel = duration
   ? `${Math.floor(duration / 60)}:${String(duration % 60).padStart(2, '0')}`
   : undefined;
@@ -18,7 +20,13 @@ const meta = [channel, durationLabel].filter(Boolean).join(' · ');
 ---
 <figure class="yt-block">
   {eventLabel && <p class="yt-event">{eventLabel}</p>}
-  <div class="yt-facade" data-bilibili-bvid={bvid} data-bilibili-title={title}>
+  <div
+    class="yt-facade"
+    data-bilibili-bvid={bvid}
+    data-bilibili-aid={aid ? String(aid) : undefined}
+    data-bilibili-cid={cid ? String(cid) : undefined}
+    data-bilibili-title={title}
+  >
     <button type="button" aria-label={title}>
       <span class="play" aria-hidden="true"></span>
       <span class="yt-title">{title}</span>
@@ -36,7 +44,14 @@ const meta = [channel, durationLabel].filter(Boolean).join(' · ');
       el.querySelector('button')?.addEventListener('click', () => {
         const bvid = el.dataset.bilibiliBvid;
         if (!bvid) return;
-        const params = new URLSearchParams({ isOutside: 'true', bvid, p: '1', autoplay: '1', high_quality: '1' });
+        // aid + cid let the official embed play even when Bilibili's view API
+        // returns 412 (common for unlogged-in and overseas visitors). bvid alone
+        // often shows the “因故无法正常播放” error clip.
+        const params = new URLSearchParams({ isOutside: 'true', bvid, p: '1' });
+        const aid = el.dataset.bilibiliAid;
+        const cid = el.dataset.bilibiliCid;
+        if (aid) params.set('aid', aid);
+        if (cid) params.set('cid', cid);
         const iframe = document.createElement('iframe');
         iframe.src = `https://player.bilibili.com/player.html?${params.toString()}`;
         iframe.title = el.dataset.bilibiliTitle ?? 'Bilibili video';

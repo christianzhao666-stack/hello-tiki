@@ -35,7 +35,7 @@ const paths = Object.fromEntries(langs.map((item) => [item, switchLangPath(lang,
           {videos.map((v) =>
             v.kind === 'youtube'
               ? <YouTubeEmbed id={v.id} title={v.title} lang={lang} channel={v.channel} duration={v.duration} note={v.reason} />
-              : <BilibiliEmbed bvid={v.bvid} title={v.title} channel={v.channel} duration={v.duration} note={v.reason} />,
+              : <BilibiliEmbed bvid={v.bvid} aid={v.aid} cid={v.cid} title={v.title} channel={v.channel} duration={v.duration} note={v.reason} />,
           )}
         </section>
       )}

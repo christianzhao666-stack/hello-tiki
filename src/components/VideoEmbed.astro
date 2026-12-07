@@ -31,6 +31,8 @@ const zhEvent = showEvent ? (useBiliLabel ? bili.event : item.event?.[lang]) : u
 {bili ? (
   <BilibiliEmbed
     bvid={bili.bvid}
+    aid={bili.aid}
+    cid={bili.cid}
     title={zhTitle}
     eventLabel={zhEvent}
     channel={bili.channel}

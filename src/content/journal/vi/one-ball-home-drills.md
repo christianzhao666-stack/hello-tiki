@@ -31,7 +31,7 @@ figures:
     caption: 'Nâng gối nhảy, bóng đi qua dưới đùi đang nâng.'
 ---
 
-Hôm nay mình học được một bài tập nhỏ làm ở nhà qua một video ngắn của kênh 雷老师的带娃日记. Tiêu đề video là "nâng cao khả năng vận động, mỗi ngày 10 phút". Chỉ cần **một quả bóng**, bóng tennis hay bóng pickleball đều được.
+Hôm nay mình học được một bài tập nhỏ làm ở nhà qua một video ngắn. Tiêu đề video là "nâng cao khả năng vận động, mỗi ngày 10 phút". Chỉ cần **một quả bóng**, bóng tennis hay bóng pickleball đều được.
 
 Cách làm rất đơn giản: người đang di chuyển, bóng cũng chuyển động trong tay. Mỗi lần bắt bóng là một lần điều chỉnh cơ thể. Mình thử cả năm động tác và vừa làm vừa cười.
 

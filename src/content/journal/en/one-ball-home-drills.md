@@ -31,7 +31,7 @@ figures:
     caption: 'Knee-lift hop, ball under the raised thigh.'
 ---
 
-Today I learned a little home workout from a short video by 雷老师的带娃日记 (Teacher Lei's parenting diary). Its title says "boost your athletic ability, 10 minutes a day". All you need is **one ball**: a tennis ball or a pickleball is fine.
+Today I learned a little home workout from a short video. Its title says "boost your athletic ability, 10 minutes a day". All you need is **one ball**: a tennis ball or a pickleball is fine.
 
 The idea is simple: your body moves, and the ball moves in your hands. Every catch makes you adjust your body a little. I tried all five drills and laughed through most of them.
 

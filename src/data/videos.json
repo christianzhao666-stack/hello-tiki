@@ -507,6 +507,28 @@
         "url": "https://www.bilibili.com/video/BV17EfhYMEgy/",
         "title": "匹克球进阶技巧：重上旋发球"
       }
+    },
+    {
+      "id": "lnJq0FHSTLQ",
+      "duration": 212,
+      "channel": "Selkirk TV",
+      "channelUrl": "https://www.youtube.com/@SelkirkTV",
+      "url": "https://www.youtube.com/watch?v=lnJq0FHSTLQ",
+      "title": {
+        "zh-cn": "别停在过渡区，及时前进到厨房线",
+        "ja": "Pickleball Transitions: Make Your Move from the Baseline to the Kitchen Line",
+        "en": "Pickleball Transitions: Make Your Move from the Baseline to the Kitchen Line",
+        "vi": "Pickleball Transitions: Make Your Move from the Baseline to the Kitchen Line"
+      },
+      "bilibili": {
+        "bvid": "BV1Wm1CzFEUK",
+        "duration": 31,
+        "channel": "匹克球图书馆",
+        "url": "https://www.bilibili.com/video/BV1Wm1CzFEUK/",
+        "title": "别停在过渡区，及时前进到厨房线",
+        "aid": 117715574595283,
+        "cid": 44101076699
+      }
     }
   ],
   "highlightChannels": [

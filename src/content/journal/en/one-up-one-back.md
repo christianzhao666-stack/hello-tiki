@@ -1,6 +1,6 @@
 ---
 title: "One up, one back: tennis trains volleys and passing shots, pickleball trains attack and reset"
-description: "The same formation, one player at the net and one in the back. In tennis it is volleys against passing shots; in pickleball it is attack at the kitchen line, plus a reset and defend-then-counter from the transition zone."
+description: "The same formation, one player at the net and one in the back. In tennis it is volleys against passing shots; in pickleball it is attack at the kitchen line, plus resets and counterattacks from the transition zone."
 slug: one-up-one-back
 translationKey: one-up-one-back
 lang: en

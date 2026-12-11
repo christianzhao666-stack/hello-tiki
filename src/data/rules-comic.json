@@ -17,7 +17,7 @@
       },
       "bubble": {
         "zh-cn": "凌空发球要下手，击球点在腰部以下。",
-        "ja": "ボレーサーブは下手打ちで、腰より下で当てます。",
+        "ja": "ボレーサーブは下手から打ち、腰より下で当てます。",
         "en": "A volley serve is underhand, with contact below the waist.",
         "vi": "Giao vô lê phải thấp tay, chạm bóng dưới thắt lưng."
       },
@@ -32,8 +32,8 @@
       ],
       "caption": {
         "zh-cn": "凌空发球（volley serve）必须由下向上，击球点在腰部以下，并斜打到对面的发球区。也可以用 drop serve：球先落地弹起，再打出去，这时不再受「下手」和「腰部以下」的限制。",
-        "ja": "ボレーサーブは、下から上へ打ち、腰より下で当て、斜め向かいのサービスボックスへ入れます。ドロップサーブなら、ボールを一度バウンドさせてから打ち、下手や腰の高さの制限は受けません。",
-        "en": "A volley serve has to be underhand, with an upward swing and contact below the waist, and it is hit diagonally into the opposite service box. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply.",
+        "ja": "ボレーサーブは、下から上へ打ち、腰より下で当て、斜め向かいのサービスコートへ入れます。ドロップサーブなら、ボールを一度バウンドさせてから打ち、下手や腰の高さの制限は受けません。",
+        "en": "A volley serve has to be underhand, with an upward swing and contact below the waist, and it is hit diagonally into the opposite service court. A drop serve is also allowed: the ball bounces first, and the underhand and waist restrictions do not apply.",
         "vi": "Giao vô lê (volley serve) phải đánh từ dưới lên, điểm chạm bóng dưới thắt lưng, và đánh chéo sang ô giao bóng phía đối diện. Cũng có thể giao kiểu drop serve: bóng chạm đất nảy lên rồi mới đánh; khi đó không còn bị giới hạn “thấp tay” và “dưới thắt lưng” nữa."
       }
     },
@@ -77,8 +77,8 @@
       ],
       "caption": {
         "zh-cn": "发球必须越过厨房，落在对面的发球区里。球压到厨房线，或落在厨房里，都算出错。厨房，是球网前约 7 英尺（约 2.13 米）的非截击区。",
-        "ja": "サーブはキッチンを越えて、向かいのサービスボックスに入らなければいけません。キッチンラインに乗っても、キッチンの中に落ちても、フォルトです。キッチンは、ネットの手前約7フィート（約2.13メートル）のノンボレーゾーンです。",
-        "en": "The serve must clear the kitchen and land in the opposite service box. A serve that lands on the kitchen line, or in the kitchen, is a fault. The kitchen is the non-volley zone, about 7 feet (2.13 m) from the net.",
+        "ja": "サーブはキッチンを越えて、向かいのサービスコートに入らなければいけません。キッチンラインに乗っても、キッチンの中に落ちても、フォルトです。キッチンは、ネットの手前約7フィート（約2.13メートル）のノンボレーゾーンです。",
+        "en": "The serve must clear the kitchen and land in the opposite service court. A serve that lands on the kitchen line, or in the kitchen, is a fault. The kitchen is the non-volley zone, about 7 feet (2.13 m) from the net.",
         "vi": "Bóng giao phải bay qua khỏi bếp và rơi vào ô giao bóng phía đối diện. Bóng chạm vạch bếp, hoặc rơi trong bếp, đều là lỗi. Bếp là vùng cấm vô lê, cách lưới khoảng 7 feet (khoảng 2,13 m)."
       }
     },
@@ -88,8 +88,8 @@
       "title": {
         "zh-cn": "两跳规则",
         "ja": "ツーバウンド・ルール",
-        "en": "The two-bounce rule",
-        "vi": "Luật hai lần nảy"
+        "en": "The double-bounce rule",
+        "vi": "Luật nảy hai lần"
       },
       "bubble": {
         "zh-cn": "发球和回球都必须先落地，然后才能截击。",
@@ -277,7 +277,7 @@
         "zh-cn": "双打更常见。开球后站到厨房线后面。",
         "ja": "ダブルスが一般的。始まるとキッチンの後ろへ。",
         "en": "Doubles is usual; then hold the kitchen line.",
-        "vi": "Đánh đôi phổ biến hơn. Sau cú giao, hai đội đứng sau vạch bếp."
+        "vi": "Đánh đôi phổ biến nhất. Sau cú giao, hai đội đứng sau vạch bếp."
       },
       "overlays": [
         {
@@ -347,8 +347,8 @@
       "caption": {
         "zh-cn": "双打更常见。开球之后，双方往往很快站到厨房线后面。右边的人先发球，得分后两人交换左右。开局那一方只有一名发球队员，所以会喊到「2」。细节我还在用身体慢慢记。",
         "ja": "ダブルスが一般的です。ラリーが始まると、お互い、すぐにキッチンの後ろへ詰めることが多いです。右側の人からサーブし、得点するたびに、二人は左右を入れ替わります。ゲームの最初だけ、サーバーは一人。だから「2」とコールします。細かいところは、まだ体で覚えている途中です。",
-        "en": "Doubles is the usual format. After the first shots, both teams often move up and stand just behind the kitchen line. The player on the right serves first, and the serving partners switch sides after each point they score. The starting side has only one server, which is why you hear “2.” I am still learning this with my feet.",
-        "vi": "Đánh đôi phổ biến hơn. Sau những cú đầu, hai đội thường nhanh chóng tiến lên đứng sau vạch bếp. Người bên phải giao trước, ghi điểm xong hai người đổi bên. Bên mở đầu chỉ có một người giao, nên sẽ nghe đọc đến số “2”. Chi tiết này mình vẫn đang học dần bằng đôi chân."
+        "en": "Doubles is the usual format. After the first shots, both teams often move up and stand just behind the kitchen line. The player on the right serves first, and the serving partners switch sides after each point they score. The starting side has only one server, which is why you hear “2.” I’m still getting the hang of this on court.",
+        "vi": "Đánh đôi phổ biến nhất. Sau những cú đầu, hai đội thường nhanh chóng tiến lên đứng sau vạch bếp. Người bên phải giao trước, ghi điểm xong hai người đổi bên. Bên mở đầu chỉ có một người giao, nên sẽ nghe đọc đến số “2”. Chi tiết này mình vẫn đang học dần bằng đôi chân."
       }
     }
   ]

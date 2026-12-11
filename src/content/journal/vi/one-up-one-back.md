@@ -1,5 +1,5 @@
 ---
-title: "Cùng một người lên lưới, một người ở sau: tennis luyện vô lê và đánh vượt người, pickleball luyện tấn công và reset"
+title: "Cùng một người trên lưới, một người ở sau: tennis luyện vô lê và đánh vượt người, pickleball luyện tấn công và reset"
 description: "Cùng là một người sát lưới, một người ở phía sau. Tennis luyện vô lê đối đánh vượt người; pickleball luyện tấn công ở vạch bếp, cùng cú reset và phòng thủ phản công từ vùng chuyển tiếp."
 slug: one-up-one-back
 translationKey: one-up-one-back
@@ -26,7 +26,7 @@ Hôm nay mình xem một buổi tập của hai tay vợt giỏi, và thế đ�
 
 Giống như thấy một gương mặt quen giữa đám đông, bước lại gần mới biết không phải người ấy.
 
-Trong tennis, thế đứng này thường luyện “vô lê ở lưới đối đánh vượt người từ cuối sân”. Nhưng xem hết buổi tập pickleball này, mình mới hiểu: thế đứng giống nhau, mà hai bên cần luyện lại không phải cùng một việc. Dưới đây mình viết tennis trước, rồi pickleball, cuối cùng đặt hai thứ cạnh nhau.
+Trong tennis, thế đứng này thường luyện “vô lê ở lưới đối đánh vượt người từ cuối sân”. Nhưng xem hết buổi tập pickleball này, mình mới hiểu: thế đứng giống nhau, nhưng hai bên luyện tập lại không phải cùng một việc. Dưới đây mình viết tennis trước, rồi pickleball, cuối cùng đặt hai thứ cạnh nhau.
 
 ## Tennis: vô lê ở lưới, đánh vượt người từ cuối sân
 

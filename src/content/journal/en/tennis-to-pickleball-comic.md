@@ -1,5 +1,5 @@
 ---
-title: 'From tennis to pickleball: an eight-panel contrast comic'
+title: 'From tennis to pickleball: an eight-panel side-by-side comic'
 description: 'From tennis to pickleball: some habits help, some get in the way at the kitchen line. Eight contrast panels.'
 slug: tennis-to-pickleball-comic
 translationKey: tennis-to-pickleball-comic

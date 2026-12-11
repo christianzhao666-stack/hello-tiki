@@ -23,7 +23,7 @@ Sau vạch bếp, bóng lệch sang một bên thì bước ngang một bước 
 
 Tư thế sẵn sàng: đứng rộng, gối gập sâu, lưng gần như thẳng, vợt để trước người.
 
-Với người chuyển từ quần vợt sang, mấy điều này đáng để nhớ. Động tác vung vợt lớn quen thuộc trên sân tennis, đưa sang cú dink, bóng dễ đi vừa cao vừa dài, rồi bị đối phương đập luôn. Cú dink cần một đường cong thấp và mềm. Dùng mặt vợt để đỡ, nâng lên, không cần chà bóng để tạo xoáy. Hạ người bằng cách gập gối, đừng cúi lưng, cúi đầu để với bóng. Di chuyển trước, rồi mới đánh. Chân đã tới thì vợt chỉ cần một cử động nhỏ.
+Với người chuyển từ tennis sang, mấy điều này đáng để nhớ. Động tác vung vợt lớn quen thuộc trên sân tennis, đưa sang cú dink, bóng dễ đi vừa cao vừa dài, rồi bị đối phương đập luôn. Cú dink cần một đường cong thấp và mềm. Dùng mặt vợt để đỡ, nâng lên, không cần chà bóng để tạo xoáy. Hạ người bằng cách gập gối, đừng cúi lưng, cúi đầu để với bóng. Di chuyển trước, rồi mới đánh. Chân đã tới thì vợt chỉ cần một cử động nhỏ.
 
 Nếu muốn tập, có thể thử hai bài này.
 
@@ -31,7 +31,7 @@ Người tập cùng đứng trước vạch bếp, luân phiên cho bóng sang 
 
 Cũng có thể tự tung bóng rồi đánh, chỉ để ý một nhịp: bóng rơi, vợt rơi; khi bóng nảy lên, mặt vợt đã ở dưới.
 
-Mỗi tổ hai mươi quả, điểm rơi đều trong khu bếp bên kia, càng thấp trên lưới càng tốt.
+Mỗi tổ hai mươi quả, điểm rơi đều trong vùng bếp bên kia, càng thấp trên lưới càng tốt.
 
 Hôm nay mình ghi lại vậy đã. Lần sau bước vào sân, mình sẽ bắt đầu từ bước chân.
 

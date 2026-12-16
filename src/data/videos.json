@@ -529,6 +529,28 @@
         "aid": 117715574595283,
         "cid": 44101076699
       }
+    },
+    {
+      "id": "EawD_GpFkJw",
+      "duration": 26,
+      "channel": "tanner.pickleball",
+      "channelUrl": "https://www.youtube.com/@tanner.pickleball",
+      "url": "https://www.youtube.com/watch?v=EawD_GpFkJw",
+      "title": {
+        "zh-cn": "提高手速 对墙练习",
+        "ja": "Drill to get SUPER fast hands #pickleballtips #pickleballtips #shorts",
+        "en": "Drill to get SUPER fast hands #pickleballtips #pickleballtips #shorts",
+        "vi": "Drill to get SUPER fast hands #pickleballtips #pickleballtips #shorts"
+      },
+      "bilibili": {
+        "bvid": "BV1kv6jYsELS",
+        "duration": 115,
+        "channel": "匹克球学院",
+        "url": "https://www.bilibili.com/video/BV1kv6jYsELS/",
+        "title": "提高手速 对墙练习",
+        "aid": 113743920894241,
+        "cid": 27618709158
+      }
     }
   ],
   "highlightChannels": [

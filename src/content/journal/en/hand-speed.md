@@ -1,5 +1,5 @@
 ---
-title: "December 16: Faster hands — watch the ball, keep the swing compact, use the wrist"
+title: "Faster hands — watch the ball, keep the swing compact, use the wrist"
 description: "Today I want to note three ways to get faster hands: watch the ball, keep the swing compact, and use the wrist. At the net the ball comes quickly, and hand speed is mostly about being ready and getting back."
 slug: hand-speed
 translationKey: hand-speed

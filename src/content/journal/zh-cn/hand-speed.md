@@ -1,5 +1,5 @@
 ---
-title: "12月16日 提高手速：盯住来球，挥拍紧凑，借手腕发力"
+title: "提高手速：盯住来球，挥拍紧凑，借手腕发力"
 description: "今天想记下提高手速的三个方法：盯住来球，挥拍紧凑，借手腕发力。网前球来得快，手快不快，往往在准备和回位。"
 slug: hand-speed
 translationKey: hand-speed

@@ -1,5 +1,5 @@
 ---
-title: "16 tháng 12: Tăng tốc độ tay — nhìn bóng đến, vung vợt gọn, dùng cổ tay"
+title: "Tăng tốc độ tay — nhìn bóng đến, vung vợt gọn, dùng cổ tay"
 description: "Hôm nay mình muốn ghi lại ba cách để tăng tốc độ tay: nhìn bóng đến, vung vợt gọn, dùng cổ tay."
 slug: hand-speed
 translationKey: hand-speed

@@ -1,0 +1,58 @@
+---
+// Self-hosted MP4 for a diary entry (e.g. a vertical 9:16 cartoon clip).
+// No third-party embeds: the file is served from this site's own public/ folder.
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  src: string;
+  poster?: string;
+  title?: string;
+}
+
+const { lang, src, poster, title } = Astro.props;
+---
+<section class="journal-video journal-local-video">
+  <h2>{t(lang, 'journalVideo')}</h2>
+  <div class="local-video-frame">
+    <video
+      class="local-video"
+      controls
+      playsinline
+      preload="metadata"
+      poster={poster}
+      width="720"
+      height="1280"
+      aria-label={title}
+    >
+      <source src={src} type="video/mp4" />
+      <a href={src}>{title ?? src}</a>
+    </video>
+  </div>
+</section>
+
+<style>
+  .local-video-frame {
+    display: flex;
+    justify-content: center;
+    margin: 0.4rem 0 0.6rem;
+  }
+  .local-video {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    background: #1f2a1c;
+    border-radius: 20px;
+    border: 2px solid var(--line, #ead9c4);
+    box-shadow: 0 12px 28px rgba(58, 47, 42, 0.14);
+  }
+  @media (max-width: 480px) {
+    .local-video {
+      max-width: min(100%, 360px);
+      border-radius: 16px;
+    }
+  }
+</style>

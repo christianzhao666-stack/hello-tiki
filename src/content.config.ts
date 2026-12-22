@@ -34,6 +34,13 @@ const journal = defineCollection({
         bilibili: z.string(),
       })
       .optional(),
+    // Self-hosted MP4 (served from public/), e.g. a vertical 9:16 cartoon clip.
+    localVideo: z
+      .object({
+        src: z.string(),
+        poster: z.string().optional(),
+      })
+      .optional(),
   }),
 });
 

@@ -6,6 +6,7 @@ import { localePath, parseLang, switchLangPath } from '../../../i18n/utils';
 import { formatDate, getPost, getTranslations } from '../../../lib/posts';
 import { injectJournalFigures } from '../../../lib/journal-figures';
 import JournalVideo from '../../../components/JournalVideo.astro';
+import LocalVideo from '../../../components/LocalVideo.astro';
 import ComicSeries from '../../../components/ComicSeries.astro';
 import tennisComic from '../../../data/tennis-comic.json';
 
@@ -53,6 +54,9 @@ const bodyHtml = post.rendered?.html
     )}
     {post.data.video && (
       <JournalVideo lang={lang} youtube={post.data.video.youtube} bilibili={post.data.video.bilibili} />
+    )}
+    {post.data.localVideo && (
+      <LocalVideo lang={lang} src={post.data.localVideo.src} poster={post.data.localVideo.poster} title={post.data.title} />
     )}
   </article>
 </BaseLayout>
